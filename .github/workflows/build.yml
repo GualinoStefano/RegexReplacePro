@@ -67,7 +67,7 @@ jobs:
             sign=(//DSign "//Sgualino=powershell -NoProfile -ExecutionPolicy Bypass -File \$q$(cygpath -w "$PWD/tools/sign.ps1")\$q \$f")
           fi
           choco install innosetup -y --no-progress
-          "/c/Program Files (x86)/Inno Setup 6/ISCC.exe" //Qp "${sign[@]}" //DAppVersion=$(python -c 'import version; print(version.version)') //DSrcDir="$(cygpath -w build/RegexReplacePro)" installer/RegexReplacePro.iss
+          "/c/Program Files (x86)/Inno Setup 6/ISCC.exe" //Qp "${sign[@]}" //DAppVersion=$(python -c 'import version; print(version.version)') //DSrcDir="$(cygpath -wa build/RegexReplacePro)" installer/RegexReplacePro.iss
           cd build && 7z a -tzip "RegexReplacePro-$(cd .. && python -c 'import version; print(version.version)')-windows-x64.zip" RegexReplacePro
       - name: Compila (Linux)
         if: runner.os == 'Linux'
