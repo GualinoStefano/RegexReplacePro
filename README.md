@@ -180,6 +180,11 @@ Other PCs trust the signature only after the public certificate has been install
 `installa_certificato.bat` in `installer\cert`, or deploy it with Group Policy (see `LEGGIMI.txt`). Until then
 Windows reports an unknown publisher, and SmartScreen may ask for *More info → Run anyway*.
 
+On GitHub the workflow signs the Windows files with the same certificate when the repository has two secrets
+(*Settings → Secrets and variables → Actions*): `CERT_PFX`, the exported `.pfx` file encoded in base64, and
+`CERT_PASSWORD`, its password. Every build also gets a GitHub build attestation, which can be checked with
+`gh attestation verify <file> -R GualinoStefano/RegexReplacePro`.
+
 Keep a backup of the private key: in *certmgr.msc*, right-click the certificate and choose
 *All Tasks → Export*, including the private key and protected by a password. Without it, after reinstalling
 Windows a new certificate would have to be created and installed on every PC.

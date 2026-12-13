@@ -2,10 +2,17 @@
 # programmi di installazione: Setup .exe (Windows), .AppImage (Linux), .dmg (Mac).
 # Si lancia a mano: GitHub > Actions > build > Run workflow. I file si scaricano in fondo
 # alla pagina dell'esecuzione (Artifacts).
+#
+# Firma (solo Windows): se nel repository ci sono i segreti CERT_PFX (il certificato .pfx in base64)
+# e CERT_PASSWORD, programma, rdr.exe, Setup e disinstallatore vengono firmati "Gualino".
+# Attestazione: ogni file riceve una ricevuta firmata da GitHub che dimostra da quale codice e
+# da quale esecuzione e' stato compilato (verifica: gh attestation verify FILE -R GualinoStefano/RegexReplacePro).
 name: build
 on: workflow_dispatch
 permissions:
   contents: read
+  id-token: write          # attestazione
+  attestations: write
 jobs:
   build:
     strategy:
@@ -23,6 +30,7 @@ jobs:
     env:
       QT_QPA_PLATFORM: offscreen
       APPIMAGE_EXTRACT_AND_RUN: 1      # appimagetool senza FUSE
+      HAS_CERT: ${{ secrets.CERT_PFX != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,13 +43,31 @@ jobs:
         run: |
           python -m pip install -r requirements.txt
           python tests/test_engine.py
+      - name: Certificato di firma (Windows)
+        if: runner.os == 'Windows' && env.HAS_CERT == 'true'
+        shell: pwsh
+        env:
+          CERT_PFX: ${{ secrets.CERT_PFX }}
+          CERT_PASSWORD: ${{ secrets.CERT_PASSWORD }}
+        run: |
+          $pfx = Join-Path $env:RUNNER_TEMP 'firma.pfx'
+          [IO.File]::WriteAllBytes($pfx, [Convert]::FromBase64String(($env:CERT_PFX -replace '\s', '')))
+          $pw = ConvertTo-SecureString $env:CERT_PASSWORD -AsPlainText -Force
+          Import-PfxCertificate -FilePath $pfx -CertStoreLocation Cert:\CurrentUser\My -Password $pw | Out-Null
+          Remove-Item $pfx
+          Write-Host "Certificato importato"
       - name: Compila (Windows)
         if: runner.os == 'Windows'
         run: |
           python -m pip install "cx_Freeze>=8.7"
           python setup_exe.py build_exe --build-exe=build/RegexReplacePro
+          sign=()
+          if [ "$HAS_CERT" = true ]; then
+            powershell -NoProfile -ExecutionPolicy Bypass -File tools/sign.ps1 "$(cygpath -w build/RegexReplacePro/RegexReplacePro.exe)" "$(cygpath -w build/RegexReplacePro/rdr.exe)"
+            sign=(//DSign "//Sgualino=powershell -NoProfile -ExecutionPolicy Bypass -File \$q$(cygpath -w "$PWD/tools/sign.ps1")\$q \$f")
+          fi
           choco install innosetup -y --no-progress
-          "/c/Program Files (x86)/Inno Setup 6/ISCC.exe" //Qp //DAppVersion=$(python -c 'import version; print(version.version)') //DSrcDir="$(cygpath -w build/RegexReplacePro)" installer/RegexReplacePro.iss
+          "/c/Program Files (x86)/Inno Setup 6/ISCC.exe" //Qp "${sign[@]}" //DAppVersion=$(python -c 'import version; print(version.version)') //DSrcDir="$(cygpath -w build/RegexReplacePro)" installer/RegexReplacePro.iss
           cd build && 7z a -tzip "RegexReplacePro-$(cd .. && python -c 'import version; print(version.version)')-windows-x64.zip" RegexReplacePro
       - name: Compila (Linux)
         if: runner.os == 'Linux'
@@ -60,6 +86,25 @@ jobs:
           sleep 15
           kill -0 $pid    # ancora in funzione dopo 15 secondi, altrimenti errore
           kill $pid
+      - name: Firme presenti (Windows)
+        if: runner.os == 'Windows' && env.HAS_CERT == 'true'
+        shell: pwsh
+        run: |
+          $files = @(Get-ChildItem build\*-setup.exe) + @(Get-Item build\RegexReplacePro\RegexReplacePro.exe, build\RegexReplacePro\rdr.exe)
+          foreach ($f in $files) {
+            $s = Get-AuthenticodeSignature $f.FullName
+            if (-not $s.SignerCertificate) { throw "Non firmato: $($f.Name)" }
+            Write-Host "$($f.Name): $($s.SignerCertificate.Subject)"
+          }
+      - name: Attestazione di GitHub
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: |
+            build/*.zip
+            build/*.tar.gz
+            build/*-setup.exe
+            build/*.AppImage
+            build/*.dmg
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.name }}
