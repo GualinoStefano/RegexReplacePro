@@ -11,7 +11,7 @@ cd /d "%~dp0"
 rem --- il tuo nome utente GitHub (cambialo qui se lo modifichi su GitHub) ---
 set GITHUB_USER=GualinoStefano
 set REPO=https://github.com/%GITHUB_USER%/RegexReplacePro.git
-set BRANCH=main
+set BRANCH=master
 
 where git >nul 2>&1 || (echo ERRORE: git non e' installato. & goto :fine)
 
