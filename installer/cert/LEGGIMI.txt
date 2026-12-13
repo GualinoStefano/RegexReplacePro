@@ -1,0 +1,21 @@
+Firma digitale di RegexReplace Pro
+============================================
+
+Il programma e il Setup sono firmati con un certificato "Gualino" creato in proprio (gratuito).
+Windows non lo conosce, quindi su ogni PC dove si vuole che la firma sia riconosciuta va
+installato UNA volta:
+
+  1. copiare questa cartella (Gualino.cer e installa_certificato.bat) sul PC;
+  2. doppio clic su installa_certificato.bat e confermare la richiesta di amministratore.
+
+Da quel momento il PC riconosce come attendibili tutte le versioni future firmate da Gualino.
+
+In una rete aziendale (dominio) si puo' distribuire a tutti i PC insieme con i criteri di gruppo:
+  Configurazione computer > Criteri > Impostazioni di Windows > Impostazioni sicurezza >
+  Criteri chiave pubblica > "Autorita' di certificazione radice attendibili" e "Autori attendibili":
+  importare Gualino.cer in entrambi.
+
+Consiglio: distribuire il Setup da una cartella di rete invece che da un sito o per e-mail;
+cosi' Windows di solito non mostra nemmeno l'avviso "Windows ha protetto il PC".
+
+Per togliere il certificato:  installa_certificato.bat /rimuovi

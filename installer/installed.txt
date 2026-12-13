@@ -1,0 +1,1 @@
+Installed with the setup program: settings are kept in %APPDATA%\RegexReplacePro.

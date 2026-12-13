@@ -1,0 +1,28 @@
+# dati personali: mai nel repository
+settings.dat
+settings.dat.tmp
+backups/
+# chiavi private della firma digitale (installer/cert/Gualino.cer e' pubblico e resta)
+*.pfx
+*.p12
+*.key
+*.pvk
+# compilazione
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+Thumbs.db
+# file di prova generati da tests/make_samples.py
+tests/sample/
+# vecchia versione Python 2 e prove grafiche: restano solo sul PC
+legacy/
+icone_proposte.png
+temi.png
+temi_nuovi.png
+# vecchio repository Mercurial
+.hg/
+.hgignore
+# guida personale alla pubblicazione
+GUIDA_GITHUB.md

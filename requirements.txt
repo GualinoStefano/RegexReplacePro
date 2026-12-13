@@ -1,0 +1,9 @@
+PySide6>=6.10
+charset-normalizer>=3.4
+# ricerca nei PDF (Office e LibreOffice non richiedono librerie esterne)
+pypdf>=5.0
+# rilevamento encoding piu' veloce (C). Non ha ancora il pacchetto per Python 3.15:
+# li' viene saltato e il programma usa charset-normalizer da solo.
+faust-cchardet>=2.1; python_version < "3.15"
+# solo per creare l'eseguibile (build_exe.bat):
+# cx_Freeze>=8.7

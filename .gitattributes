@@ -1,0 +1,12 @@
+# fine riga corrette su ogni sistema: gli script Linux/Mac devono avere LF, quelli Windows CRLF
+* text=auto
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.iss text eol=crlf
+*.png binary
+*.ico binary
+*.icns binary
+*.cer binary
+*.dat binary

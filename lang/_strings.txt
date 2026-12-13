@@ -1,0 +1,317 @@
+# Testi inglesi dell'interfaccia (generato da tools/i18n_tool.py extract).
+# Ogni lingua: lang/<codice>.txt con righe "numero<TAB>traduzione".
+1	Ignore case
+2	Match upper and lower case alike
+3	Whole word
+4	Only whole words (plain text search)
+5	Regex
+6	Python regular expression. \\1 = whole match, \\2.. = your groups
+7	Dot all
+8	In regex mode "." also matches newlines
+9	Subfolders
+10	Search in subfolders too
+11	Archives
+12	Look inside .zip, .tar, .tar.gz, .tgz, .tar.bz2
+13	Office
+14	Also search Word, Excel, PowerPoint (.docx .xlsx .pptx) and LibreOffice\n(.odt .ods .odp) documents, even if not in the file mask.\nSearch only: these files are never modified by Replace.
+15	PDF
+16	Also search PDF files, even if not in the file mask.\nSearch only: PDF files are never modified by Replace.
+17	Text or regular expression to find
+18	Replacement (empty = delete the match)
+19	Folder to search in (or drop a folder here)
+20	Folders to skip
+21	Folders skipped while scanning (names or wildcards, separated by ;)
+22	Search
+23	Search (Enter)
+24	Replace all
+25	Search and replace in every matching file
+26	Replace in checked
+28	Browse…
+29	Find
+30	Replace
+31	In folder
+32	Files
+33	Exclude
+34	Ready
+35	Filter results…
+36	Stop
+37	Stop (Esc)
+38	Elapsed time of the current (or last) search
+39	Files with matches · total matches found
+40	1 file with matches
+41	%s files with matches
+42	1 match
+43	%s matches
+44	&File
+45	Export results…
+46	E&xit
+47	&Search
+48	Replace &all
+50	&Undo last replace
+51	Next match
+52	Previous match
+53	Find field
+54	Filter results
+55	&View
+56	Preview panel
+57	Show or hide the preview on the right (you can also drag its edge)
+58	Expand all
+59	Collapse all
+60	Check all files
+61	Uncheck all files
+62	Theme
+63	Same as Windows
+64	&Tools
+65	Settings…
+66	History…
+67	Edit settings.dat…
+68	Export settings…
+69	Import settings…
+70	Open settings folder
+71	&Help
+72	Donate…
+73	About
+74	♥  Donate
+75	Support the development with a PayPal donation
+76	Donate with PayPal
+77	Other amount…
+78	Donation page…
+79	Donate
+80	Open this address in your browser:\n%s
+81	Thank you! PayPal opened in your browser.
+82	%s matches in %s files
+83	 · listed: %s files, %s lines
+84	 (%s more files only counted)
+85	Too many matches to list them all: the first %s lines are shown, the other matches are only counted.\nReplace still changes ALL matches. Refine the search or the file mask to see them.\n(Limit: "max_results" in Tools > Edit settings.dat)
+86	 · %s files collapsed (large result)
+87	No results
+88	Searching…
+89	Choose folder
+90	%s files searched · still scanning folders, %s found so far…
+91	%s of %s files · %s
+92	Scanning folders… %s files, %s to inspect
+93	Replaced in %s files
+94	 · Ctrl+Z to undo
+95	 · %s Office/PDF documents not modified (search only)
+96	%s files inspected
+97	Stopped · 
+98	Error
+99	Stopping…
+100	Type something to search for.
+101	This folder does not exist:\n%s
+102	Regular expression
+103	Invalid expression:\n%s
+104	Starting…
+105	Backup folder
+106	The backup folder in Settings does not exist:\n%s
+107	A copy of every modified file goes to:\n%s
+108	No backup folder is set, but you can undo with Ctrl+Z until you close the program.
+109	\n\nOffice and PDF documents are only searched: they will not be modified.
+110	Replace  “%s”  with  “%s”  %s?
+111	Cancel
+112	in all matching files
+113	No file is checked.
+114	in the checked files (%s)
+115	Undo
+116	Restore the files modified by the last replace (%s)?
+117	Restored %s files, errors:\n%s
+118	Restored %s files
+119	Export results
+120	Text (*.txt);;All files (*)
+121	Exported to %s
+122	Export settings
+123	Settings (*.dat);;All files (*)
+124	Settings exported to %s
+125	Language
+130	Settings saved
+131	Light
+132	Light with colored header
+133	Dark
+134	Dark with colored header
+135	Folders
+136	File masks
+137	Settings
+138	General
+139	Encoding
+140	History
+141	File: %s
+142	Save
+143	Empty = default text editor
+144	External editor
+145	Empty = no backup copy (Undo is still available)
+146	%s  (dark)
+147	Search cache
+148	Files already searched are kept in memory (compressed, about 5 times smaller): searching the same folder again does not reopen unchanged files. 1024 MB hold about 4 GB of source files (measured). 0 = off.
+149	Automatic (%d)
+150	Search processes
+151	Large searches run on several processes (CPU cores) in parallel. 1 = single process.
+152	Files open in the default text editor: %s
+153	Not found: the built-in editor will be used.
+154	Found at %s (will be updated)
+155	✓ Found
+156	No backup copies. Undo (Ctrl+Z) works until you close the program.
+157	✓ A copy of each modified file is kept here, with its folder structure.
+158	This folder does not exist.
+159	Choose text editor
+160	Programs (*.exe);;All files (*)
+161	Choose backup folder
+162	Files are read as UTF-8 first (and by their BOM if they have one). If that fails, the encoding is detected automatically or taken from the list below, in order.\nFiles are always saved back in their original encoding.
+163	Detect the encoding automatically
+164	Preferred encoding %d
+165	Clear all histories
+166	 entries
+167	Keep up to
+168	Double-click to edit, drag to reorder. The first entry is the most recent.
+169	Add…
+170	Remove selected
+171	Remove duplicates
+172	Clear list
+173	the oldest %d will be dropped
+174	%s: %d entries
+175	Add entry
+176	New entry (goes on top):
+177	Clear
+178	Remove all %d entries of this list?
+179	Remove the entries of ALL histories?
+180	Open folder
+181	Export…
+182	Import…
+183	Reset to defaults
+184	Every key of settings.dat. Values are JSON (strings in quotes, lists in [ ]). Keys in italics use the default value.
+185	Export
+186	Settings saved to:\n%s
+187	Import settings
+188	Import
+189	Invalid settings file:\n%s
+190	Replace all current settings with this file?
+191	Imported %d settings.
+192	Reset
+193	Restore all default settings?\nAll histories will be cleared too.
+194	Default settings restored.
+195	Invalid JSON value for: %s
+196	No result selected
+197	Open in editor
+198	%s · %s · %s matches
+199	%s document: search only. Replace never modifies Office or PDF files.
+200	Replace error: %s
+201	Replace preview — line %s
+202	Powered by: %s
+203	Website:
+204	Version: %s
+205	Please support the development with a donation.
+206	Thank You
+207	Close
+208	The text contains characters that cannot be saved in %s.\nSave it as UTF-8?
+209	Recent
+210	Recent entries (quick history)
+211	No history yet
+212	Manage history (%d)…
+213	Cannot open:\n%s\n\n%s
+214	Cannot start the configured editor:\n%s\n(%s)\n\nOpening the built-in editor. You can fix the path in Settings.
+216	Copy lines
+217	Copy file path
+218	Check all
+219	Uncheck all
+220	A search process stopped unexpectedly. Please search again.
+221	Search pattern is empty
+222	Invalid backup dir: %s
+223	Save this search…
+224	Saved searches
+225	Filters
+226	Search only files modified recently or of a certain size
+227	Search here with RegexReplace Pro
+228	Right-click a folder to search in it
+229	Explorer menu
+230	Name
+231	“%s” already exists. Replace it?
+232	Rename…
+233	Delete
+234	Open
+235	Delete “%s”?
+236	Modified in the last (days)
+237	Size at least
+238	Size at most
+239	Any
+240	Replace only the matches checked in the results
+241	Regex helper
+242	Multiple replace
+243	The unchecked matches will be replaced too. To leave them out use “%s”.
+244	Apply the %s replacements of the list %s?
+245	The search has changed: search again, then choose the matches to replace.
+246	in %s matches of %s files
+247	All rows are applied together to the original text, so A→B and B→A swap two words. You can paste columns copied from Excel.
+248	Ready-made examples
+249	What it means
+250	Try it on this text
+251	Text after the replacement
+252	Use in the search
+253	Email address
+254	Web address (URL)
+255	IP address
+256	Date (day/month/year)
+257	Date (year-month-day)
+258	Time
+259	Number
+260	Phone number
+261	Hexadecimal color
+262	HTML tag
+263	Text in quotes
+264	Repeated word
+265	Empty lines
+266	Spaces at the end of lines
+267	the text “%s”
+268	or
+269	optional
+270	zero or more times
+271	one or more times
+272	%s times
+273	at least %s times
+274	from %s to %s times
+275	as few as possible
+276	a digit
+277	a letter, digit or _
+278	a space, tab or line break
+279	line break
+280	tab
+281	space
+282	the same text as group %s
+283	anything except: %s
+284	start or end of a word
+285	start of the file
+286	end of the file
+287	one of: %s
+288	any character
+289	any character except a line break
+290	start of the line
+291	end of the line
+292	^ and $ apply to every line
+293	followed by:
+294	not followed by:
+295	preceded by:
+296	not preceded by:
+297	group %s, reusable in the replacement
+298	group
+299	Skip what .gitignore excludes
+300	… %s more matches not shown
+301	Check selected
+302	Uncheck selected
+303	The file changed after the search: not modified. Search again.
+304	Collecting all the matches…
+305	Date
+306	Matches
+307	File
+308	File in the archive
+309	Line
+310	Column
+311	Match
+312	Text
+313	Search results
+314	Only the first %s matches are listed.
+315	Saved: %s
+316	You edited %s of these files afterwards: those changes will be lost.
+317	Edit here
+318	Another program has changed this file: it was not saved. Copy your changes, close this editor and open it again.
+319	Save the changes to %s?
+320	Don't save
+321	Lines %s–%s
+322	Regex tutorial
