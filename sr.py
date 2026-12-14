@@ -44,18 +44,9 @@ FLUSH_COST_FACTOR = 4   # dopo un aggiornamento della lista costato t, il prossi
 FLUSH_MAX_WAIT = 2.0    # ... ma mai piu' di 2 s tra un aggiornamento e l'altro
 # pagina donazioni (sorgente: web/donation.html, da pubblicare a questo indirizzo)
 DONATION_URL = 'http://www.gualino.com/rsr_make_donation.php'
-# donazione diretta con PayPal dal pulsante "Donate" (stessi importi della pagina web)
-PAYPAL_EMAIL = 'info@gualino.com'
-DONATE_MIN = 10                                                    # euro, donazione minima
-DONATE_AMOUNTS = [10, 15, 20, 25, 30, 40, 50, 75, 100]             # euro
-
-
-def paypal_donate_url(amount=None):
-    """Indirizzo PayPal per donare, sempre con un importo di almeno DONATE_MIN euro."""
-    from urllib.parse import urlencode
-    params = {'business': PAYPAL_EMAIL, 'currency_code': 'EUR', 'item_name': 'RegexReplace Pro',
-              'amount': '%d' % max(int(amount or DONATE_MIN), DONATE_MIN)}
-    return 'https://www.paypal.com/donate?' + urlencode(params)
+# donazione diretta: pagina Donate di PayPal (conto Business "Stefano Gualino"). L'importo lo sceglie chi
+# dona sulla pagina di PayPal (10, 20, 30 euro o un altro): PayPal ignora quello passato nel link.
+PAYPAL_DONATE_URL = 'https://www.paypal.com/donate/?hosted_button_id=5KCSPB4N2L8S6'
 
 
 def search_options():
@@ -588,36 +579,18 @@ class MainWindow(QtWidgets.QMainWindow):
         m.addSeparator()
         act(m, tr('About'), self.openAboutDialog)
 
-        # pulsante "Donate" sempre visibile in alto a destra, con menu a tendina degli importi
+        # pulsante "Donate" sempre visibile in alto a destra: apre la pagina Donate di PayPal
         self.donateBtn = QtWidgets.QToolButton(mb)
         self.donateBtn.setObjectName('donateBtn')
         self.donateBtn.setText(tr('♥  Donate'))
         self.donateBtn.setToolTip(tr('Support the development with a PayPal donation'))
         self.donateBtn.setCursor(Qt.PointingHandCursor)
-        self.donateBtn.setPopupMode(QtWidgets.QToolButton.InstantPopup)
-        dm = QtWidgets.QMenu(self.donateBtn)
-        dm.setToolTipsVisible(True)
-        title = dm.addAction(tr('Donate with PayPal'))
-        title.setEnabled(False)
-        for amount in DONATE_AMOUNTS:
-            a = dm.addAction('%d €' % amount)
-            a.setData(amount)
-            a.triggered.connect(lambda _=False, v=amount: self.donate(v))
-        dm.addSeparator()
-        dm.addAction(tr('Other amount…'), lambda: self.donate(None))
-        dm.addAction(tr('Donation page…'), lambda: QtGui.QDesktopServices.openUrl(QtCore.QUrl(DONATION_URL)))
-        self.donateBtn.setMenu(dm)
+        self.donateBtn.clicked.connect(self.donate)
         mb.setCornerWidget(self.donateBtn, Qt.TopRightCorner)
 
-    def donate(self, amount):
-        """Apre il pagamento PayPal nel browser, con l'importo scelto (None = lo chiede, minimo 10 euro)."""
-        if amount is None:
-            amount, ok = QtWidgets.QInputDialog.getInt(
-                self, tr('Donate'), '%s (min. %d €)' % (tr('Other amount…').rstrip('…. '), DONATE_MIN),
-                max(DONATE_AMOUNTS) // 2, DONATE_MIN, 100000, 5)
-            if not ok:
-                return
-        url = paypal_donate_url(amount)
+    def donate(self):
+        """Apre nel browser la pagina Donate di PayPal (l'importo si sceglie li')."""
+        url = PAYPAL_DONATE_URL
         if not QtGui.QDesktopServices.openUrl(QtCore.QUrl(url)):
             QtWidgets.QMessageBox.information(self, tr('Donate'), tr('Open this address in your browser:\n%s') % url)
         else:

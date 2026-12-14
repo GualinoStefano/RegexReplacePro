@@ -73,6 +73,7 @@
   .field input { border: none; outline: none; font: inherit; padding: 10px 10px 10px 12px; width: 100%; background: transparent; }
   .hint { color: var(--muted); font-size: .88rem; margin: 6px 0 0; }
   .donate {
+    display: block; box-sizing: border-box; text-align: center; text-decoration: none;
     margin-top: 18px; width: 100%; border: none; border-radius: 9px; padding: 13px 16px;
     background: var(--accent); color: #fff; font: inherit; font-size: 1.05rem; font-weight: 700; cursor: pointer;
   }
@@ -134,37 +135,12 @@
       <h3 class="it">Fai una donazione</h3>
       <h3 class="en">Make a donation</h3>
       <!-- PayPal: il pagamento avviene sul sito di PayPal; questa pagina non raccoglie dati -->
-      <form id="donate-form" action="https://www.paypal.com/donate" method="get" target="_top">
-        <input type="hidden" name="business" value="info@gualino.com">
-        <input type="hidden" name="currency_code" value="EUR">
-        <input type="hidden" name="item_name" value="RegexReplace Pro">
-        <input type="hidden" name="no_recurring" value="0">
-        <label for="amount"><span class="it">Importo</span><span class="en">Amount</span></label>
-        <div class="select">
-          <select id="amount" name="amount">
-            <option value="10">10 €</option>
-            <option value="15">15 €</option>
-            <option value="20" selected>20 €</option>
-            <option value="25">25 €</option>
-            <option value="30">30 €</option>
-            <option value="40">40 €</option>
-            <option value="50">50 €</option>
-            <option value="75">75 €</option>
-            <option value="100">100 €</option>
-            <option value="other" class="it">Altro importo…</option>
-            <option value="other" class="en">Other amount…</option>
-          </select>
-        </div>
-        <div class="field" id="other-box" hidden>
-          <input id="other" type="number" min="10" max="100000" step="1" value="50" inputmode="numeric"
-                 aria-label="Amount in euro"><span>€</span>
-        </div>
-        <p class="hint"><span class="it">Donazione minima 10 euro. Per un importo diverso scegli &laquo;Altro importo&raquo;.</span>
-          <span class="en">Minimum donation 10 euro. For a different amount choose &laquo;Other amount&raquo;.</span></p>
-        <button class="donate" type="submit"><span class="it">Dona con PayPal</span><span class="en">Donate with PayPal</span></button>
-        <p class="secure"><span class="it">Il pagamento avviene in modo sicuro sul sito di PayPal, anche con carta, senza account.</span>
-          <span class="en">Payment is handled securely on PayPal, also by card, no account needed.</span></p>
-      </form>
+      <p><span class="it">Su PayPal scegli l'importo: 10, 20, 30 euro o quello che preferisci.</span>
+        <span class="en">On PayPal you choose the amount: 10, 20, 30 euro or any amount you like.</span></p>
+      <a class="donate" href="https://www.paypal.com/donate/?hosted_button_id=5KCSPB4N2L8S6" target="_top" rel="noopener">
+        <span class="it">Dona con PayPal</span><span class="en">Donate with PayPal</span></a>
+      <p class="secure"><span class="it">Il pagamento avviene in modo sicuro sul sito di PayPal, anche con carta, senza account.</span>
+        <span class="en">Payment is handled securely on PayPal, also by card, no account needed.</span></p>
     </section>
   </div>
 
@@ -201,47 +177,6 @@
       b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang')); });
     });
 
-    // "Altro importo": mostra solo l'opzione nella lingua attiva e, se scelta, il campo dell'importo
-    var amount = document.getElementById('amount');
-    var otherBox = document.getElementById('other-box');
-    var other = document.getElementById('other');
-    var MIN = 10;
-    function syncOther() {
-      var l = body.getAttribute('data-lang');
-      var wasOther = amount.value === 'other';
-      Array.prototype.forEach.call(amount.options, function (o) {
-        if (o.value === 'other') { o.hidden = !o.classList.contains(l); o.disabled = o.hidden; }
-      });
-      if (wasOther) {
-        Array.prototype.forEach.call(amount.options, function (o) { if (o.value === 'other' && !o.disabled) o.selected = true; });
-      }
-      otherBox.hidden = amount.value !== 'other';
-      other.required = !otherBox.hidden;
-      if (!otherBox.hidden) other.focus();
-    }
-    syncOther();
-    amount.addEventListener('change', syncOther);
-    document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.addEventListener('click', syncOther); });
-
-    // importo sempre presente e mai sotto il minimo
-    document.getElementById('donate-form').addEventListener('submit', function (ev) {
-      var v = amount.value === 'other' ? Math.floor(Number(other.value)) : Number(amount.value);
-      if (!(v >= MIN)) {
-        ev.preventDefault();
-        other.setCustomValidity(body.getAttribute('data-lang') === 'it' ? 'La donazione minima è 10 €' : 'The minimum donation is 10 €');
-        other.reportValidity();
-        return;
-      }
-      var hidden = document.getElementById('amount-value');
-      if (!hidden) {
-        hidden = document.createElement('input');
-        hidden.type = 'hidden'; hidden.name = 'amount'; hidden.id = 'amount-value';
-        this.appendChild(hidden);
-      }
-      hidden.value = String(v);
-      amount.removeAttribute('name');
-    });
-    other.addEventListener('input', function () { other.setCustomValidity(''); });
   })();
 </script>
 </body>

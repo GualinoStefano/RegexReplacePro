@@ -241,4 +241,4 @@ and redistribute it; anyone who distributes a modified version must make its sou
 same license.
 
 The program is free. If you find it useful, you can support its development with a donation
-(*Donate* button, minimum €10).
+(*Donate* button, or [donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=5KCSPB4N2L8S6)).
