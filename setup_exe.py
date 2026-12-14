@@ -12,9 +12,13 @@ Si distribuisce la cartella intera (su Mac il .app). Vedi build_exe.bat, build_l
 build_mac.sh e .github/workflows/build.yml (tutti e tre i sistemi su GitHub).
 """
 import importlib.util
+import os
+import re
+import shutil
 import sys
 
 from cx_Freeze import Executable, setup
+from cx_Freeze.command.build_exe import build_exe as _build_exe
 
 import version
 
@@ -39,6 +43,50 @@ build_exe_options = {
 }
 if WIN:
     build_exe_options['include_msvcr'] = True
+
+# Parti di Qt che il programma non usa (usa solo QtCore, QtGui e QtWidgets). Con alcune versioni di
+# Python cx_Freeze le copia lo stesso: solo il browser integrato (WebEngine) pesa oltre 200 MB.
+# Nomi di Windows (Qt6X.dll), Linux (libQt6X.so.6) e Mac (QtX.framework).
+UNUSED_QT = ('3D', 'Bluetooth', 'CanvasPainter', 'Charts', 'Concurrent', 'DataVisualization', 'Graphs',
+             'HttpServer', 'Location', 'Multimedia', 'NetworkAuth', 'Nfc', 'OpenGLWidgets', 'Positioning',
+             'Quick3D', 'QuickShapes', 'QuickTimeline', 'QuickWidgets', 'RemoteObjects', 'Scxml', 'Sensors',
+             'SerialBus', 'SerialPort', 'ShaderTools', 'SpatialAudio', 'StateMachine', 'TextToSpeech',
+             'VirtualKeyboardQml', 'VirtualKeyboardSettings', 'WebChannel', 'WebEngine', 'WebSockets', 'WebView')
+_UNUSED_RE = re.compile(r'^(lib)?Qt6?(%s)' % '|'.join(UNUSED_QT))
+_FFMPEG_RE = re.compile(r'^(lib)?(avcodec|avformat|avutil|avdevice|avfilter|swresample|swscale)[-.]')
+UNUSED_DIRS = {'qml', 'assetimporters', 'canbus', 'geometryloaders', 'geoservices', 'multimedia', 'position',
+               'renderers', 'renderplugins', 'sceneparsers', 'scxmldatamodel', 'sensors', 'texttospeech',
+               'webview'}
+
+
+def prune_qt(root):
+    """Toglie dalla cartella compilata le parti di Qt non usate. Ritorna i byte liberati."""
+    freed = 0
+    for top, dirs, files in os.walk(root, topdown=True):
+        if 'PySide6' not in top.replace('\\', '/').split('/'):
+            continue
+        for d in list(dirs):
+            if d in UNUSED_DIRS or _UNUSED_RE.match(d) or d.startswith(('QtWebEngine', 'Qt3D')):
+                full = os.path.join(top, d)
+                freed += sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(full) for f in fs)
+                shutil.rmtree(full)
+                dirs.remove(d)
+        for f in files:
+            if _UNUSED_RE.match(f) or _FFMPEG_RE.match(f) or f.startswith('QtWebEngineProcess'):
+                full = os.path.join(top, f)
+                freed += os.path.getsize(full)
+                os.remove(full)
+    return freed
+
+
+class build_exe(_build_exe):
+    """build_exe di cx_Freeze, poi toglie le parti di Qt non usate (vale anche per bdist_mac,
+    bdist_dmg e bdist_appimage, che lo eseguono prima di creare il pacchetto)."""
+    def run(self):
+        super().run()
+        freed = prune_qt(self.build_exe)
+        print('prune_qt: tolti %.1f MB di Qt non usato' % (freed / 1e6))
+
 
 options = {'build_exe': build_exe_options}
 if WIN:
@@ -79,6 +127,7 @@ setup(
     description='Regex search and replace in files',
     author='Gualino',                   # 'Azienda' nelle proprieta' del file .exe
     options=options,
+    cmdclass={'build_exe': build_exe},
     # sr.py per primo: su Mac il .app avvia il primo
     executables=[Executable(
         'sr.py',
