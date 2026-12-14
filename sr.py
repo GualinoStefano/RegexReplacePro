@@ -42,8 +42,6 @@ from SrObjects import report, grabber, srcore, mpworker  # noqa: E402
 POLL_MS = 100  # frequenza di aggiornamento della GUI durante la ricerca
 FLUSH_COST_FACTOR = 4   # dopo un aggiornamento della lista costato t, il prossimo tra almeno 4*t
 FLUSH_MAX_WAIT = 2.0    # ... ma mai piu' di 2 s tra un aggiornamento e l'altro
-# pagina donazioni (sorgente: web/donation.html, da pubblicare a questo indirizzo)
-DONATION_URL = 'http://www.gualino.com/rsr_make_donation.php'
 # donazione diretta: pagina Donate di PayPal (conto Business "Stefano Gualino"). L'importo lo sceglie chi
 # dona sulla pagina di PayPal (10, 20, 30 euro o un altro): PayPal ignora quello passato nel link.
 PAYPAL_DONATE_URL = 'https://www.paypal.com/donate/?hosted_button_id=5KCSPB4N2L8S6'
@@ -575,7 +573,7 @@ class MainWindow(QtWidgets.QMainWindow):
         m = mb.addMenu(tr('&Help'))
         act(m, tr('Regex tutorial') + '…', self.open_regex_tutorial, 'F1')
         m.addSeparator()
-        act(m, tr('Donate…'), lambda: QtGui.QDesktopServices.openUrl(QtCore.QUrl(DONATION_URL)))
+        act(m, tr('Donate…'), self.donate)
         m.addSeparator()
         act(m, tr('About'), self.openAboutDialog)
 

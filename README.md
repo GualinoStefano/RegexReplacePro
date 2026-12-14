@@ -232,7 +232,7 @@ python tests\test_report.py
 | `installer/` | Inno Setup script, wizard artwork, signing certificate |
 | `tools/` | translation check, icon and artwork generators, signing script |
 | `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`) and `make_samples.py` (sample files) |
-| `web/donation.html` | PayPal donation page (Italian/English, single file), published at `www.gualino.com/rsr_make_donation.php` and opened from *Help → Donate* |
+| `web/donation.html` | PayPal donation page (Italian/English, single file), published at `www.gualino.com/rsr_make_donation.php` (*Help → Donate* and the *Donate* button open PayPal directly) |
 
 ## License
 
