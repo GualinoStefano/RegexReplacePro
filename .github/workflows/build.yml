@@ -2,13 +2,22 @@
 # programmi di installazione: Setup .exe (Windows), .AppImage (Linux), .dmg (Mac).
 # Si lancia a mano: GitHub > Actions > build > Run workflow. I file si scaricano in fondo
 # alla pagina dell'esecuzione (Artifacts).
+# Release automatica: spunta "Pubblica la Release" in Run workflow. Alla fine GitHub crea la Release
+# v<versione di version.py>, con le note di RELEASE_NOTES.md e i 6 file (Setup, zip Windows, AppImage,
+# tar.gz, i due .dmg). Se la Release esiste gia', ne sostituisce i file.
 #
 # Firma (solo Windows): se nel repository ci sono i segreti CERT_PFX (il certificato .pfx in base64)
 # e CERT_PASSWORD, programma, rdr.exe, Setup e disinstallatore vengono firmati "Gualino".
 # Attestazione: ogni file riceve una ricevuta firmata da GitHub che dimostra da quale codice e
 # da quale esecuzione e' stato compilato (verifica: gh attestation verify FILE -R GualinoStefano/RegexReplacePro).
 name: build
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: 'Pubblica la Release (versione di version.py) con i file compilati'
+        type: boolean
+        default: false
 permissions:
   contents: read
   id-token: write          # attestazione
@@ -115,3 +124,32 @@ jobs:
             build/*.AppImage
             build/*.dmg
           if-no-files-found: error
+
+  release:
+    needs: build
+    if: inputs.release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write          # creare la Release e caricarne i file
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Pubblica la Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION=$(python3 -c "import version; print(version.version)")
+          TAG="v$VERSION"
+          FILES=$(ls dist/*-setup.exe dist/*-windows-x64.zip dist/*.AppImage dist/*.tar.gz dist/*.dmg)
+          echo "$FILES"
+          [ "$(echo "$FILES" | wc -l)" -eq 6 ] || { echo "Attesi 6 file"; exit 1; }
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" $FILES --clobber
+          else
+            gh release create "$TAG" $FILES --title "RegexReplace Pro $VERSION" \
+              --notes-file RELEASE_NOTES.md --target "$GITHUB_SHA" --latest
+          fi
+          echo "https://github.com/$GITHUB_REPOSITORY/releases/tag/$TAG"
