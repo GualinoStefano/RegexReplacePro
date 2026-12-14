@@ -5,7 +5,9 @@ zip/tar archives and in Office and PDF documents (search only), with a live prev
 
 Runs on Windows, Linux and macOS. Free and open source (GPL 3.0).
 
-![RegexReplace Pro: results on the left, file preview and replace preview on the right](docs/screenshots/main.png)
+![RegexReplace Pro in 20 seconds: a regex renames functions in a whole project, with preview and replace](docs/screenshots/demo.gif)
+
+*In 20 seconds: type a regex, search, preview every change, replace all files at once.*
 
 > Formerly called *Regex Discover And Replace*. On first start the program moves the settings of the old
 > version to the new folder, and the installer replaces the old installation, so upgrading loses nothing.
