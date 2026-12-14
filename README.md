@@ -5,6 +5,8 @@ zip/tar archives and in Office and PDF documents (search only), with a live prev
 
 Runs on Windows, Linux and macOS. Free and open source (GPL 3.0).
 
+![RegexReplace Pro: results on the left, file preview and replace preview on the right](docs/screenshots/main.png)
+
 > Formerly called *Regex Discover And Replace*. On first start the program moves the settings of the old
 > version to the new folder, and the installer replaces the old installation, so upgrading loses nothing.
 
@@ -15,6 +17,32 @@ Ready-made builds are on the [Releases](https://github.com/GualinoStefano/RegexR
 - **Windows**: `RegexReplacePro-<version>-setup.exe` (installer) or the portable `.zip`
 - **Linux**: `.AppImage` (one file: `chmod +x`, then double-click) or `.tar.gz`
 - **macOS**: `.dmg` for Apple Silicon or Intel
+
+## Screenshots
+
+**Rename a function in a whole project with a regex.** `getUser(\w+)\(` finds `getUserName(`,
+`getUserEmail(` and `getUserOrders(`; the replacement `fetchUser\2(` reuses the captured part.
+Every match is listed on the left with its file and line; on the right the file is shown with the
+matches highlighted, and the *Replace preview* shows each line before (−) and after (+) the change.
+Untick a file or a single match to leave it out of *Replace in checked*.
+
+![Regex search with replace preview](docs/screenshots/main.png)
+
+**Plain text, dark theme.** Here an old server address is replaced everywhere it appears: in code,
+configuration files, HTML and Markdown. The program has over 70 light and dark themes (*View → Theme…*).
+
+![Plain text search in the dark theme](docs/screenshots/main-dark.png)
+
+**Regex helper (F2).** Explains the expression part by part, tries it on your own text and shows the
+result of the replacement before you touch any file. On the left, ready-made patterns for e-mail
+addresses, URLs, dates, numbers and more.
+
+![Regex helper](docs/screenshots/regex-helper.png)
+
+**Regex tutorial (F1).** Eleven short lessons, from the basics to recipes for code, with examples you
+can open in the Regex helper with one click.
+
+![Regex tutorial](docs/screenshots/tutorial.png)
 
 ## Features
 
