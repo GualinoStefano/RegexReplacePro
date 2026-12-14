@@ -202,6 +202,7 @@ class PreviewPane(QtWidgets.QWidget):
         self._long = []          # righe troppo lunghe: (inizio, fine) in _text
         self._wide = []          # posizioni mostrate dei caratteri che per Qt ne valgono due (es. emoji)
         self._cuts = None        # tratti non mostrati: (inizio, fine) in _text; None = testo da mostrare
+        self._sig = None         # impronta di _raw (textcodec.text_signature), calcolata se serve
 
     # ------------------------------------------------------------ caricamento
     def _read(self, path, sub):
@@ -243,6 +244,7 @@ class PreviewPane(QtWidgets.QWidget):
             raw, self._enc = textcodec.decode_bytes(
                 data, str(s['auto_encoding']) == '1', [s['encoding%d' % i] for i in range(1, 5)])
         self._raw = raw
+        self._sig = None
         crlf, i = [], raw.find('\r\n')
         while i >= 0:
             crlf.append(i)
@@ -418,7 +420,24 @@ class PreviewPane(QtWidgets.QWidget):
             return
         if not self._load(r['path'], r['sub']):
             return
-        self._show_text(m[5] - bisect.bisect_left(self._crlf, m[5]) if m is not None else 0)
+        # dopo una sostituzione i match descrivono il file di prima: sul file scritto si evidenzia
+        # il testo nuovo (r['after']); se il file e' cambiato ancora (Annulla, altri programmi) i vecchi
+        after = r.get('after')
+        if after is not None:
+            if self._sig is None:
+                self._sig = textcodec.text_signature(self._raw)
+            if self._sig != r.get('after_sig'):
+                after = None
+
+        def span(i, mm):
+            if after is not None and 2 * i + 1 < len(after):
+                return after[2 * i], after[2 * i + 1]
+            return mm[5], mm[6]
+        if m is not None:
+            ms = r['matches']
+            cur = next((i for i in range(len(ms)) if ms[i][5] == m[5]), len(ms))
+            ms_, me_ = span(cur, m)
+        self._show_text(ms_ - bisect.bisect_left(self._crlf, ms_) if m is not None else 0)
         nl = 'CRLF' if self._crlf else 'LF'
         self.info.setText(tr('%s · %s · %s matches') % (self._enc, nl, r['count']))
 
@@ -428,11 +447,12 @@ class PreviewPane(QtWidgets.QWidget):
         bg = theme.color('match_bg')
         bg.setAlpha(110)
         fmt_all.setBackground(bg)
-        for mm in r['matches'][:MAX_HIGHLIGHTS]:
+        for i, mm in enumerate(r['matches'][:MAX_HIGHLIGHTS]):
+            a, b = span(i, mm)
             sel = QtWidgets.QTextEdit.ExtraSelection()
             cur = self.view.textCursor()
-            cur.setPosition(self._pos(mm[5]))
-            cur.setPosition(self._pos(mm[6]), QtGui.QTextCursor.KeepAnchor)
+            cur.setPosition(self._pos(a))
+            cur.setPosition(self._pos(b), QtGui.QTextCursor.KeepAnchor)
             if not cur.hasSelection():
                 continue
             sel.cursor = cur
@@ -445,7 +465,7 @@ class PreviewPane(QtWidgets.QWidget):
             lf.setBackground(theme.color('hover'))
             lf.setProperty(QtGui.QTextFormat.FullWidthSelection, True)
             c = self.view.textCursor()
-            c.setPosition(self._pos(m[5]))
+            c.setPosition(self._pos(ms_))
             line.cursor = c
             line.format = lf
             cur_sel = QtWidgets.QTextEdit.ExtraSelection()
@@ -454,14 +474,14 @@ class PreviewPane(QtWidgets.QWidget):
             cf.setForeground(theme.color('match_text'))
             cf.setFontWeight(QtGui.QFont.Bold)
             cc = self.view.textCursor()
-            cc.setPosition(self._pos(m[5]))
-            cc.setPosition(self._pos(m[6]), QtGui.QTextCursor.KeepAnchor)
+            cc.setPosition(self._pos(ms_))
+            cc.setPosition(self._pos(me_), QtGui.QTextCursor.KeepAnchor)
             cur_sel.cursor = cc
             cur_sel.format = cf
             sels = [line] + sels + [cur_sel]
             self.view.current_line = c.blockNumber()
             nav = self.view.textCursor()
-            nav.setPosition(self._pos(m[5]))
+            nav.setPosition(self._pos(ms_))
             self.view.setTextCursor(nav)
             self.view.centerCursor()
         self.view.setExtraSelections(sels)
@@ -472,6 +492,9 @@ class PreviewPane(QtWidgets.QWidget):
                 theme.C['muted'], escape(tr('%s document: search only. Replace never modifies Office or PDF files.')
                                          % self._enc)))
             self.replaceBox.setVisible(True)
+            return
+        if after is not None:
+            self.replaceBox.setVisible(False)    # gia' sostituito: niente anteprima "prima/dopo"
             return
         self._show_replace(m, regex, replace)
 

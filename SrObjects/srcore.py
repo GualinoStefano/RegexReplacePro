@@ -12,6 +12,7 @@ import tarfile
 import tempfile
 import time
 import zipfile
+from array import array
 from collections import OrderedDict, deque
 from concurrent.futures import ThreadPoolExecutor
 
@@ -184,9 +185,37 @@ class SrCore(QtCore.QThread):
     def processFileContent(self, fname, text, sub_name='', encoding=''):
         """Cerca nel testo e accoda il risultato. Ritorna il numero di match."""
         count, matches = mpworker.search_text(self.regex, text, self._check_stop, self._store())
+        self._found = None
         if count:
-            self._account(mpworker.make_result(fname, sub_name, count, encoding, matches))
+            self._found = self._account(mpworker.make_result(fname, sub_name, count, encoding, matches))
         return count
+
+    def _substitute(self, text, skipped=None, track=0):
+        """Sostituisce i match (tranne quelli con skipped(i) vero).
+        -> (testo nuovo, sostituzioni, inizio e fine nel testo nuovo dei primi `track` sostituiti)"""
+        replace = self.replace
+        out, last, n, pos, spans = [], 0, 0, 0, array('q')
+        for i, m in enumerate(self.regex.finditer(text)):
+            if skipped is not None and skipped(i):
+                continue
+            rep = replace(m) if callable(replace) else m.expand(replace)
+            pos += m.start() - last
+            if n < track:
+                spans.extend((pos, pos + len(rep)))
+            out += (text[last:m.start()], rep)
+            pos += len(rep)
+            last = m.end()
+            n += 1
+        out.append(text[last:])
+        return ''.join(out), n, spans
+
+    @staticmethod
+    def _mark_after(r, new_text, spans):
+        """Il risultato descrive il file prima della sostituzione: l'anteprima, sul file nuovo,
+        evidenzia il testo sostituito (r['after']) se il file e' ancora quello scritto (r['after_sig'])."""
+        if r is not None and spans:
+            r['after'] = spans
+            r['after_sig'] = textcodec.text_signature(new_text)
 
     # ------------------------------------------------------------ tetto ai risultati
     def _store(self):
@@ -204,6 +233,7 @@ class SrCore(QtCore.QThread):
         if r['more']:
             self.truncated = self.truncated or self.shown_rows >= self.max_total
         self.pending.append(r)
+        return r
 
     def _process_bytes(self, display_name, data, sub_name=''):
         """Ritorna i nuovi bytes se la sostituzione ha modificato il contenuto, altrimenti None."""
@@ -220,9 +250,11 @@ class SrCore(QtCore.QThread):
         found = self.processFileContent(display_name, text, sub_name, enc)
         if not (found and self.doReplace):
             return None
-        new_text, n = self.regex.subn(self.replace, text)
+        r = self._found
+        new_text, n, spans = self._substitute(text, track=len(r['matches']) if r else 0)
         if not n or new_text == text:
             return None
+        self._mark_after(r, new_text, spans)
         return self._encode(display_name, new_text, enc)
 
     def _replace_picked(self, path, sub, text, enc, skip, old):
@@ -238,21 +270,12 @@ class SrCore(QtCore.QThread):
 
         def skipped(i):
             return i in skip or (rest and i >= listed)
-        replace = self.replace
-        out, last, n = [], 0, 0
-        for i, m in enumerate(self.regex.finditer(text)):
-            if skipped(i):
-                continue
-            out += (text[last:m.start()], replace(m) if callable(replace) else m.expand(replace))
-            last = m.end()
-            n += 1
-        out.append(text[last:])
+        kept = matches.without(skipped) if self._store() else mpworker.MatchList()
+        # i sostituiti elencati (kept) vengono prima degli altri: i primi len(kept)
+        new_text, n, spans = self._substitute(text, skipped, len(kept))
         if n:
-            kept = matches.without(skipped)
-            if not self._store():
-                kept = mpworker.MatchList()
-            self._account(mpworker.make_result(path, sub, n, enc, kept))
-        return ''.join(out), n
+            self._mark_after(self._account(mpworker.make_result(path, sub, n, enc, kept)), new_text, spans)
+        return new_text, n
 
     def _encode(self, display_name, new_text, enc):
         try:

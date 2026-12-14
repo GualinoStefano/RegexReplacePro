@@ -276,10 +276,44 @@ def paths(parent, d):
     check('... e mai nella versione portatile', not apppaths.migrate_old_data(os.path.join(d, 'build')))
 
 
+def after(parent, d):
+    print('Dopo la sostituzione (posizioni del testo nuovo):')
+    import textcodec
+    p = os.path.join(d, 'u.js')
+    src = 'import { getUserName } from "x";\r\nà = getUserEmail(id) + getUserName(1);\r\n'
+    with open(p, 'wb') as f:
+        f.write(src.encode('cp1252'))
+
+    def text():
+        with open(p, 'rb') as f:
+            return textcodec.decode_bytes(f.read(), False, ['cp1252'])[0]
+
+    def spans_ok(r, want):
+        new, a = text(), r.get('after')
+        got = [new[a[2 * i]:a[2 * i + 1]] for i in range(len(a) // 2)] if a else []
+        return got == want and r.get('after_sig') == textcodec.text_signature(new), got
+
+    c, res, _ = core(parent, [p], r'getUser(\w+)', r'fetchUser\2', True, True)
+    ok, got = spans_ok(res[(p, '')], ['fetchUserName', 'fetchUserEmail', 'fetchUserName'])
+    check('regex: testo nuovo nelle posizioni registrate', ok, got)
+    srcore.restore_undo(c.undo)
+    c, res, _ = core(parent, [p], 'getUser', 'u', True)
+    ok, got = spans_ok(res[(p, '')], ['u', 'u', 'u'])
+    check('sostituzione piu\' corta', ok, got)
+    srcore.restore_undo(c.undo)
+    _, found, _ = core(parent, [p], 'getUser')
+    c, res, _ = core(parent, [p], 'getUser', 'loadTheUser', True, sel={(p, ''): (frozenset({1}), found[(p, '')])})
+    ok, got = spans_ok(res[(p, '')], ['loadTheUser', 'loadTheUser'])
+    check('solo spuntati: posizioni dei soli sostituiti', ok and 'getUserEmail' in text(), got)
+    srcore.restore_undo(c.undo)
+    _, res, _ = core(parent, [p], 'getUser')
+    check('sola ricerca: niente posizioni "dopo"', 'after' not in res[(p, '')])
+
+
 def main():
     QtCore.QCoreApplication.instance() or QtCore.QCoreApplication([])
     parent = _Parent()
-    for part in (picked, many, ignore, region, paths):
+    for part in (picked, after, many, ignore, region, paths):
         d = tempfile.mkdtemp(prefix='pysr_feat_')
         try:
             part(parent, d)

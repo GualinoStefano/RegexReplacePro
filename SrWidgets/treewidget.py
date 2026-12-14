@@ -336,6 +336,8 @@ class ResultsModel(QtCore.QAbstractItemModel):
         elif new < old:
             self.beginRemoveRows(top, new, old - 1)
         r['count'], r['matches'], r['more'], r['skip'] = count, matches, more, skip or None
+        r.pop('after', None)       # ora i match descrivono il file com'e'
+        r.pop('after_sig', None)
         if new > old:
             self.endInsertRows()
         elif new < old:

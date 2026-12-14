@@ -11,6 +11,7 @@ Strategia (veloce e senza perdita di dati):
      byte, quindi una sostituzione non corrompe mai il file.
 """
 import codecs
+import zlib
 
 try:  # molto veloce (C), opzionale
     import cchardet as _cchardet
@@ -156,3 +157,8 @@ def decode_bytes(data, auto=True, candidates=()):
 def encode_text(text, encoding):
     """testo -> bytes nella codifica originale (BOM incluso per utf-8-sig/16/32)."""
     return text.encode(encoding)
+
+
+def text_signature(text):
+    """Impronta di un testo, per riconoscere un file ancora uguale a come e' stato scritto."""
+    return zlib.crc32(text.encode('utf-8', 'surrogatepass'))

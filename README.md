@@ -242,6 +242,7 @@ Settings are stored in `~/.config/RegexReplacePro` (Linux) and
 python tests\test_engine.py
 python tests\test_features.py
 python tests\test_report.py
+python tests\test_preview.py
 ```
 
 ## Project structure
@@ -261,7 +262,7 @@ python tests\test_report.py
 | `lang/` | translations |
 | `installer/` | Inno Setup script, wizard artwork, signing certificate |
 | `tools/` | translation check, icon and artwork generators, signing script |
-| `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`) and `make_samples.py` (sample files) |
+| `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`, `test_preview.py`) and `make_samples.py` (sample files) |
 | `web/donation.html` | PayPal donation page (Italian/English, single file), published at `www.gualino.com/rsr_make_donation.php` (*Help → Donate* and the *Donate* button open PayPal directly) |
 
 ## License
