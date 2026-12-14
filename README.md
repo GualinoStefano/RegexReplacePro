@@ -242,3 +242,13 @@ same license.
 
 The program is free. If you find it useful, you can support its development with a donation
 (*Donate* button, or [donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=5KCSPB4N2L8S6)).
+
+## In other languages
+
+- **Italiano:** cerca e sostituisci con espressioni regolari (regex) in migliaia di file: programma gratuito per Windows, Linux e macOS.
+- **Deutsch:** Suchen und Ersetzen mit regulären Ausdrücken (Regex) in Tausenden von Dateien: kostenloses Programm für Windows, Linux und macOS.
+- **Español:** buscar y reemplazar con expresiones regulares (regex) en miles de archivos: programa gratuito para Windows, Linux y macOS.
+- **Français :** rechercher et remplacer avec des expressions régulières (regex) dans des milliers de fichiers : logiciel gratuit pour Windows, Linux et macOS.
+- **Português:** localizar e substituir com expressões regulares (regex) em milhares de arquivos: programa gratuito para Windows, Linux e macOS.
+- **Nederlands:** zoeken en vervangen met reguliere expressies (regex) in duizenden bestanden: gratis programma voor Windows, Linux en macOS.
+- **Polski:** znajdź i zamień z użyciem wyrażeń regularnych (regex) w tysiącach plików: darmowy program dla Windows, Linux i macOS.
