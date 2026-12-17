@@ -1,0 +1,393 @@
+# RegexReplace Pro: instrukcja obsługi
+
+{{LANGUAGES}}
+
+Ta instrukcja krok po kroku wyjaśnia, jak korzystać z programu. Przyciski i menu mają nazwy, jakie program
+wyświetla w tym języku. Listę funkcji, pliki do pobrania i budowanie ze źródeł opisuje [README](../README.md).
+
+## Spis treści
+
+1. [Instalacja i uruchomienie](#s1)
+2. [Okno główne](#s2)
+3. [Pierwsze wyszukiwanie](#s3)
+4. [Opcje wyszukiwania](#s4)
+5. [Wybór plików](#s5)
+6. [Czytanie wyników](#s6)
+7. [Zamiana](#s7)
+8. [Cofanie i kopie zapasowe](#s8)
+9. [Wyrażenia regularne](#s9)
+10. [Wielokrotna zamiana](#s10)
+11. [Edycja plików](#s11)
+12. [Zapisane wyszukiwania i historia](#s12)
+13. [Eksport wyników](#s13)
+14. [Ustawienia](#s14)
+15. [Wiersz poleceń](#s15)
+16. [Skróty klawiszowe](#s16)
+17. [Pytania i problemy](#s17)
+
+---
+
+<a name="s1"></a>
+
+## 1. Instalacja i uruchomienie
+
+Pobierz plik dla swojego systemu ze strony
+[Releases](https://github.com/GualinoStefano/RegexReplacePro/releases).
+
+- **Windows, instalator** (`…-setup.exe`): uruchom go, wybierz język oraz instalację tylko dla siebie (bez hasła
+  administratora) lub dla wszystkich użytkowników. Możesz dodać ikonę na pulpicie.
+- **Windows, wersja przenośna** (`…-windows-x64.zip`): rozpakuj ją w dowolnym miejscu, nawet na pendrivie, i uruchom
+  `RegexReplacePro.exe`. Ustawienia są zapisywane w `settings.dat`, obok programu.
+- **Linux**: nadaj plikowi `.AppImage` prawo wykonywania (`chmod +x`) i kliknij go dwukrotnie.
+- **macOS**: otwórz `.dmg` i przeciągnij aplikację do *Aplikacji*. Za pierwszym razem kliknij prawym przyciskiem i
+  wybierz *Otwórz*.
+
+W systemie Windows program jest podpisany osobistym certyfikatem, więc Windows może zgłosić *nieznanego wydawcę*.
+Jeśli pojawi się SmartScreen, kliknij *Więcej informacji → Uruchom mimo to*.
+
+Język programu można zmienić w dowolnej chwili w *{{&View}} → {{Language}}*.
+
+**Wyszukiwanie z Eksploratora plików (Windows).** W *{{&Tools}} → {{Settings…}} → {{General}}* zaznacz
+*{{Explorer menu}}*. Potem możesz kliknąć prawym przyciskiem dowolny folder i wybrać
+*{{Search here with RegexReplace Pro}}*.
+
+<a name="s2"></a>
+
+## 2. Okno główne
+
+![Okno główne](screenshots/main.png)
+
+Od góry do dołu:
+
+| Element | Do czego służy |
+|---|---|
+| **{{Find}}** | Tekst lub wyrażenie regularne do wyszukania. |
+| **{{Replace}}** | Tekst zastępujący. Zostaw puste, aby usunąć znalezione fragmenty. |
+| **{{In folder}}** | Folder do przeszukania. Wpisz go, wybierz przez *{{Browse…}}* albo przeciągnij na pole folder z Eksploratora. |
+| **{{Files}}** | Maski plików: które pliki przeszukać, np. `*.py;*.js`. Puste oznacza wszystkie pliki. |
+| **{{Exclude}}** | Foldery do pominięcia, np. `.git;node_modules`. |
+| Przyciski opcji | *{{Ignore case}}*, *{{Whole word}}*, *{{Regex}}*, *{{Dot all}}*, *{{Subfolders}}*, *{{Archives}}*, *{{Office}}*, *{{PDF}}* (zob. [rozdział 4](#s4)). |
+| **{{Search}}**, **{{Replace all}}**, **{{Replace in checked}}** | Trzy główne polecenia. |
+| Lista wyników (po lewej) | Każdy znaleziony plik, a pod nim znalezione wiersze. |
+| **{{Filter results…}}** | Pole nad listą, które ukrywa nieinteresujące wyniki. |
+| Podgląd (po prawej) | Wybrany plik z numerami wierszy i wyróżnionymi trafieniami. |
+| Pasek stanu (na dole) | Postęp, czas, liczba plików i trafień, przycisk *{{Stop}}*. |
+
+Obok pól są małe przyciski:
+
+- **zegar**: ostatnie wpisy w tym polu;
+- **gwiazdka**: *{{Saved searches}}* ([rozdział 12](#s12));
+- **.\*?**: *{{Regex helper}}* ([rozdział 9](#s9));
+- **A→B**: *{{Multiple replace}}* ([rozdział 10](#s10));
+- **{{Filters}}**: tylko pliki o określonej dacie lub rozmiarze ([rozdział 5](#s5)).
+
+Linię między wynikami a podglądem można przeciągać, aby zmienić ich rozmiar. **F4** ukrywa lub pokazuje podgląd
+(*{{&View}} → {{Preview panel}}*).
+
+<a name="s3"></a>
+
+## 3. Pierwsze wyszukiwanie
+
+1. W polu **{{Find}}** wpisz szukane słowo, np. `TODO`.
+2. W polu **{{In folder}}** wybierz folder swojego projektu.
+3. W polu **{{Files}}** wpisz `*.txt` (lub zostaw puste, aby przeszukać wszystkie pliki).
+4. Naciśnij **Enter** lub kliknij **{{Search}}**.
+
+Wyniki pojawiają się już w trakcie wyszukiwania. **Esc** (lub *{{Stop}}*) je zatrzymuje. Kliknij wiersz po lewej, a
+podgląd po prawej pokaże go w pliku; **F3** i **Shift+F3** przechodzą do następnego i poprzedniego trafienia.
+
+*{{Search}}* nigdy niczego nie zmienia: możesz wyszukiwać dowolnie wiele razy bez ryzyka.
+
+<a name="s4"></a>
+
+## 4. Opcje wyszukiwania
+
+| Opcja | Znaczenie |
+|---|---|
+| **{{Ignore case}}** | `Nazwa`, `nazwa` i `NAZWA` są takie same. |
+| **{{Whole word}}** | Znajduje `cat`, ale nie `category`. Tylko przy wyszukiwaniu zwykłego tekstu; w wyrażeniu regularnym użyj `\b`. |
+| **{{Regex}}** | *{{Find}}* jest wyrażeniem regularnym (składnia Pythona), a nie zwykłym tekstem. |
+| **{{Dot all}}** | Z *{{Regex}}* kropka `.` pasuje także do końca wiersza, więc trafienie może obejmować kilka wierszy. |
+| **{{Subfolders}}** | Przeszukuje także foldery wewnątrz wybranego folderu. |
+| **{{Archives}}** | Przeszukuje także `.zip`, `.tar`, `.tar.gz`, `.tgz` i `.tar.bz2` i może w nich zamieniać. |
+| **{{Office}}** | Przeszukuje także dokumenty Word, Excel, PowerPoint i LibreOffice. **Tylko wyszukiwanie.** |
+| **{{PDF}}** | Przeszukuje także pliki PDF. **Tylko wyszukiwanie.** |
+
+Dokumenty *{{Office}}* i *{{PDF}}* są przeszukiwane nawet wtedy, gdy nie ma ich w masce plików, ale **nigdy nie są
+modyfikowane**: zamiana je pomija, a program o tym informuje.
+
+<a name="s5"></a>
+
+## 5. Wybór plików
+
+**Maski plików** (*{{Files}}*). Jeden lub więcej wzorców rozdzielonych `;`, stosowanych do nazwy pliku:
+
+| Maska | Przeszukiwane pliki |
+|---|---|
+| *(puste)* | wszystkie pliki |
+| `*.py` | pliki Pythona |
+| `*.html;*.css;*.js` | strony WWW, style i skrypty |
+| `config.*` | `config.ini`, `config.json`, … |
+| `report_??.txt` | `report_01.txt`, `report_AB.txt`, … (`?` to jeden znak) |
+
+**{{Exclude}}.** Nazwy folderów do pominięcia, rozdzielone `;`, z dozwolonymi `*` i `?`. Domyślnie pomijane są
+`.git`, `.hg`, `.svn`, `node_modules`, `__pycache__`, `.venv`, `venv`, `.idea` i `.vs`.
+
+Przycisk **{{Filters}}**:
+
+- **{{Modified in the last (days)}}**: tylko nowsze pliki;
+- **{{Size at least}} / {{Size at most}}**: tylko pliki o określonym rozmiarze;
+- **{{Skip what .gitignore excludes}}**: dla programistów, uwzględnia pliki `.gitignore` projektu.
+
+Filtry pozostają aktywne, dopóki ich nie wyczyścisz (*{{Reset}}*). Gdy wykluczają pliki, przycisk *{{Filters}}* jest
+wyróżniony, więc zawsze wiesz, że są włączone.
+
+<a name="s6"></a>
+
+## 6. Czytanie wyników
+
+Każdy plik na liście pokazuje liczbę trafień; rozwiń go, aby zobaczyć wiersze. Podsumowanie nad listą podaje sumy.
+
+**Podgląd** pokazuje cały plik z numerami wierszy, kodowaniem i rodzajem końców wiersza, a każde trafienie jest
+wyróżnione. Gdy pole *{{Replace}}* jest wypełnione, ramka pod podglądem pokazuje wybrany wiersz przed (−) i po (+)
+zmianie, dzięki czemu sprawdzisz wynik, zanim jakikolwiek plik zostanie zmieniony.
+
+**{{Filter results…}}** (pole nad listą, **Ctrl+Shift+F**). Podczas pisania widoczne zostają tylko pliki i wiersze,
+które zawierają ten tekst:
+
+- sprawdza ścieżkę pliku i tekst wierszy wyników;
+- nie rozróżnia wielkości liter i traktuje tekst dosłownie (bez wyrażeń regularnych: `.py` oznacza ".py");
+- gdy pasuje nazwa pliku, wszystkie jego wiersze pozostają widoczne;
+- **×** w polu lub usunięcie tekstu znów pokazuje wszystko.
+
+Przykłady: przy tysiącach wyników wpisz `\test\`, aby zobaczyć tylko pliki w folderach *test*, albo `import`, aby
+zobaczyć tylko wiersze zawierające "import".
+
+> **Ważne.** Filtr zmienia tylko to, **co widzisz**. Nie zmienia tego, co zostanie zamienione: *{{Replace all}}*
+> zamienia we wszystkich znalezionych plikach, a *{{Replace in checked}}* we wszystkich zaznaczonych plikach, także
+> w tych ukrytych przez filtr. Aby pominąć plik, odznacz go i użyj *{{Replace in checked}}*.
+
+**Menu kontekstowe** listy: *{{Open in editor}}*, *{{Copy lines}}*, *{{Copy file path}}*, *{{Check selected}}*,
+*{{Uncheck selected}}*, *{{Check all}}*, *{{Uncheck all}}*, *{{Expand all}}*, *{{Collapse all}}*.
+
+**Bardzo duże wyniki.** Na liście jest co najwyżej 300 wierszy na plik i 100 000 wierszy łącznie; powyżej tej
+liczby trafienia są tylko liczone (podsumowanie o tym informuje). Zamiany i raporty zawsze obejmują wszystkie
+trafienia.
+
+<a name="s7"></a>
+
+## 7. Zamiana
+
+Są dwa sposoby:
+
+- **{{Replace all}}** (Ctrl+Shift+R): wyszukuje ponownie i zamienia **we wszystkich znalezionych plikach**,
+  zaznaczonych lub nie.
+- **{{Replace in checked}}**: zamienia tylko to, co zaznaczono w wynikach. Każdy plik i każdy wiersz ma własne pole
+  wyboru: odznacz to, co ma pozostać bez zmian. **Spacja** zaznacza lub odznacza wybrane wiersze.
+
+Przed zamianą program prosi o potwierdzenie i informuje, czy zostaną utworzone kopie zapasowe.
+
+Zalecany sposób pracy:
+
+1. wypełnij *{{Find}}* i *{{Replace}}* i kliknij **{{Search}}**;
+2. obejrzyj wyniki i ramkę przed/po pod podglądem;
+3. odznacz to, co nie powinno się zmienić;
+4. kliknij **{{Replace in checked}}**.
+
+Jeśli po wyszukiwaniu zmienisz *{{Find}}* lub opcje, *{{Replace in checked}}* poprosi o ponowne wyszukanie, aby
+nigdy nie zamienić czegoś innego niż zaznaczone. Plik zmieniony przez inny program po wyszukiwaniu pozostaje
+nietknięty.
+
+Pliki są zapisywane w oryginalnym kodowaniu i z oryginalnymi końcami wierszy (Windows lub Unix).
+
+<a name="s8"></a>
+
+## 8. Cofanie i kopie zapasowe
+
+- **Cofnij** (Ctrl+Z lub *{{&Search}} → {{&Undo last replace}}*) przywraca pliki zmienione przez ostatnią zamianę.
+  Działa do zamknięcia programu.
+- **Kopie zapasowe**: w *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* wybierz folder. Każdy plik jest
+  tam kopiowany, ze strukturą folderów, zanim zostanie zmieniony. Te kopie pozostają po zamknięciu programu.
+
+Przy ważnej pracy ustaw folder kopii zapasowych lub używaj systemu kontroli wersji, np. Git.
+
+<a name="s9"></a>
+
+## 9. Wyrażenia regularne
+
+Włącz **{{Regex}}**, aby używać wyrażeń regularnych (składnia `re` Pythona). Kilka przykładów:
+
+| Wyrażenie | Znajduje |
+|---|---|
+| `colou?r` | `color` i `colour` |
+| `\d+` | jedną lub więcej cyfr |
+| `\bv\d+\.\d+` | wersje typu `v1.2`, `v10.0` |
+| `^\s*#` | wiersze zaczynające się od `#` (komentarze) |
+| `\w+@\w+\.\w+` | proste adresy e-mail |
+| `(\d{2})/(\d{2})/(\d{4})` | daty typu `31/12/2026`, z trzema grupami |
+
+**Zamiana z grupami.** W polu *{{Replace}}* `\1` oznacza **całe trafienie**, a `\2`, `\3`, … to grupy w nawiasach
+Twojego wyrażenia, po kolei. Przykład: aby zmienić `31/12/2026` na `2026-12-31`:
+
+- {{Find}}: `(\d{2})/(\d{2})/(\d{4})`
+- {{Replace}}: `\4-\3-\2`
+
+`\n` w zamianie to nowy wiersz. Bez *{{Regex}}* tekst zamiany jest używany dokładnie tak, jak go wpisano.
+
+**{{Regex helper}}** (**F2** lub przycisk *.\*?*). Objaśnia wyrażenie kawałek po kawałku, pozwala wypróbować je na
+własnym tekście i pokazuje wynik zamiany, zanim jakikolwiek plik zostanie zmieniony. Po lewej są gotowe wzorce dla
+adresów e-mail, adresów URL, dat, liczb i innych.
+
+![Pomocnik wyrażeń regularnych](screenshots/regex-helper.png)
+
+**{{Regex tutorial}}** (**F1**, *{{&Help}} → {{Regex tutorial}}*). Jedenaście krótkich lekcji, od podstaw po zamiany z
+grupami. Każdy przykład otwiera się w pomocniku jednym kliknięciem.
+
+<a name="s10"></a>
+
+## 10. Wielokrotna zamiana
+
+Przycisk **A→B** (lub **Ctrl+M**): *{{Multiple replace}}*. Lista par szukaj → zamień, stosowanych razem w jednym
+przebiegu.
+
+- Każdy wiersz ma własne opcje *{{Regex}}*, *{{Ignore case}}* i *{{Whole word}}*.
+- Wszystkie wiersze działają na oryginalnym tekście, więc `A→B` i `B→A` naprawdę zamieniają dwa słowa miejscami.
+- Gdy dwa wiersze znajdują nakładający się tekst, wygrywa ten, który zaczyna się wcześniej, potem dłuższy.
+- Można wkleić wiersze z Excela albo importować i eksportować listę jako CSV (*{{Import…}}*, *{{Export…}}*).
+- **{{Search}}** pokazuje, co by się zmieniło; **{{Replace all}}** stosuje listę.
+
+Przykład: przetłumaczenie trzech etykiet na całej stronie WWW naraz:
+
+| {{Find}} | {{Replace}} |
+|---|---|
+| `Home` | `Strona główna` |
+| `Contact us` | `Kontakt` |
+| `Search` | `Szukaj` |
+
+<a name="s11"></a>
+
+## 11. Edycja plików
+
+- **Dwukrotne kliknięcie wiersza wyników**: plik otwiera się w Twoim edytorze w tym wierszu (Notepad++ przechodzi
+  do niego od razu). Edytor wybierzesz w *{{&Tools}} → {{Settings…}} → {{General}} → {{External editor}}*; bez niego
+  używany jest domyślny edytor tekstu.
+- **Dwukrotne kliknięcie w podglądzie** (lub *{{Edit here}}*): otwiera się szybki edytor z 30 wierszami wokół
+  klikniętego wiersza. **Ctrl+S** zapisuje, **Esc** zamyka. Zachowuje kodowanie i końce wierszy pliku i nie zmienia
+  pliku, jeśli w międzyczasie zmienił go inny program.
+
+<a name="s12"></a>
+
+## 12. Zapisane wyszukiwania i historia
+
+**{{Saved searches}}** (przycisk gwiazdki, **Ctrl+S**, aby zapisać, **Ctrl+O**, aby otworzyć). Przechowują szukany
+tekst, zamianę, folder, maski, opcje i filtry pod wybraną nazwą. Otwarcie wypełnia pola bez uruchamiania
+wyszukiwania, więc najpierw możesz je sprawdzić.
+
+**{{History}}.** Każde pole pamięta ostatnie wpisy (do 100). Kliknij przycisk zegara, aby je zobaczyć, lub zacznij
+pisać, aby dostać podpowiedzi. W *{{&Tools}} → {{History…}}* (**Ctrl+H**) możesz je edytować, zmieniać kolejność,
+usuwać lub czyścić.
+
+<a name="s13"></a>
+
+## 13. Eksport wyników
+
+*{{&File}} → {{Export results…}}* (**Ctrl+E**). Format zależy od wybranego rozszerzenia:
+
+- **Excel** (`.xlsx`): trafienia wyróżnione i z filtrami, a także arkusze z plikami, ustawieniami wyszukiwania i
+  ewentualnymi błędami;
+- **HTML**: jedna strona dla każdej przeglądarki, z klikalnymi ścieżkami;
+- **CSV**, **JSON** lub **tekst** dla innych programów.
+
+Raport zawsze zawiera wszystkie trafienia, także te ponad 300 wierszy na plik pokazywanych na liście.
+
+<a name="s14"></a>
+
+## 14. Ustawienia
+
+*{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Każda zmiana działa od razu.
+
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+  *{{Search processes}}*, *{{Explorer menu}}*.
+- **{{Encoding}}**: pliki są najpierw czytane jako UTF-8; jeśli to się nie uda, kodowanie jest wykrywane
+  automatycznie albo program próbuje po kolei preferowanych kodowań. Zmieniaj je tylko wtedy, gdy niektóre pliki
+  pokazują błędne znaki.
+- **{{History}}**: listy wcześniejszych wpisów każdego pola.
+
+**Motywy i języki.** *{{&View}} → {{Theme}}* oferuje ponad 70 jasnych i ciemnych motywów (najechanie pokazuje
+podgląd); *{{&View}} → {{Language}}* oferuje 47 języków. Oba mogą podążać za systemem Windows (*{{Same as Windows}}*).
+
+**Przeniesienie na inny komputer.** *{{&Tools}} → {{Export settings…}}* zapisuje wszystko (historię, zapisane
+wyszukiwania, opcje) w pliku; *{{&Tools}} → {{Import settings…}}* wczytuje go na drugim komputerze.
+
+**Gdzie są ustawienia:** `%APPDATA%\RegexReplacePro` (Windows z instalatorem), obok programu (wersja przenośna),
+`~/.config/RegexReplacePro` (Linux), `~/Library/Application Support/RegexReplacePro` (macOS).
+*{{&Tools}} → {{Open settings folder}}* otwiera ten folder.
+
+<a name="s15"></a>
+
+## 15. Wiersz poleceń
+
+`rdr` używa tego samego mechanizmu co okno, do skryptów i zadań zaplanowanych. `rdr --help` wyświetla wszystkie
+opcje.
+
+    rdr "TODO" C:\projekt -m "*.py;*.js"                wyszukiwanie
+    rdr -E "\bv\d+\.\d+" . -o wersje.xlsx               wyszukiwanie regex z raportem Excel
+    rdr "stary" . -r "nowy"                             pokazuje, co by się zmieniło
+    rdr "stary" . -r "nowy" --apply --backup D:\kopie   zamienia, zachowując kopie oryginałów
+    rdr --saved "Nazwa" -o raport.csv                   uruchamia wyszukiwanie zapisane w programie
+
+**Bez `--apply` nic nie jest zmieniane.** Zamian z wiersza poleceń nie da się cofnąć w oknie, więc używaj
+`--backup`. Kody wyjścia: 0 znaleziono, 1 nic nie znaleziono, 2 błędy.
+
+<a name="s16"></a>
+
+## 16. Skróty klawiszowe
+
+| Klawisz | Działanie |
+|---|---|
+| Enter (w polach) / Ctrl+Enter | {{Search}} |
+| Esc | {{Stop}} |
+| F3 / Shift+F3 | {{Next match}} / {{Previous match}} |
+| Ctrl+F | {{Find field}} |
+| Ctrl+Shift+F | {{Filter results}} |
+| Ctrl+Shift+R | {{Replace &all}} |
+| Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+M | {{Multiple replace}} |
+| Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
+| Ctrl+E | {{Export results…}} |
+| Ctrl+H | {{History…}} |
+| Ctrl+, | {{Settings…}} |
+| F1 | {{Regex tutorial}} |
+| F2 | {{Regex helper}} |
+| F4 | {{Preview panel}} |
+| Spacja | {{Check selected}} / {{Uncheck selected}} |
+| Ctrl+Q | {{E&xit}} |
+
+<a name="s17"></a>
+
+## 17. Pytania i problemy
+
+**Oczekiwanego pliku nie ma w wynikach.** Sprawdź maskę plików, pole *{{Exclude}}*, opcję *{{Subfolders}}* i
+przycisk *{{Filters}}* (wyróżniony, gdy jest aktywny). Sprawdź też, czy pole *{{Filter results…}}* jest puste.
+
+**Pliki Word, Excel lub PDF nie zostały zmienione.** Są tylko przeszukiwane: program nigdy ich nie zmienia.
+
+**Dziwne znaki w podglądzie.** Plik używa nietypowego kodowania: ustaw je w
+*{{&Tools}} → {{Settings…}} → {{Encoding}}*.
+
+**„Nieprawidłowe wyrażenie”.** Przy włączonym *{{Regex}}* znaki takie jak `( ) [ ] . * + ? \ |` mają specjalne
+znaczenie. Aby szukać ich dosłownie, poprzedź je znakiem `\` (`\.` znajduje kropkę) albo wyłącz *{{Regex}}*.
+
+**Pierwsze wyszukiwanie jest wolne.** Zwykle program antywirusowy sprawdza każdy plik przy otwarciu. Kolejne
+wyszukiwania w tym samym folderze są dużo szybsze dzięki pamięci podręcznej wyszukiwania.
+
+**Przez pomyłkę coś zamieniłem.** Naciśnij **Ctrl+Z** przed zamknięciem programu albo weź pliki z folderu kopii
+zapasowych.
+
+**Zgłoszenie problemu lub pomysłu:** otwórz [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) na
+GitHubie.
+
+---
+
+RegexReplace Pro to wolne oprogramowanie (GNU GPL 3.0). Jeśli Ci się przydaje, możesz wesprzeć jego rozwój
+[darowizną](https://www.paypal.com/donate/?hosted_button_id=5KCSPB4N2L8S6).

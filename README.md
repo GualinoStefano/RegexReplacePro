@@ -20,7 +20,7 @@ Ready-made builds are on the [Releases](https://github.com/GualinoStefano/RegexR
 - **Linux**: `.AppImage` (one file: `chmod +x`, then double-click) or `.tar.gz`
 - **macOS**: `.dmg` for Apple Silicon or Intel
 
-New to the program? The **[user manual](docs/MANUAL.md)** explains everything step by step, from the first
+New to the program? The **[user manual](docs/MANUAL.md)**, available in all 47 languages of the program, explains everything step by step, from the first
 search to regular expressions, multiple replace and undo.
 
 ## Screenshots
@@ -279,7 +279,7 @@ python tests\test_review.py
 | `installer/` | Inno Setup script, wizard artwork, signing certificate |
 | `tools/` | translation check, icon and artwork generators, signing script |
 | `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`, `test_preview.py`, `test_review.py`) and `make_samples.py` (sample files) |
-| `docs/` | user manual (`MANUAL.md`) and screenshots |
+| `docs/` | user manual in 47 languages (`MANUAL*.md`, generated from `docs/manual-src` by `tools/make_manuals.py`) and screenshots |
 | `web/donation.html` | PayPal donation page (Italian/English, single file), published at `www.gualino.com/rsr_make_donation.php` (*Help → Donate* and the *Donate* button open PayPal directly) |
 
 ## License
