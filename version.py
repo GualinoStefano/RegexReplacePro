@@ -1,2 +1,2 @@
 # -*- coding: utf-8 -*-
-version = '19.12.73'
+version = '19.12.74'
