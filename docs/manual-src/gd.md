@@ -161,14 +161,32 @@ Tha dà dhòigh ann:
 - **{{Replace all}}** (Ctrl+Shift+R): lorgaidh e a-rithist agus cuiridh e an àite **anns gach faidhle a chaidh a lorg**, le cromag no às aonais.
 - **{{Replace in checked}}**: cuiridh e an àite dìreach na tha le cromag sna toraidhean. Tha bogsa-cromaige fhèin aig gach faidhle is gach loidhne: thoir air falbh a' chromag on rud a dh'fheumas fuireach mar a tha e. Cuiridh **Space** cromag ris na loidhnichean a thagh thu no bheir e air falbh i.
 
-Mus cuir e an àite, iarraidh am prògram dearbhadh agus innsidh e an tèid lethbhreacan-glèidhidh a dhèanamh.
+**{{Replace preview}}.** Mus tèid dad a sgrìobhadh, seallaidh uinneag na h-atharraichean aon fhaidhle aig an aon àm.
+Cleachdaidh *{{Replace all}}*, *{{Replace in checked}}* agus *{{Multiple replace}}* i; nì *{{Replace all}}* lorg an
+toiseach. Airson gach faidhle, chì thu gach loidhne mar a tha i an-dràsta (−, a' cho-fhreagairt ann an dearg) agus mar
+a bhios i (+, an teacsa ùr ann an uaine). Seallaidh am bann-cinn an t-slighe, àireamh an fhaidhle às an àireamh
+iomlan agus cia mheud faidhle a chaidh a dhearbhadh mu thràth; innsidh an uinneag cuideachd an tèid
+lethbhreacan-glèidhidh a dhèanamh.
+
+- **{{Replace in this file}}** (Enter): dearbhaidh e am faidhle seo agus seallaidh e an ath fhear;
+- **{{Skip this file}}**: fàgaidh e am faidhle seo mar a tha e;
+- **{{Replace in all remaining files}}**: dearbhaidh e am faidhle seo agus a h-uile fear a leanas;
+- **{{Cancel}}**: cha chuir e dad an àite. Ma chaidh faidhlichean a dhearbhadh mu thràth, faighnichidh am prògram an
+  toiseach: *{{Replace}}* (na faidhlichean sin a-mhàin), *{{Replace nothing}}* no *{{Cancel}}* (air ais dhan
+  ro-shealladh).
+
+Cha tèid dad a sgrìobhadh gus an deireadh. Cha tèid sgrìobhainnean *{{Office}}* is *{{PDF}}* a shealltainn, oir chan
+atharraichear iad gu bràth. Thoir air falbh a' chromag o *{{Show this preview before every replace}}* gus an
+ro-shealladh a chur dheth, agus cuir air a-rithist e ann an *{{&Tools}} → {{Settings…}} → {{General}} →
+{{Replace preview}}*. Às aonais an ro-sheallaidh, chan iarr am prògram ach dearbhadh agus innsidh e an tèid
+lethbhreacan-glèidhidh a dhèanamh.
 
 An dòigh-obrach a mholar:
 
 1. lìon *{{Find}}* is *{{Replace}}* agus briog air **{{Search}}**;
 2. seall air na toraidhean agus air a' bhogsa ro/às dèidh fon ro-shealladh;
 3. thoir air falbh a' chromag on rud nach bu chòir atharrachadh;
-4. briog air **{{Replace in checked}}**.
+4. briog air **{{Replace all}}** no **{{Replace in checked}}** agus sgrùd gach faidhle ann an uinneag an ro-sheallaidh.
 
 Ma dh'atharraicheas tu *{{Find}}* no na roghainnean às dèidh an luirg, iarraidh *{{Replace in checked}}* ort lorg a-rithist, gus nach cuir e an àite rud sam bith ach na chuir thu cromag ris. Cha tèid suathadh ann am faidhle a dh'atharraich prògram eile às dèidh an luirg.
 
@@ -309,6 +327,7 @@ Cleachdaidh `rdr` an aon einnsean ris an uinneag, airson sgriobtaichean is obrai
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Space | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

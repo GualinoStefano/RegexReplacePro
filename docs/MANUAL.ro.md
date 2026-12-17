@@ -186,14 +186,29 @@ Există două moduri:
 - **Înlocuiește în cele bifate**: înlocuiește doar ce este bifat în rezultate. Fiecare fișier și fiecare linie are propria
   casetă: debifați ce trebuie să rămână neschimbat. **Bara de spațiu** bifează sau debifează liniile selectate.
 
-Înainte de înlocuire, programul cere confirmarea și spune dacă se vor face copii de rezervă.
+**Previzualizarea înlocuirii.** Înainte să se scrie ceva, o fereastră arată modificările fișier cu fișier. O folosesc
+*Înlocuiește tot*, *Înlocuiește în cele bifate* și *Înlocuire multiplă*; *Înlocuiește tot* face mai întâi o căutare.
+Pentru fiecare fișier vedeți fiecare linie așa cum este acum (−, potrivirea cu roșu) și cum va deveni (+, înlocuirea
+cu verde). Antetul arată calea, numărul fișierului din total și câte fișiere sunt deja confirmate; fereastra spune și
+dacă se vor face copii de siguranță.
+
+- **Înlocuiește în acest fișier** (Enter): confirmă acest fișier și îl arată pe următorul;
+- **Sari peste acest fișier**: lasă acest fișier neschimbat;
+- **Înlocuiește în toate fișierele rămase**: confirmă acest fișier și toate cele care urmează;
+- **Anulează**: nu înlocuiește nimic. Dacă unele fișiere sunt deja confirmate, programul întreabă mai întâi:
+  *Înlocuiește* (doar acele fișiere), *Nu înlocui nimic* sau *Anulează* (înapoi la previzualizare).
+
+Nimic nu se scrie până la sfârșit. Documentele *Office* și *PDF* nu sunt arătate, pentru că nu sunt modificate
+niciodată. Debifați *Afișează această previzualizare înainte de fiecare înlocuire* pentru a dezactiva previzualizarea și reactivați-o în
+*Instrumente → Setări → General → Previzualizarea înlocuirii*. Fără previzualizare, programul cere doar o
+confirmare și spune dacă se vor face copii de siguranță.
 
 Modul de lucru recomandat:
 
 1. completați *Caută* și *Înlocuiește* și dați clic pe **Caută**;
 2. uitați-vă la rezultate și la caseta înainte/după de sub previzualizare;
 3. debifați ce nu trebuie să se schimbe;
-4. dați clic pe **Înlocuiește în cele bifate**.
+4. faceți clic pe **Înlocuiește tot** sau **Înlocuiește în cele bifate** și verificați fiecare fișier în fereastra de previzualizare.
 
 Dacă schimbați *Caută* sau opțiunile după căutare, *Înlocuiește în cele bifate* vă cere să căutați din nou, ca să nu
 înlocuiască niciodată altceva decât ați bifat. Un fișier modificat de alt program după căutare nu este atins.
@@ -362,6 +377,7 @@ folosiți `--backup`. Coduri de ieșire: 0 găsit, 1 nimic găsit, 2 erori.
 | F1 | Tutorial despre expresii regulate |
 | F2 | Ajutor pentru regex |
 | F4 | Panoul de previzualizare |
+| Enter (Previzualizarea înlocuirii) | Înlocuiește în acest fișier |
 | Bara de spațiu | Bifează selecția / Debifează selecția |
 | Ctrl+Q | Ieșire |
 

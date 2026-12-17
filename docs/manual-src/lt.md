@@ -186,14 +186,29 @@ Yra du būdai:
   savo žymimąjį langelį: nuimkite žymę nuo to, kas turi likti nepakeista. **Tarpo** klavišas pažymi arba nuima žymę
   nuo pasirinktų eilučių.
 
-Prieš keisdama programa paprašo patvirtinimo ir pasako, ar bus daromos atsarginės kopijos.
+**{{Replace preview}}.** Prieš ką nors įrašant, langas rodo pakeitimus po vieną failą. Jį naudoja
+*{{Replace all}}*, *{{Replace in checked}}* ir *{{Multiple replace}}*; *{{Replace all}}* pirmiausia atlieka paiešką.
+Kiekviename faile matote kiekvieną eilutę tokią, kokia ji yra dabar (−, atitikmuo raudonai), ir tokią, kokia ji bus
+(+, pakeitimas žaliai). Antraštėje rodomas kelias, failo numeris iš bendro skaičiaus ir kiek failų jau patvirtinta;
+langas taip pat nurodo, ar bus daromos atsarginės kopijos.
+
+- **{{Replace in this file}}** (Enter): patvirtina šį failą ir rodo kitą;
+- **{{Skip this file}}**: palieka šį failą nepakeistą;
+- **{{Replace in all remaining files}}**: patvirtina šį failą ir visus kitus;
+- **{{Cancel}}**: nieko nekeičia. Jei kai kurie failai jau patvirtinti, programa pirmiausia paklausia: *{{Replace}}*
+  (tik tuos failus), *{{Replace nothing}}* arba *{{Cancel}}* (grįžti į peržiūrą).
+
+Niekas neįrašoma iki pabaigos. *{{Office}}* ir *{{PDF}}* dokumentai nerodomi, nes jie niekada nekeičiami. Norėdami
+išjungti peržiūrą, nuimkite žymę nuo *{{Show this preview before every replace}}*; vėl ją įjungti galite
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Išjungus peržiūrą, programa tik paprašo
+patvirtinimo ir nurodo, ar bus daromos atsarginės kopijos.
 
 Rekomenduojama darbo eiga:
 
 1. užpildykite *{{Find}}* ir *{{Replace}}* ir spustelėkite **{{Search}}**;
 2. peržiūrėkite rezultatus ir langelį prieš/po po peržiūra;
 3. nuimkite žymę nuo to, kas neturi pasikeisti;
-4. spustelėkite **{{Replace in checked}}**.
+4. spustelėkite **{{Replace all}}** arba **{{Replace in checked}}** ir patikrinkite kiekvieną failą peržiūros lange.
 
 Jei po paieškos pakeisite *{{Find}}* ar parinktis, *{{Replace in checked}}* paprašys ieškoti iš naujo, kad niekada
 nepakeistų nieko kito, tik tai, ką pažymėjote. Failas, kurį po paieškos pakeitė kita programa, neliečiamas.
@@ -360,6 +375,7 @@ parinktis.
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Tarpas | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

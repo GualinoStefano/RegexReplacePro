@@ -186,14 +186,29 @@ Yra du būdai:
   savo žymimąjį langelį: nuimkite žymę nuo to, kas turi likti nepakeista. **Tarpo** klavišas pažymi arba nuima žymę
   nuo pasirinktų eilučių.
 
-Prieš keisdama programa paprašo patvirtinimo ir pasako, ar bus daromos atsarginės kopijos.
+**Pakeitimo peržiūra.** Prieš ką nors įrašant, langas rodo pakeitimus po vieną failą. Jį naudoja
+*Pakeisti viską*, *Pakeisti pažymėtuose* ir *Keli pakeitimai*; *Pakeisti viską* pirmiausia atlieka paiešką.
+Kiekviename faile matote kiekvieną eilutę tokią, kokia ji yra dabar (−, atitikmuo raudonai), ir tokią, kokia ji bus
+(+, pakeitimas žaliai). Antraštėje rodomas kelias, failo numeris iš bendro skaičiaus ir kiek failų jau patvirtinta;
+langas taip pat nurodo, ar bus daromos atsarginės kopijos.
+
+- **Pakeisti šiame faile** (Enter): patvirtina šį failą ir rodo kitą;
+- **Praleisti šį failą**: palieka šį failą nepakeistą;
+- **Pakeisti visuose likusiuose failuose**: patvirtina šį failą ir visus kitus;
+- **Atšaukti**: nieko nekeičia. Jei kai kurie failai jau patvirtinti, programa pirmiausia paklausia: *Pakeisti*
+  (tik tuos failus), *Nieko nekeisti* arba *Atšaukti* (grįžti į peržiūrą).
+
+Niekas neįrašoma iki pabaigos. *Office* ir *PDF* dokumentai nerodomi, nes jie niekada nekeičiami. Norėdami
+išjungti peržiūrą, nuimkite žymę nuo *Rodyti šią peržiūrą prieš kiekvieną pakeitimą*; vėl ją įjungti galite
+*Įrankiai → Nustatymai → Bendra → Pakeitimo peržiūra*. Išjungus peržiūrą, programa tik paprašo
+patvirtinimo ir nurodo, ar bus daromos atsarginės kopijos.
 
 Rekomenduojama darbo eiga:
 
 1. užpildykite *Rasti* ir *Pakeisti* ir spustelėkite **Ieškoti**;
 2. peržiūrėkite rezultatus ir langelį prieš/po po peržiūra;
 3. nuimkite žymę nuo to, kas neturi pasikeisti;
-4. spustelėkite **Pakeisti pažymėtuose**.
+4. spustelėkite **Pakeisti viską** arba **Pakeisti pažymėtuose** ir patikrinkite kiekvieną failą peržiūros lange.
 
 Jei po paieškos pakeisite *Rasti* ar parinktis, *Pakeisti pažymėtuose* paprašys ieškoti iš naujo, kad niekada
 nepakeistų nieko kito, tik tai, ką pažymėjote. Failas, kurį po paieškos pakeitė kita programa, neliečiamas.
@@ -360,6 +375,7 @@ parinktis.
 | F1 | Reguliariųjų reiškinių pamoka |
 | F2 | Regex pagalba |
 | F4 | Peržiūros skydelis |
+| Enter (Pakeitimo peržiūra) | Pakeisti šiame faile |
 | Tarpas | Pažymėti pasirinktus / Atžymėti pasirinktus |
 | Ctrl+Q | Išeiti |
 

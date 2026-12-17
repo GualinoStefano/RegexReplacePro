@@ -184,14 +184,29 @@ Existujú dva spôsoby:
   začiarkavacie políčko: zrušte začiarknutie pri tom, čo má zostať bez zmeny. **Medzerník** začiarkne alebo zruší
   začiarknutie vybraných riadkov.
 
-Pred nahradením program požiada o potvrdenie a povie, či vytvorí záložné kópie.
+**Ukážka nahradenia.** Skôr ako sa čokoľvek zapíše, okno ukáže zmeny súbor po súbore. Používajú ho
+*Nahradiť všetko*, *Nahradiť v začiarknutých* a *Hromadné nahradenie*; *Nahradiť všetko* najprv vyhľadáva. Pri každom
+súbore vidíte každý riadok, ako vyzerá teraz (−, zhoda červenou), a ako bude vyzerať (+, náhrada zelenou). Hlavička
+ukazuje cestu, číslo súboru z celkového počtu a koľko súborov je už potvrdených; okno tiež hovorí, či sa vytvoria
+záložné kópie.
+
+- **Nahradiť v tomto súbore** (Enter): potvrdí tento súbor a ukáže ďalší;
+- **Preskočiť tento súbor**: ponechá tento súbor bez zmeny;
+- **Nahradiť vo všetkých zostávajúcich súboroch**: potvrdí tento súbor a všetky nasledujúce;
+- **Zrušiť**: nič nenahradí. Ak sú už niektoré súbory potvrdené, program sa najprv opýta: *Nahradiť* (len v
+  týchto súboroch), *Nič nenahrádzať* alebo *Zrušiť* (späť k náhľadu).
+
+Až do konca sa nič nezapisuje. Dokumenty *Office* a *PDF* sa nezobrazujú, pretože sa nikdy nemenia. Zrušte
+začiarknutie *Zobraziť túto ukážku pred každým nahradením*, ak chcete náhľad vypnúť; znova ho zapnete v
+*Nástroje → Nastavenia → Všeobecné → Ukážka nahradenia*. Bez náhľadu program len požiada o potvrdenie a
+povie, či sa vytvoria záložné kópie.
 
 Odporúčaný postup:
 
 1. vyplňte *Nájsť* a *Nahradiť* a kliknite na **Hľadať**;
 2. pozrite si výsledky a rámček pred/po pod náhľadom;
 3. zrušte začiarknutie pri tom, čo sa nemá zmeniť;
-4. kliknite na **Nahradiť v začiarknutých**.
+4. kliknite na **Nahradiť všetko** alebo **Nahradiť v začiarknutých** a skontrolujte každý súbor v okne náhľadu.
 
 Ak po hľadaní zmeníte *Nájsť* alebo možnosti, *Nahradiť v začiarknutých* vás požiada o nové hľadanie, aby nikdy
 nenahradil niečo iné, než ste začiarkli. Súbor, ktorý po hľadaní zmenil iný program, zostane nedotknutý.
@@ -356,6 +371,7 @@ verzia), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support/Reg
 | F1 | Návod na regulárne výrazy |
 | F2 | Pomocník pre regex |
 | F4 | Panel ukážky |
+| Enter (Ukážka nahradenia) | Nahradiť v tomto súbore |
 | Medzerník | Začiarknuť vybrané / Zrušiť začiarknutie vybraných |
 | Ctrl+Q | Koniec |
 

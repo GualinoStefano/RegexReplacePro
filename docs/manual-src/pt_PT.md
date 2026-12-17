@@ -190,14 +190,29 @@ Há duas maneiras:
   própria caixa: desmarque o que deve ficar como está. A **barra de espaço** marca ou desmarca as linhas
   selecionadas.
 
-Antes de substituir, o programa pede confirmação e diz se serão feitas cópias de backup.
+**{{Replace preview}}.** Antes de gravar seja o que for, uma janela mostra as alterações um ficheiro de cada vez. É
+usada por *{{Replace all}}*, *{{Replace in checked}}* e *{{Multiple replace}}*; *{{Replace all}}* faz primeiro uma
+pesquisa. Em cada ficheiro vê cada linha tal como está agora (−, ocorrência a vermelho) e como vai ficar (+,
+substituição a verde). O cabeçalho mostra o caminho, o número do ficheiro sobre o total e quantos ficheiros já estão
+confirmados; a janela indica também se serão feitas cópias de segurança.
+
+- **{{Replace in this file}}** (Enter): confirma este ficheiro e mostra o seguinte;
+- **{{Skip this file}}**: deixa este ficheiro sem alterações;
+- **{{Replace in all remaining files}}**: confirma este ficheiro e todos os seguintes;
+- **{{Cancel}}**: não substitui nada. Se já houver ficheiros confirmados, o programa pergunta primeiro: *{{Replace}}*
+  (só esses ficheiros), *{{Replace nothing}}* ou *{{Cancel}}* (voltar à pré-visualização).
+
+Nada é gravado até ao fim. Os documentos *{{Office}}* e *{{PDF}}* não são mostrados, porque nunca são modificados.
+Desmarque *{{Show this preview before every replace}}* para desativar a pré-visualização, e volte a ativá-la em
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Sem pré-visualização, o programa só pede uma
+confirmação e indica se serão feitas cópias de segurança.
 
 Forma de trabalhar recomendada:
 
 1. preencha *{{Find}}* e *{{Replace}}* e clique em **{{Search}}**;
 2. veja os resultados e a caixa antes/depois por baixo da pré-visualização;
 3. desmarque o que não deve mudar;
-4. clique em **{{Replace in checked}}**.
+4. clique em **{{Replace all}}** ou **{{Replace in checked}}** e verifique cada ficheiro na janela de pré-visualização.
 
 Se mudar *{{Find}}* ou as opções depois da pesquisa, *{{Replace in checked}}* pede para pesquisar de novo,
 assim nunca substitui algo diferente do que marcou. Um ficheiro alterado por outro programa depois da pesquisa
@@ -365,6 +380,7 @@ janela, por isso use `--backup`. Códigos de saída: 0 encontrado, 1 nada encont
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Barra de espaço | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

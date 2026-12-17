@@ -189,14 +189,29 @@ Er zijn twee manieren:
 - **{{Replace in checked}}**: vervangt alleen wat in de resultaten is aangevinkt. Elk bestand en elke regel heeft een
   eigen vakje: vink uit wat moet blijven zoals het is. De **spatiebalk** vinkt de geselecteerde regels aan of uit.
 
-Voor het vervangen vraagt het programma om bevestiging en zegt het of er reservekopieën worden gemaakt.
+**{{Replace preview}}.** Voordat er iets wordt geschreven, toont een venster de wijzigingen bestand voor bestand. Het
+wordt gebruikt door *{{Replace all}}*, *{{Replace in checked}}* en *{{Multiple replace}}*; *{{Replace all}}* zoekt
+eerst. Per bestand ziet u elke regel zoals hij nu is (−, overeenkomst in rood) en zoals hij wordt (+, vervanging in
+groen). De kop toont het pad, het nummer van het bestand op het totaal en hoeveel bestanden al bevestigd zijn; het
+venster zegt ook of er reservekopieën worden gemaakt.
+
+- **{{Replace in this file}}** (Enter): bevestigt dit bestand en toont het volgende;
+- **{{Skip this file}}**: laat dit bestand ongewijzigd;
+- **{{Replace in all remaining files}}**: bevestigt dit bestand en alle volgende;
+- **{{Cancel}}**: vervangt niets. Als er al bestanden bevestigd zijn, vraagt het programma eerst: *{{Replace}}*
+  (alleen die bestanden), *{{Replace nothing}}* of *{{Cancel}}* (terug naar het voorbeeld).
+
+Pas aan het eind wordt er geschreven. *{{Office}}*- en *{{PDF}}*-documenten worden niet getoond, omdat ze nooit worden
+gewijzigd. Vink *{{Show this preview before every replace}}* uit om het voorbeeld uit te zetten, en zet het weer aan
+in *{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Zonder voorbeeld vraagt het programma alleen om
+bevestiging en zegt het of er reservekopieën worden gemaakt.
 
 Aanbevolen werkwijze:
 
 1. vul *{{Find}}* en *{{Replace}}* in en klik op **{{Search}}**;
 2. bekijk de resultaten en het voor/na-vak onder het voorbeeld;
 3. vink uit wat niet mag veranderen;
-4. klik op **{{Replace in checked}}**.
+4. klik op **{{Replace all}}** of **{{Replace in checked}}** en controleer elk bestand in het voorbeeldvenster.
 
 Wijzig je *{{Find}}* of de opties na het zoeken, dan vraagt *{{Replace in checked}}* om opnieuw te zoeken, zodat er
 nooit iets anders wordt vervangen dan je hebt aangevinkt. Een bestand dat na het zoeken door een ander programma is
@@ -363,6 +378,7 @@ worden gemaakt, dus gebruik `--backup`. Afsluitcodes: 0 gevonden, 1 niets gevond
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Spatiebalk | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

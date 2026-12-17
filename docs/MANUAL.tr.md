@@ -185,14 +185,29 @@ eşleşmeler yalnızca sayılır (özet bunu belirtir). Değiştirmeler ve rapor
   kutusu vardır: aynı kalması gerekenin işaretini kaldırın. **Boşluk** tuşu seçili satırları işaretler veya işaretini
   kaldırır.
 
-Değiştirmeden önce program onay ister ve yedek alınıp alınmayacağını söyler.
+**Değiştirme önizlemesi.** Herhangi bir şey yazılmadan önce bir pencere değişiklikleri dosya dosya gösterir. Bunu
+*Tümünü değiştir*, *İşaretlilerde değiştir* ve *Çoklu değiştirme* kullanır; *Tümünü değiştir* önce bir arama yapar.
+Her dosyada her satırı şimdiki hâliyle (−, eşleşme kırmızı) ve olacağı hâliyle (+, yeni metin yeşil) görürsünüz.
+Başlıkta yol, dosyanın toplam içindeki numarası ve kaç dosyanın onaylandığı görünür; pencere ayrıca yedek kopya
+yapılıp yapılmayacağını da söyler.
+
+- **Bu dosyada değiştir** (Enter): bu dosyayı onaylar ve sonrakini gösterir;
+- **Bu dosyayı atla**: bu dosyayı değiştirmeden bırakır;
+- **Kalan tüm dosyalarda değiştir**: bu dosyayı ve sonraki tüm dosyaları onaylar;
+- **İptal**: hiçbir şeyi değiştirmez. Onaylanmış dosyalar varsa program önce sorar: *Değiştir* (yalnızca o
+  dosyalar), *Hiçbir şeyi değiştirme* veya *İptal* (önizlemeye geri dön).
+
+Sona kadar hiçbir şey yazılmaz. *Office* ve *PDF* belgeleri gösterilmez, çünkü hiçbir zaman değiştirilmezler.
+Önizlemeyi kapatmak için *Her değiştirmeden önce bu önizlemeyi göster* işaretini kaldırın; yeniden açmak için
+*Araçlar → Ayarlar → Genel → Değiştirme önizlemesi* yolunu kullanın. Önizleme kapalıyken program yalnızca
+onay ister ve yedek kopya yapılıp yapılmayacağını söyler.
 
 Önerilen çalışma şekli:
 
 1. *Bul* ve *Değiştir* alanlarını doldurun ve **Ara** düğmesine tıklayın;
 2. sonuçlara ve önizlemenin altındaki önce/sonra kutusuna bakın;
 3. değişmemesi gerekenlerin işaretini kaldırın;
-4. **İşaretlilerde değiştir** düğmesine tıklayın.
+4. **Tümünü değiştir** veya **İşaretlilerde değiştir** düğmesine tıklayın ve her dosyayı önizleme penceresinde kontrol edin.
 
 Aramadan sonra *Bul* alanını veya seçenekleri değiştirirseniz, *İşaretlilerde değiştir* yeniden arama yapmanızı
 ister; böylece işaretlediğinizden başka bir şeyi asla değiştirmez. Aramadan sonra başka bir programın değiştirdiği bir
@@ -359,6 +374,7 @@ bir dosyaya kaydeder; *Araçlar → Ayarları içe aktar* onu diğer bilgisayara
 | F1 | Düzenli ifadeler eğitimi |
 | F2 | Regex yardımcısı |
 | F4 | Önizleme bölmesi |
+| Enter (Değiştirme önizlemesi) | Bu dosyada değiştir |
 | Boşluk | Seçilenleri işaretle / Seçilenlerin işaretini kaldır |
 | Ctrl+Q | Çıkış |
 

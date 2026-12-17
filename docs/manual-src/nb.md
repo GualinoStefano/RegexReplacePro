@@ -183,14 +183,29 @@ Det finnes to måter:
   avkrysningsboks: fjern avkryssingen for det som skal forbli uendret. **Mellomrom** krysser av eller fjerner
   avkryssingen for de valgte linjene.
 
-Før noe erstattes, ber programmet om bekreftelse og sier om det blir laget sikkerhetskopier.
+**{{Replace preview}}.** Før noe blir skrevet, viser et vindu endringene én fil om gangen. Det brukes av
+*{{Replace all}}*, *{{Replace in checked}}* og *{{Multiple replace}}*; *{{Replace all}}* søker først. For hver fil ser
+du hver linje slik den er nå (−, treffet i rødt) og slik den blir (+, erstatningen i grønt). Overskriften viser
+banen, filens nummer av totalen og hvor mange filer som allerede er bekreftet; vinduet sier også om det blir laget
+sikkerhetskopier.
+
+- **{{Replace in this file}}** (Enter): bekrefter denne filen og viser den neste;
+- **{{Skip this file}}**: lar denne filen være uendret;
+- **{{Replace in all remaining files}}**: bekrefter denne filen og alle de følgende;
+- **{{Cancel}}**: erstatter ingenting. Hvis noen filer allerede er bekreftet, spør programmet først: *{{Replace}}*
+  (bare de filene), *{{Replace nothing}}* eller *{{Cancel}}* (tilbake til forhåndsvisningen).
+
+Ingenting blir skrevet før til slutt. *{{Office}}*- og *{{PDF}}*-dokumenter vises ikke, fordi de aldri endres. Fjern
+haken ved *{{Show this preview before every replace}}* for å slå av forhåndsvisningen, og slå den på igjen i
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Uten forhåndsvisning ber programmet bare om en
+bekreftelse og sier om det blir laget sikkerhetskopier.
 
 Anbefalt arbeidsmåte:
 
 1. fyll ut *{{Find}}* og *{{Replace}}* og klikk **{{Search}}**;
 2. se på resultatene og før/etter-boksen under forhåndsvisningen;
 3. fjern avkryssingen for det som ikke skal endres;
-4. klikk **{{Replace in checked}}**.
+4. klikk på **{{Replace all}}** eller **{{Replace in checked}}** og kontroller hver fil i forhåndsvisningsvinduet.
 
 Hvis du endrer *{{Find}}* eller alternativene etter søket, ber *{{Replace in checked}}* deg om å søke på nytt, så det
 aldri erstattes noe annet enn det du krysset av. En fil som et annet program har endret etter søket, blir ikke rørt.
@@ -354,6 +369,7 @@ Avslutningskoder: 0 funnet, 1 ingenting funnet, 2 feil.
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Mellomrom | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

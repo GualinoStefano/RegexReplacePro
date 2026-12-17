@@ -183,14 +183,29 @@ Det finnes to måter:
   avkrysningsboks: fjern avkryssingen for det som skal forbli uendret. **Mellomrom** krysser av eller fjerner
   avkryssingen for de valgte linjene.
 
-Før noe erstattes, ber programmet om bekreftelse og sier om det blir laget sikkerhetskopier.
+**Forhåndsvisning av erstatning.** Før noe blir skrevet, viser et vindu endringene én fil om gangen. Det brukes av
+*Erstatt alle*, *Erstatt i avmerkede* og *Erstatt flere*; *Erstatt alle* søker først. For hver fil ser
+du hver linje slik den er nå (−, treffet i rødt) og slik den blir (+, erstatningen i grønt). Overskriften viser
+banen, filens nummer av totalen og hvor mange filer som allerede er bekreftet; vinduet sier også om det blir laget
+sikkerhetskopier.
+
+- **Erstatt i denne filen** (Enter): bekrefter denne filen og viser den neste;
+- **Hopp over denne filen**: lar denne filen være uendret;
+- **Erstatt i alle gjenværende filer**: bekrefter denne filen og alle de følgende;
+- **Avbryt**: erstatter ingenting. Hvis noen filer allerede er bekreftet, spør programmet først: *Erstatt*
+  (bare de filene), *Ikke erstatt noe* eller *Avbryt* (tilbake til forhåndsvisningen).
+
+Ingenting blir skrevet før til slutt. *Office*- og *PDF*-dokumenter vises ikke, fordi de aldri endres. Fjern
+haken ved *Vis denne forhåndsvisningen før hver erstatning* for å slå av forhåndsvisningen, og slå den på igjen i
+*Verktøy → Innstillinger → Generelt → Forhåndsvisning av erstatning*. Uten forhåndsvisning ber programmet bare om en
+bekreftelse og sier om det blir laget sikkerhetskopier.
 
 Anbefalt arbeidsmåte:
 
 1. fyll ut *Finn* og *Erstatt* og klikk **Søk**;
 2. se på resultatene og før/etter-boksen under forhåndsvisningen;
 3. fjern avkryssingen for det som ikke skal endres;
-4. klikk **Erstatt i avmerkede**.
+4. klikk på **Erstatt alle** eller **Erstatt i avmerkede** og kontroller hver fil i forhåndsvisningsvinduet.
 
 Hvis du endrer *Finn* eller alternativene etter søket, ber *Erstatt i avmerkede* deg om å søke på nytt, så det
 aldri erstattes noe annet enn det du krysset av. En fil som et annet program har endret etter søket, blir ikke rørt.
@@ -354,6 +369,7 @@ Avslutningskoder: 0 funnet, 1 ingenting funnet, 2 feil.
 | F1 | Veiledning i regulære uttrykk |
 | F2 | Regex-hjelp |
 | F4 | Forhåndsvisning |
+| Enter (Forhåndsvisning av erstatning) | Erstatt i denne filen |
 | Mellomrom | Merk av valgte / Fjern avmerking av valgte |
 | Ctrl+Q | Avslutt |
 

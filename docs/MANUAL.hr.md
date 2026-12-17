@@ -186,14 +186,29 @@ Postoje dva načina:
   svoj potvrdni okvir: uklonite oznaku s onoga što treba ostati isto. **Razmaknica** označava ili uklanja oznaku s
   odabranih redaka.
 
-Prije zamjene program traži potvrdu i kaže hoće li se izraditi sigurnosne kopije.
+**Pregled zamjene.** Prije nego što se išta zapiše, prozor prikazuje promjene datoteku po datoteku. Koriste ga
+*Zamijeni sve*, *Zamijeni u označenima* i *Višestruka zamjena*; *Zamijeni sve* najprije pretražuje. Za svaku
+datoteku vidite svaki redak kakav je sada (−, podudaranje crveno) i kakav će biti (+, zamjena zeleno). Zaglavlje
+prikazuje putanju, broj datoteke od ukupnog broja i koliko je datoteka već potvrđeno; prozor također kaže hoće li se
+napraviti sigurnosne kopije.
+
+- **Zamijeni u ovoj datoteci** (Enter): potvrđuje ovu datoteku i prikazuje sljedeću;
+- **Preskoči ovu datoteku**: ostavlja ovu datoteku nepromijenjenom;
+- **Zamijeni u svim preostalim datotekama**: potvrđuje ovu datoteku i sve sljedeće;
+- **Odustani**: ne zamjenjuje ništa. Ako su neke datoteke već potvrđene, program najprije pita: *Zamijeni* (samo
+  u tim datotekama), *Ne zamjenjuj ništa* ili *Odustani* (natrag na pregled).
+
+Ništa se ne zapisuje do kraja. Dokumenti *Office* i *PDF* ne prikazuju se, jer se nikad ne mijenjaju. Uklonite
+kvačicu s *Prikaži ovaj pregled prije svake zamjene* da biste isključili pregled; ponovno ga uključite u
+*Alati → Postavke → Općenito → Pregled zamjene*. Bez pregleda program samo traži potvrdu i kaže hoće
+li se napraviti sigurnosne kopije.
 
 Preporučeni način rada:
 
 1. ispunite *Pronađi* i *Zamijeni* i kliknite **Traži**;
 2. pogledajte rezultate i okvir prije/poslije ispod pregleda;
 3. uklonite oznaku s onoga što se ne smije mijenjati;
-4. kliknite **Zamijeni u označenima**.
+4. kliknite **Zamijeni sve** ili **Zamijeni u označenima** i provjerite svaku datoteku u prozoru pregleda.
 
 Ako nakon pretraživanja promijenite *Pronađi* ili mogućnosti, *Zamijeni u označenima* traži novo pretraživanje, pa
 nikad ne zamijeni nešto drugo od onoga što ste označili. Datoteka koju je drugi program promijenio nakon
@@ -359,6 +374,7 @@ verzija), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support/Re
 | F1 | Vodič za regularne izraze |
 | F2 | Pomoć za regex |
 | F4 | Ploča pregleda |
+| Enter (Pregled zamjene) | Zamijeni u ovoj datoteci |
 | Razmaknica | Označi odabrane / Odznači odabrane |
 | Ctrl+Q | Izlaz |
 

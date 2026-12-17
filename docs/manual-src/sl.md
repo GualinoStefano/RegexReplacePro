@@ -184,14 +184,29 @@ Na voljo sta dva načina:
   svoje potrditveno polje: odstranite oznako s tistega, kar naj ostane nespremenjeno. **Preslednica** označi ali
   odznači izbrane vrstice.
 
-Pred zamenjavo program zahteva potrditev in pove, ali bodo narejene varnostne kopije.
+**{{Replace preview}}.** Preden se karkoli zapiše, okno pokaže spremembe datoteko za datoteko. Uporabljajo ga
+*{{Replace all}}*, *{{Replace in checked}}* in *{{Multiple replace}}*; *{{Replace all}}* najprej išče. Pri vsaki
+datoteki vidite vsako vrstico, kakršna je zdaj (−, ujemanje rdeče), in kakršna bo (+, zamenjava zeleno). Glava
+pokaže pot, številko datoteke od skupnega števila in koliko datotek je že potrjenih; okno pove tudi, ali bodo
+narejene varnostne kopije.
+
+- **{{Replace in this file}}** (Enter): potrdi to datoteko in pokaže naslednjo;
+- **{{Skip this file}}**: pusti to datoteko nespremenjeno;
+- **{{Replace in all remaining files}}**: potrdi to datoteko in vse naslednje;
+- **{{Cancel}}**: ne zamenja ničesar. Če so nekatere datoteke že potrjene, program najprej vpraša: *{{Replace}}* (samo
+  v teh datotekah), *{{Replace nothing}}* ali *{{Cancel}}* (nazaj na predogled).
+
+Do konca se nič ne zapiše. Dokumenti *{{Office}}* in *{{PDF}}* niso prikazani, ker se nikoli ne spreminjajo. Odstranite
+kljukico pri *{{Show this preview before every replace}}*, da izklopite predogled; znova ga vklopite v
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Brez predogleda program le zahteva potrditev in pove,
+ali bodo narejene varnostne kopije.
 
 Priporočen način dela:
 
 1. izpolnite *{{Find}}* in *{{Replace}}* ter kliknite **{{Search}}**;
 2. preglejte rezultate in okvir pred/po pod predogledom;
 3. odstranite oznako s tistega, kar se ne sme spremeniti;
-4. kliknite **{{Replace in checked}}**.
+4. kliknite **{{Replace all}}** ali **{{Replace in checked}}** in preverite vsako datoteko v oknu predogleda.
 
 Če po iskanju spremenite *{{Find}}* ali možnosti, *{{Replace in checked}}* zahteva novo iskanje, da nikoli ne
 zamenja česa drugega, kot ste označili. Datoteka, ki jo je po iskanju spremenil drug program, ostane nedotaknjena.
@@ -356,6 +371,7 @@ različica), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Preslednica | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

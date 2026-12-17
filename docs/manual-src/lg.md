@@ -161,14 +161,29 @@ Waliwo engeri bbiri:
 - **{{Replace all}}** (Ctrl+Shift+R): kiddamu okunoonya era kikyusa **mu fayiro zonna ezizuuliddwa**, nga ziteereddwako akabonero oba nedda.
 - **{{Replace in checked}}**: kikyusa ebyo byokka ebiteereddwako akabonero mu bivuddemu. Buli fayiro na buli lunyiriri birina akasanduuko kaabyo: ggyako akabonero ku ekyo ekirina okusigala nga bwe kiri. **Space** eteekako oba eggyako akabonero ku nnyiriri ezirondeddwa.
 
-Nga tennakyusa, puloguramu esaba okukakasa era ekugamba oba ebikoppi eby'okwerinda bijja kukolebwa.
+**{{Replace preview}}.** Nga tewannaba kuwandiikibwa kintu kyonna, ddirisa liraga enkyukakyuka fayiro emu ku emu.
+Likozesebwa *{{Replace all}}*, *{{Replace in checked}}* ne *{{Multiple replace}}*; *{{Replace all}}* esooka kunoonya.
+Ku buli fayiro olaba buli lunyiriri nga bwe luli kati (−, ekikwatagana mu langi emmyufu) ne nga bwe lujja okuba (+,
+ekiggya mu langi eya kiragala). Omutwe guraga ekkubo, ennamba ya fayiro ku muwendo gwonna, n'omuwendo gwa fayiro
+ezakakasibwa; ddirisa era ligamba oba ebikoppi eby'okwerinda bijja kukolebwa.
+
+- **{{Replace in this file}}** (Enter): kakasa fayiro eno era olage eddako;
+- **{{Skip this file}}**: leka fayiro eno nga bw'eri;
+- **{{Replace in all remaining files}}**: kakasa fayiro eno n'ezo zonna eziddako;
+- **{{Cancel}}**: tewali kikyusibwa. Singa waliwo fayiro ezaakakasibwa edda, puloguramu esooka kubuuza: *{{Replace}}*
+  (mu fayiro ezo zokka), *{{Replace nothing}}* oba *{{Cancel}}* (okudda ku kulaba).
+
+Tewali kiwandiikibwa okutuusa ku nkomerero. Ebiwandiiko bya *{{Office}}* ne *{{PDF}}* tebiragibwa, kubanga
+tebikyusibwa n'akatono. Ggyako akabonero ku *{{Show this preview before every replace}}* okuggyako okulaba, era
+okuzzaako mu *{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Okulaba bwe kuba nga kuggiddwako,
+puloguramu esaba okukakasa kwokka era egamba oba ebikoppi eby'okwerinda bijja kukolebwa.
 
 Engeri y'okukola esembwa:
 
 1. jjuza *{{Find}}* ne *{{Replace}}* onyige **{{Search}}**;
 2. tunuulira ebivuddemu n'akasanduuko ak'olubereberye/oluvannyuma wansi w'okulaba;
 3. ggyako akabonero ku ekyo ekitalina kukyuka;
-4. nyiga **{{Replace in checked}}**.
+4. nyiga **{{Replace all}}** oba **{{Replace in checked}}** okebere buli fayiro mu ddirisa ly'okulaba.
 
 Bw'okyusa *{{Find}}* oba eby'okulondako oluvannyuma lw'okunoonya, *{{Replace in checked}}* ekusaba okuddamu okunoonya, kireme kukyusa kintu kirala okuggyako kye wateekako akabonero. Fayiro puloguramu endala gye yakyusa oluvannyuma lw'okunoonya tekwatibwako.
 
@@ -309,6 +324,7 @@ Lipoota bulijjo erimu ebikwatagana byonna, ne ebyo ebisukka ennyiriri 300 ku bul
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Space | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

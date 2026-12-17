@@ -183,14 +183,29 @@ Der er to måder:
   afkrydsningsfelt: fjern fluebenet ved det, der skal forblive uændret. **Mellemrum** sætter eller fjerner flueben
   ved de valgte linjer.
 
-Før der erstattes, beder programmet om bekræftelse og fortæller, om der laves sikkerhedskopier.
+**{{Replace preview}}.** Før noget bliver skrevet, viser et vindue ændringerne én fil ad gangen. Det bruges af
+*{{Replace all}}*, *{{Replace in checked}}* og *{{Multiple replace}}*; *{{Replace all}}* søger først. For hver fil ser
+du hver linje, som den er nu (−, match i rødt), og som den bliver (+, erstatning i grønt). Overskriften viser stien,
+filens nummer ud af det samlede antal og hvor mange filer der allerede er bekræftet; vinduet fortæller også, om der
+laves sikkerhedskopier.
+
+- **{{Replace in this file}}** (Enter): bekræfter denne fil og viser den næste;
+- **{{Skip this file}}**: lader denne fil være uændret;
+- **{{Replace in all remaining files}}**: bekræfter denne fil og alle de følgende;
+- **{{Cancel}}**: erstatter intet. Hvis nogle filer allerede er bekræftet, spørger programmet først: *{{Replace}}* (kun
+  de filer), *{{Replace nothing}}* eller *{{Cancel}}* (tilbage til eksemplet).
+
+Intet bliver skrevet før til sidst. *{{Office}}*- og *{{PDF}}*-dokumenter vises ikke, fordi de aldrig ændres. Fjern
+fluebenet ved *{{Show this preview before every replace}}* for at slå eksemplet fra, og slå det til igen i
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Uden eksempel beder programmet kun om en
+bekræftelse og fortæller, om der laves sikkerhedskopier.
 
 Anbefalet arbejdsgang:
 
 1. udfyld *{{Find}}* og *{{Replace}}*, og klik på **{{Search}}**;
 2. se resultaterne og før/efter-boksen under forhåndsvisningen;
 3. fjern fluebenet ved det, der ikke må ændres;
-4. klik på **{{Replace in checked}}**.
+4. klik på **{{Replace all}}** eller **{{Replace in checked}}** og kontroller hver fil i eksempelvinduet.
 
 Hvis du ændrer *{{Find}}* eller indstillingerne efter søgningen, beder *{{Replace in checked}}* dig om at søge igen,
 så der aldrig erstattes noget andet end det, du markerede. En fil, som et andet program har ændret efter søgningen,
@@ -354,6 +369,7 @@ Afslutningskoder: 0 fundet, 1 intet fundet, 2 fejl.
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Mellemrum | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

@@ -186,14 +186,29 @@ Existují dva způsoby:
   zaškrtávací políčko: zrušte zaškrtnutí u toho, co má zůstat beze změny. **Mezerník** zaškrtne nebo zruší
   zaškrtnutí vybraných řádků.
 
-Před nahrazením program požádá o potvrzení a řekne, zda vytvoří záložní kopie.
+**{{Replace preview}}.** Než se cokoli zapíše, okno ukáže změny soubor po souboru. Používají ho
+*{{Replace all}}*, *{{Replace in checked}}* a *{{Multiple replace}}*; *{{Replace all}}* nejprve vyhledává. U každého
+souboru vidíte každý řádek, jak vypadá teď (−, shoda červeně), a jak bude vypadat (+, náhrada zeleně). Záhlaví
+ukazuje cestu, číslo souboru z celkového počtu a kolik souborů už je potvrzeno; okno také říká, zda se vytvoří
+záložní kopie.
+
+- **{{Replace in this file}}** (Enter): potvrdí tento soubor a ukáže další;
+- **{{Skip this file}}**: ponechá tento soubor beze změny;
+- **{{Replace in all remaining files}}**: potvrdí tento soubor a všechny následující;
+- **{{Cancel}}**: nic nenahradí. Pokud už jsou některé soubory potvrzeny, program se nejprve zeptá: *{{Replace}}* (jen
+  v těchto souborech), *{{Replace nothing}}* nebo *{{Cancel}}* (zpět k náhledu).
+
+Až do konce se nic nezapisuje. Dokumenty *{{Office}}* a *{{PDF}}* se nezobrazují, protože se nikdy nemění. Zrušte
+zaškrtnutí *{{Show this preview before every replace}}*, pokud chcete náhled vypnout; znovu ho zapnete v
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Bez náhledu program jen požádá o potvrzení a řekne,
+zda se vytvoří záložní kopie.
 
 Doporučený postup:
 
 1. vyplňte *{{Find}}* a *{{Replace}}* a klikněte na **{{Search}}**;
 2. prohlédněte si výsledky a rámeček před/po pod náhledem;
 3. zrušte zaškrtnutí u toho, co se nemá změnit;
-4. klikněte na **{{Replace in checked}}**.
+4. klikněte na **{{Replace all}}** nebo **{{Replace in checked}}** a zkontrolujte každý soubor v okně náhledu.
 
 Pokud po hledání změníte *{{Find}}* nebo možnosti, *{{Replace in checked}}* vás požádá o nové hledání, aby nikdy
 nenahradil něco jiného, než co jste zaškrtli. Soubor, který po hledání změnil jiný program, zůstane nedotčený.
@@ -357,6 +372,7 @@ Návratové kódy: 0 nalezeno, 1 nic nenalezeno, 2 chyby.
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Mezerník | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

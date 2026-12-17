@@ -187,14 +187,29 @@ Ada dua cara:
   centangnya sendiri: hapus centang pada yang harus tetap sama. **Spasi** mencentang atau menghapus centang baris
   yang dipilih.
 
-Sebelum mengganti, program meminta konfirmasi dan memberi tahu apakah cadangan akan dibuat.
+**{{Replace preview}}.** Sebelum apa pun ditulis, sebuah jendela menampilkan perubahan satu file demi satu file.
+Jendela ini dipakai oleh *{{Replace all}}*, *{{Replace in checked}}*, dan *{{Multiple replace}}*; *{{Replace all}}*
+mencari terlebih dahulu. Untuk setiap file Anda melihat setiap baris seperti sekarang (−, kecocokan berwarna merah) dan
+seperti nantinya (+, pengganti berwarna hijau). Judulnya menampilkan jalur, nomor file dari total, dan berapa file
+yang sudah dikonfirmasi; jendela juga memberi tahu apakah salinan cadangan akan dibuat.
+
+- **{{Replace in this file}}** (Enter): mengonfirmasi file ini dan menampilkan file berikutnya;
+- **{{Skip this file}}**: membiarkan file ini tanpa perubahan;
+- **{{Replace in all remaining files}}**: mengonfirmasi file ini dan semua file berikutnya;
+- **{{Cancel}}**: tidak mengganti apa pun. Jika beberapa file sudah dikonfirmasi, program bertanya dulu: *{{Replace}}*
+  (hanya file-file itu), *{{Replace nothing}}*, atau *{{Cancel}}* (kembali ke pratinjau).
+
+Tidak ada yang ditulis sampai akhir. Dokumen *{{Office}}* dan *{{PDF}}* tidak ditampilkan, karena tidak pernah diubah.
+Hapus centang *{{Show this preview before every replace}}* untuk mematikan pratinjau, dan nyalakan lagi di
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Tanpa pratinjau, program hanya meminta konfirmasi
+dan memberi tahu apakah salinan cadangan akan dibuat.
 
 Cara kerja yang disarankan:
 
 1. isi *{{Find}}* dan *{{Replace}}* lalu klik **{{Search}}**;
 2. lihat hasil dan kotak sebelum/sesudah di bawah pratinjau;
 3. hapus centang pada yang tidak boleh berubah;
-4. klik **{{Replace in checked}}**.
+4. klik **{{Replace all}}** atau **{{Replace in checked}}** dan periksa setiap file di jendela pratinjau.
 
 Jika Anda mengubah *{{Find}}* atau opsi setelah pencarian, *{{Replace in checked}}* meminta Anda mencari lagi, agar
 tidak pernah mengganti sesuatu selain yang Anda centang. Berkas yang diubah program lain setelah pencarian tidak
@@ -362,6 +377,7 @@ gunakan `--backup`. Kode keluar: 0 ditemukan, 1 tidak ditemukan apa pun, 2 kesal
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Spasi | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

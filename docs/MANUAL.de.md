@@ -189,14 +189,29 @@ Es gibt zwei Wege:
   hat ihr eigenes Kästchen: Entferne den Haken bei allem, was bleiben soll. Die **Leertaste** setzt oder entfernt
   den Haken bei den ausgewählten Zeilen.
 
-Vor dem Ersetzen fragt das Programm nach einer Bestätigung und sagt, ob Sicherungskopien angelegt werden.
+**Ersetzungsvorschau.** Bevor etwas geschrieben wird, zeigt ein Fenster die Änderungen Datei für Datei. Es wird von
+*Alle ersetzen*, *In markierten ersetzen* und *Mehrfach ersetzen* verwendet; *Alle ersetzen* sucht zuerst. Für
+jede Datei sehen Sie jede Zeile, wie sie jetzt ist (−, Treffer in Rot) und wie sie werden wird (+, Ersetzung in
+Grün). Die Kopfzeile zeigt den Pfad, die Nummer der Datei von der Gesamtzahl und wie viele Dateien schon bestätigt
+sind; das Fenster sagt auch, ob Sicherungskopien angelegt werden.
+
+- **In dieser Datei ersetzen** (Eingabe): bestätigt diese Datei und zeigt die nächste;
+- **Diese Datei überspringen**: lässt diese Datei unverändert;
+- **In allen übrigen Dateien ersetzen**: bestätigt diese Datei und alle folgenden;
+- **Abbrechen**: ersetzt nichts. Wenn schon Dateien bestätigt sind, fragt das Programm zuerst: *Ersetzen* (nur
+  diese Dateien), *Nichts ersetzen* oder *Abbrechen* (zurück zur Vorschau).
+
+Erst am Ende wird etwas geschrieben. *Office*- und *PDF*-Dokumente werden nicht gezeigt, weil sie nie geändert
+werden. Entfernen Sie das Häkchen bei *Diese Vorschau vor jedem Ersetzen anzeigen*, um die Vorschau auszuschalten;
+wieder einschalten können Sie sie unter *Extras → Einstellungen → Allgemein → Ersetzungsvorschau*. Ohne
+Vorschau fragt das Programm nur nach einer Bestätigung und sagt, ob Sicherungskopien angelegt werden.
 
 Empfohlene Arbeitsweise:
 
 1. *Suchen* und *Ersetzen* ausfüllen und auf **Suchen** klicken;
 2. die Ergebnisse und das Vorher/Nachher-Feld unter der Vorschau ansehen;
 3. den Haken bei allem entfernen, was sich nicht ändern soll;
-4. auf **In markierten ersetzen** klicken.
+4. klicken Sie auf **Alle ersetzen** oder **In markierten ersetzen** und prüfen Sie jede Datei im Vorschaufenster.
 
 Änderst du *Suchen* oder die Optionen nach der Suche, verlangt *In markierten ersetzen* eine neue Suche, damit
 nie etwas anderes ersetzt wird als angehakt. Eine Datei, die nach der Suche von einem anderen Programm geändert
@@ -369,6 +384,7 @@ machen, also `--backup` verwenden. Rückgabewerte: 0 gefunden, 1 nichts gefunden
 | F1 | Regex-Tutorial |
 | F2 | Regex-Hilfe |
 | F4 | Vorschaubereich |
+| Eingabe (Ersetzungsvorschau) | In dieser Datei ersetzen |
 | Leertaste | Auswahl markieren / Markierung der Auswahl aufheben |
 | Strg+Q | Beenden |
 

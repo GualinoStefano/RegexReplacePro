@@ -184,14 +184,29 @@ Existujú dva spôsoby:
   začiarkavacie políčko: zrušte začiarknutie pri tom, čo má zostať bez zmeny. **Medzerník** začiarkne alebo zruší
   začiarknutie vybraných riadkov.
 
-Pred nahradením program požiada o potvrdenie a povie, či vytvorí záložné kópie.
+**{{Replace preview}}.** Skôr ako sa čokoľvek zapíše, okno ukáže zmeny súbor po súbore. Používajú ho
+*{{Replace all}}*, *{{Replace in checked}}* a *{{Multiple replace}}*; *{{Replace all}}* najprv vyhľadáva. Pri každom
+súbore vidíte každý riadok, ako vyzerá teraz (−, zhoda červenou), a ako bude vyzerať (+, náhrada zelenou). Hlavička
+ukazuje cestu, číslo súboru z celkového počtu a koľko súborov je už potvrdených; okno tiež hovorí, či sa vytvoria
+záložné kópie.
+
+- **{{Replace in this file}}** (Enter): potvrdí tento súbor a ukáže ďalší;
+- **{{Skip this file}}**: ponechá tento súbor bez zmeny;
+- **{{Replace in all remaining files}}**: potvrdí tento súbor a všetky nasledujúce;
+- **{{Cancel}}**: nič nenahradí. Ak sú už niektoré súbory potvrdené, program sa najprv opýta: *{{Replace}}* (len v
+  týchto súboroch), *{{Replace nothing}}* alebo *{{Cancel}}* (späť k náhľadu).
+
+Až do konca sa nič nezapisuje. Dokumenty *{{Office}}* a *{{PDF}}* sa nezobrazujú, pretože sa nikdy nemenia. Zrušte
+začiarknutie *{{Show this preview before every replace}}*, ak chcete náhľad vypnúť; znova ho zapnete v
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Bez náhľadu program len požiada o potvrdenie a
+povie, či sa vytvoria záložné kópie.
 
 Odporúčaný postup:
 
 1. vyplňte *{{Find}}* a *{{Replace}}* a kliknite na **{{Search}}**;
 2. pozrite si výsledky a rámček pred/po pod náhľadom;
 3. zrušte začiarknutie pri tom, čo sa nemá zmeniť;
-4. kliknite na **{{Replace in checked}}**.
+4. kliknite na **{{Replace all}}** alebo **{{Replace in checked}}** a skontrolujte každý súbor v okne náhľadu.
 
 Ak po hľadaní zmeníte *{{Find}}* alebo možnosti, *{{Replace in checked}}* vás požiada o nové hľadanie, aby nikdy
 nenahradil niečo iné, než ste začiarkli. Súbor, ktorý po hľadaní zmenil iný program, zostane nedotknutý.
@@ -356,6 +371,7 @@ verzia), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support/Reg
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Medzerník | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

@@ -185,14 +185,29 @@ There are two ways:
 - **{{Replace in checked}}**: replaces only what is ticked in the results. Every file and every single line has
   its own checkbox: untick the ones to keep as they are. **Space** ticks or unticks the selected lines.
 
-Before replacing, the program asks for confirmation and tells you whether backup copies will be made.
+**{{Replace preview}}.** Before anything is written, a window shows the changes one file at a time. It is used by
+*{{Replace all}}*, *{{Replace in checked}}* and *{{Multiple replace}}*; *{{Replace all}}* runs a search first. For
+each file you see every line as it is now (−, match in red) and as it will become (+, replacement in green). The
+header shows the path, the file number out of the total and how many files are already confirmed; the window also
+says whether backup copies will be made.
+
+- **{{Replace in this file}}** (Enter): confirm this file and show the next one;
+- **{{Skip this file}}**: leave this file unchanged;
+- **{{Replace in all remaining files}}**: confirm this file and all the following ones;
+- **{{Cancel}}**: replace nothing. If some files are already confirmed, the program asks first: *{{Replace}}* (only
+  those files), *{{Replace nothing}}* or *{{Cancel}}* (back to the preview).
+
+Nothing is written until the end. *{{Office}}* and *{{PDF}}* documents are not shown, because they are never
+modified. Untick *{{Show this preview before every replace}}* to turn the preview off, and turn it back on in
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. With the preview off, the program only asks for
+confirmation and tells you whether backup copies will be made.
 
 Recommended way of working:
 
 1. fill in *{{Find}}* and *{{Replace}}* and click **{{Search}}**;
 2. look at the results and at the before/after box under the preview;
 3. untick what must not change;
-4. click **{{Replace in checked}}**.
+4. click **{{Replace all}}** or **{{Replace in checked}}** and check each file in the preview window.
 
 If you change *{{Find}}* or the options after the search, *{{Replace in checked}}* asks you to search again, so it
 never replaces something different from what you checked. A file that was changed by another program after the
@@ -359,6 +374,7 @@ window, so use `--backup`. Exit codes: 0 found, 1 nothing found, 2 errors.
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Space | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

@@ -188,14 +188,29 @@ Hi ha dues maneres:
   pròpia casella: desmarqueu el que ha de quedar igual. La **barra d'espai** marca o desmarca les línies
   seleccionades.
 
-Abans de substituir, el programa demana confirmació i diu si es faran còpies de seguretat.
+**Previsualització de la substitució.** Abans d'escriure res, una finestra mostra els canvis fitxer per fitxer. La fan servir
+*Substitueix-ho tot*, *Substitueix als marcats* i *Substitució múltiple*; *Substitueix-ho tot* primer fa una cerca. A cada
+fitxer veieu cada línia tal com és ara (−, coincidència en vermell) i com quedarà (+, substitució en verd). La
+capçalera mostra el camí, el número del fitxer sobre el total i quants fitxers ja estan confirmats; la finestra també
+indica si es faran còpies de seguretat.
+
+- **Substitueix en aquest fitxer** (Retorn): confirma aquest fitxer i mostra el següent;
+- **Omet aquest fitxer**: deixa aquest fitxer sense canvis;
+- **Substitueix en tots els fitxers restants**: confirma aquest fitxer i tots els següents;
+- **Cancel·la**: no substitueix res. Si ja hi ha fitxers confirmats, el programa pregunta abans: *Substitueix* (només
+  aquests fitxers), *No substitueixis res* o *Cancel·la* (tornar a la previsualització).
+
+No s'escriu res fins al final. Els documents *Office* i *PDF* no es mostren, perquè no es modifiquen mai.
+Desmarqueu *Mostra aquesta previsualització abans de cada substitució* per desactivar la previsualització, i torneu-la a activar a
+*Eines → Configuració → General → Previsualització de la substitució*. Sense previsualització, el programa només demana una
+confirmació i indica si es faran còpies de seguretat.
 
 Manera de treballar recomanada:
 
 1. empleneu *Cerca* i *Substitueix* i feu clic a **Cerca**;
 2. mireu els resultats i el quadre abans/després sota la previsualització;
 3. desmarqueu el que no ha de canviar;
-4. feu clic a **Substitueix als marcats**.
+4. feu clic a **Substitueix-ho tot** o **Substitueix als marcats** i reviseu cada fitxer a la finestra de previsualització.
 
 Si canvieu *Cerca* o les opcions després de cercar, *Substitueix als marcats* us demana que torneu a cercar, perquè
 no substitueixi mai una cosa diferent del que heu marcat. Un fitxer modificat per un altre programa després de la
@@ -366,6 +381,7 @@ finestra, així que feu servir `--backup`. Codis de sortida: 0 trobat, 1 res tro
 | F1 | Tutorial d'expressions regulars |
 | F2 | Ajuda per a regex |
 | F4 | Tauler de previsualització |
+| Retorn (Previsualització de la substitució) | Substitueix en aquest fitxer |
 | Barra d'espai | Marca la selecció / Desmarca la selecció |
 | Ctrl+Q | Surt |
 

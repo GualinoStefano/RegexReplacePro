@@ -186,14 +186,29 @@ Există două moduri:
 - **{{Replace in checked}}**: înlocuiește doar ce este bifat în rezultate. Fiecare fișier și fiecare linie are propria
   casetă: debifați ce trebuie să rămână neschimbat. **Bara de spațiu** bifează sau debifează liniile selectate.
 
-Înainte de înlocuire, programul cere confirmarea și spune dacă se vor face copii de rezervă.
+**{{Replace preview}}.** Înainte să se scrie ceva, o fereastră arată modificările fișier cu fișier. O folosesc
+*{{Replace all}}*, *{{Replace in checked}}* și *{{Multiple replace}}*; *{{Replace all}}* face mai întâi o căutare.
+Pentru fiecare fișier vedeți fiecare linie așa cum este acum (−, potrivirea cu roșu) și cum va deveni (+, înlocuirea
+cu verde). Antetul arată calea, numărul fișierului din total și câte fișiere sunt deja confirmate; fereastra spune și
+dacă se vor face copii de siguranță.
+
+- **{{Replace in this file}}** (Enter): confirmă acest fișier și îl arată pe următorul;
+- **{{Skip this file}}**: lasă acest fișier neschimbat;
+- **{{Replace in all remaining files}}**: confirmă acest fișier și toate cele care urmează;
+- **{{Cancel}}**: nu înlocuiește nimic. Dacă unele fișiere sunt deja confirmate, programul întreabă mai întâi:
+  *{{Replace}}* (doar acele fișiere), *{{Replace nothing}}* sau *{{Cancel}}* (înapoi la previzualizare).
+
+Nimic nu se scrie până la sfârșit. Documentele *{{Office}}* și *{{PDF}}* nu sunt arătate, pentru că nu sunt modificate
+niciodată. Debifați *{{Show this preview before every replace}}* pentru a dezactiva previzualizarea și reactivați-o în
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Fără previzualizare, programul cere doar o
+confirmare și spune dacă se vor face copii de siguranță.
 
 Modul de lucru recomandat:
 
 1. completați *{{Find}}* și *{{Replace}}* și dați clic pe **{{Search}}**;
 2. uitați-vă la rezultate și la caseta înainte/după de sub previzualizare;
 3. debifați ce nu trebuie să se schimbe;
-4. dați clic pe **{{Replace in checked}}**.
+4. faceți clic pe **{{Replace all}}** sau **{{Replace in checked}}** și verificați fiecare fișier în fereastra de previzualizare.
 
 Dacă schimbați *{{Find}}* sau opțiunile după căutare, *{{Replace in checked}}* vă cere să căutați din nou, ca să nu
 înlocuiască niciodată altceva decât ați bifat. Un fișier modificat de alt program după căutare nu este atins.
@@ -362,6 +377,7 @@ folosiți `--backup`. Coduri de ieșire: 0 găsit, 1 nimic găsit, 2 erori.
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Bara de spațiu | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

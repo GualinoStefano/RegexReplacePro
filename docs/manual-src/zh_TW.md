@@ -161,14 +161,27 @@
 - **{{Replace all}}**（Ctrl+Shift+R）：重新搜尋，並在**找到的所有檔案**中取代，無論是否勾選。
 - **{{Replace in checked}}**：只取代結果中勾選的內容。每個檔案與每一行都有自己的核取方塊：取消勾選需要保持不變的內容。**空白鍵**可勾選或取消勾選所選的行。
 
-取代之前，程式會要求確認，並告知是否會建立備份。
+**{{Replace preview}}。** 在寫入任何內容之前，會有一個視窗逐一顯示每個檔案的變更。*{{Replace all}}*、*{{Replace in checked}}*
+和 *{{Multiple replace}}* 都會使用它；*{{Replace all}}* 會先執行一次搜尋。對每個檔案，您都能看到每一行現在的樣子（−，
+相符內容為紅色）和將要變成的樣子（+，取代內容為綠色）。標題顯示路徑、該檔案是總數中的第幾個以及已確認的檔案數；
+視窗也會說明是否會建立備份副本。
+
+- **{{Replace in this file}}**（Enter）：確認此檔案並顯示下一個；
+- **{{Skip this file}}**：保持此檔案不變；
+- **{{Replace in all remaining files}}**：確認此檔案及之後的所有檔案；
+- **{{Cancel}}**：什麼都不取代。如果已有檔案被確認，程式會先詢問：*{{Replace}}*（僅這些檔案）、*{{Replace nothing}}*
+  或 *{{Cancel}}*（返回預覽）。
+
+直到最後才會寫入。*{{Office}}* 和 *{{PDF}}* 文件不會顯示，因為它們從不被修改。取消勾選
+*{{Show this preview before every replace}}* 可關閉預覽，在 *{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*
+中可重新開啟。關閉預覽後，程式只會要求確認，並說明是否會建立備份副本。
 
 建議的操作流程：
 
 1. 填寫 *{{Find}}* 和 *{{Replace}}*，然後按一下 **{{Search}}**；
 2. 查看結果與預覽下方的修改前/後方框；
 3. 取消勾選不應變更的內容；
-4. 按一下 **{{Replace in checked}}**。
+4. 按一下 **{{Replace all}}** 或 **{{Replace in checked}}**，並在預覽視窗中檢查每個檔案。
 
 如果在搜尋後變更了 *{{Find}}* 或選項，*{{Replace in checked}}* 會要求您重新搜尋，確保絕不會取代您勾選以外的內容。搜尋後被其他程式修改過的檔案不會被變更。
 
@@ -309,6 +322,7 @@
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | 空白鍵 | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

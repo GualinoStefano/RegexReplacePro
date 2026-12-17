@@ -189,14 +189,29 @@ Er zijn twee manieren:
 - **Vervangen in aangevinkte**: vervangt alleen wat in de resultaten is aangevinkt. Elk bestand en elke regel heeft een
   eigen vakje: vink uit wat moet blijven zoals het is. De **spatiebalk** vinkt de geselecteerde regels aan of uit.
 
-Voor het vervangen vraagt het programma om bevestiging en zegt het of er reservekopieën worden gemaakt.
+**Voorbeeld van vervanging.** Voordat er iets wordt geschreven, toont een venster de wijzigingen bestand voor bestand. Het
+wordt gebruikt door *Alles vervangen*, *Vervangen in aangevinkte* en *Meervoudig vervangen*; *Alles vervangen* zoekt
+eerst. Per bestand ziet u elke regel zoals hij nu is (−, overeenkomst in rood) en zoals hij wordt (+, vervanging in
+groen). De kop toont het pad, het nummer van het bestand op het totaal en hoeveel bestanden al bevestigd zijn; het
+venster zegt ook of er reservekopieën worden gemaakt.
+
+- **Vervangen in dit bestand** (Enter): bevestigt dit bestand en toont het volgende;
+- **Dit bestand overslaan**: laat dit bestand ongewijzigd;
+- **Vervangen in alle overige bestanden**: bevestigt dit bestand en alle volgende;
+- **Annuleren**: vervangt niets. Als er al bestanden bevestigd zijn, vraagt het programma eerst: *Vervangen*
+  (alleen die bestanden), *Niets vervangen* of *Annuleren* (terug naar het voorbeeld).
+
+Pas aan het eind wordt er geschreven. *Office*- en *PDF*-documenten worden niet getoond, omdat ze nooit worden
+gewijzigd. Vink *Dit voorbeeld vóór elke vervanging tonen* uit om het voorbeeld uit te zetten, en zet het weer aan
+in *Extra → Instellingen → Algemeen → Voorbeeld van vervanging*. Zonder voorbeeld vraagt het programma alleen om
+bevestiging en zegt het of er reservekopieën worden gemaakt.
 
 Aanbevolen werkwijze:
 
 1. vul *Zoeken* en *Vervangen* in en klik op **Zoeken**;
 2. bekijk de resultaten en het voor/na-vak onder het voorbeeld;
 3. vink uit wat niet mag veranderen;
-4. klik op **Vervangen in aangevinkte**.
+4. klik op **Alles vervangen** of **Vervangen in aangevinkte** en controleer elk bestand in het voorbeeldvenster.
 
 Wijzig je *Zoeken* of de opties na het zoeken, dan vraagt *Vervangen in aangevinkte* om opnieuw te zoeken, zodat er
 nooit iets anders wordt vervangen dan je hebt aangevinkt. Een bestand dat na het zoeken door een ander programma is
@@ -363,6 +378,7 @@ worden gemaakt, dus gebruik `--backup`. Afsluitcodes: 0 gevonden, 1 niets gevond
 | F1 | Handleiding reguliere expressies |
 | F2 | Regex-hulp |
 | F4 | Voorbeeldpaneel |
+| Enter (Voorbeeld van vervanging) | Vervangen in dit bestand |
 | Spatiebalk | Selectie aanvinken / Selectie uitvinken |
 | Ctrl+Q | Afsluiten |
 

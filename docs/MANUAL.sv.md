@@ -182,14 +182,29 @@ Det finns två sätt:
 - **Ersätt i markerade**: ersätter bara det som är markerat i resultaten. Varje fil och varje rad har en egen
   kryssruta: avmarkera det som ska förbli oförändrat. **Mellanslag** markerar eller avmarkerar de valda raderna.
 
-Innan något ersätts ber programmet om bekräftelse och säger om säkerhetskopior kommer att göras.
+**Förhandsvisning av ersättning.** Innan något skrivs visar ett fönster ändringarna en fil i taget. Det används av
+*Ersätt alla*, *Ersätt i markerade* och *Ersätt flera*; *Ersätt alla* söker först. För varje fil
+ser du varje rad som den är nu (−, träffen i rött) och som den kommer att bli (+, ersättningen i grönt). Rubriken visar
+sökvägen, filens nummer av det totala antalet och hur många filer som redan är bekräftade; fönstret säger också om
+säkerhetskopior kommer att göras.
+
+- **Ersätt i den här filen** (Enter): bekräftar den här filen och visar nästa;
+- **Hoppa över den här filen**: lämnar den här filen oförändrad;
+- **Ersätt i alla återstående filer**: bekräftar den här filen och alla följande;
+- **Avbryt**: ersätter ingenting. Om några filer redan är bekräftade frågar programmet först: *Ersätt* (bara
+  de filerna), *Ersätt ingenting* eller *Avbryt* (tillbaka till förhandsvisningen).
+
+Ingenting skrivs förrän i slutet. *Office*- och *PDF*-dokument visas inte, eftersom de aldrig ändras. Avmarkera
+*Visa den här förhandsvisningen före varje ersättning* för att stänga av förhandsvisningen, och slå på den igen i
+*Verktyg → Inställningar → Allmänt → Förhandsvisning av ersättning*. Utan förhandsvisning ber programmet bara om en
+bekräftelse och säger om säkerhetskopior kommer att göras.
 
 Rekommenderat arbetssätt:
 
 1. fyll i *Sök efter* och *Ersätt* och klicka på **Sök**;
 2. titta på resultaten och före/efter-rutan under förhandsvisningen;
 3. avmarkera det som inte får ändras;
-4. klicka på **Ersätt i markerade**.
+4. klicka på **Ersätt alla** eller **Ersätt i markerade** och granska varje fil i förhandsvisningsfönstret.
 
 Om du ändrar *Sök efter* eller alternativen efter sökningen ber *Ersätt i markerade* dig att söka igen, så att den
 aldrig ersätter något annat än det du markerade. En fil som ändrats av ett annat program efter sökningen lämnas orörd.
@@ -353,6 +368,7 @@ alternativ) i en fil; *Verktyg → Importera inställningar* läser in den på d
 | F1 | Guide till reguljära uttryck |
 | F2 | Regex-hjälp |
 | F4 | Förhandsgranskning |
+| Enter (Förhandsvisning av ersättning) | Ersätt i den här filen |
 | Mellanslag | Markera valda / Avmarkera valda |
 | Ctrl+Q | Avsluta |
 

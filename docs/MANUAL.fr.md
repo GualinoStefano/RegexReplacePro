@@ -191,14 +191,29 @@ Il y a deux façons :
   ligne a sa propre case : décochez ce qui doit rester tel quel. La **barre d'espace** coche ou décoche les lignes
   sélectionnées.
 
-Avant de remplacer, le programme demande une confirmation et indique si des copies de sauvegarde seront faites.
+**Aperçu du remplacement.** Avant toute écriture, une fenêtre montre les modifications fichier par fichier. Elle est
+utilisée par *Tout remplacer*, *Remplacer dans les cochés* et *Remplacements multiples* ; *Tout remplacer* lance d'abord une
+recherche. Pour chaque fichier, vous voyez chaque ligne telle qu'elle est (−, occurrence en rouge) et telle qu'elle
+deviendra (+, remplacement en vert). L'en-tête indique le chemin, le numéro du fichier sur le total et combien de
+fichiers sont déjà confirmés ; la fenêtre indique aussi si des copies de sauvegarde seront faites.
+
+- **Remplacer dans ce fichier** (Entrée) : confirme ce fichier et affiche le suivant ;
+- **Ignorer ce fichier** : laisse ce fichier inchangé ;
+- **Remplacer dans tous les fichiers restants** : confirme ce fichier et tous les suivants ;
+- **Annuler** : ne remplace rien. Si des fichiers sont déjà confirmés, le programme demande d'abord : *Remplacer*
+  (seulement ces fichiers), *Ne rien remplacer* ou *Annuler* (retour à l'aperçu).
+
+Rien n'est écrit avant la fin. Les documents *Office* et *PDF* ne sont pas affichés, car ils ne sont jamais
+modifiés. Décochez *Afficher cet aperçu avant chaque remplacement* pour désactiver l'aperçu, et réactivez-le dans
+*Outils → Paramètres → Général → Aperçu du remplacement*. Sans aperçu, le programme demande seulement une
+confirmation et indique si des copies de sauvegarde seront faites.
 
 Méthode conseillée :
 
 1. remplissez *Chercher* et *Remplacer* et cliquez sur **Chercher** ;
 2. regardez les résultats et la zone avant/après sous l'aperçu ;
 3. décochez ce qui ne doit pas changer ;
-4. cliquez sur **Remplacer dans les cochés**.
+4. cliquez sur **Tout remplacer** ou **Remplacer dans les cochés** et vérifiez chaque fichier dans la fenêtre d'aperçu.
 
 Si vous modifiez *Chercher* ou les options après la recherche, *Remplacer dans les cochés* vous demande de chercher à
 nouveau : il ne remplace jamais autre chose que ce que vous avez coché. Un fichier modifié par un autre programme
@@ -369,6 +384,7 @@ depuis la fenêtre : utilisez `--backup`. Codes de sortie : 0 trouvé, 1 rien tr
 | F1 | Tutoriel sur les expressions régulières |
 | F2 | Aide aux regex |
 | F4 | Panneau d'aperçu |
+| Entrée (Aperçu du remplacement) | Remplacer dans ce fichier |
 | Barre d'espace | Cocher la sélection / Décocher la sélection |
 | Ctrl+Q | Quitter |
 

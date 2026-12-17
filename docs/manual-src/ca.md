@@ -188,14 +188,29 @@ Hi ha dues maneres:
   pròpia casella: desmarqueu el que ha de quedar igual. La **barra d'espai** marca o desmarca les línies
   seleccionades.
 
-Abans de substituir, el programa demana confirmació i diu si es faran còpies de seguretat.
+**{{Replace preview}}.** Abans d'escriure res, una finestra mostra els canvis fitxer per fitxer. La fan servir
+*{{Replace all}}*, *{{Replace in checked}}* i *{{Multiple replace}}*; *{{Replace all}}* primer fa una cerca. A cada
+fitxer veieu cada línia tal com és ara (−, coincidència en vermell) i com quedarà (+, substitució en verd). La
+capçalera mostra el camí, el número del fitxer sobre el total i quants fitxers ja estan confirmats; la finestra també
+indica si es faran còpies de seguretat.
+
+- **{{Replace in this file}}** (Retorn): confirma aquest fitxer i mostra el següent;
+- **{{Skip this file}}**: deixa aquest fitxer sense canvis;
+- **{{Replace in all remaining files}}**: confirma aquest fitxer i tots els següents;
+- **{{Cancel}}**: no substitueix res. Si ja hi ha fitxers confirmats, el programa pregunta abans: *{{Replace}}* (només
+  aquests fitxers), *{{Replace nothing}}* o *{{Cancel}}* (tornar a la previsualització).
+
+No s'escriu res fins al final. Els documents *{{Office}}* i *{{PDF}}* no es mostren, perquè no es modifiquen mai.
+Desmarqueu *{{Show this preview before every replace}}* per desactivar la previsualització, i torneu-la a activar a
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Sense previsualització, el programa només demana una
+confirmació i indica si es faran còpies de seguretat.
 
 Manera de treballar recomanada:
 
 1. empleneu *{{Find}}* i *{{Replace}}* i feu clic a **{{Search}}**;
 2. mireu els resultats i el quadre abans/després sota la previsualització;
 3. desmarqueu el que no ha de canviar;
-4. feu clic a **{{Replace in checked}}**.
+4. feu clic a **{{Replace all}}** o **{{Replace in checked}}** i reviseu cada fitxer a la finestra de previsualització.
 
 Si canvieu *{{Find}}* o les opcions després de cercar, *{{Replace in checked}}* us demana que torneu a cercar, perquè
 no substitueixi mai una cosa diferent del que heu marcat. Un fitxer modificat per un altre programa després de la
@@ -366,6 +381,7 @@ finestra, així que feu servir `--backup`. Codis de sortida: 0 trobat, 1 res tro
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Retorn ({{Replace preview}}) | {{Replace in this file}} |
 | Barra d'espai | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

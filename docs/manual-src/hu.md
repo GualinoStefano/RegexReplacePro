@@ -187,14 +187,29 @@ Két mód van:
   saját jelölőnégyzete van: vegye ki a jelölést abból, aminek változatlannak kell maradnia. A **Szóköz** bejelöli vagy
   kiveszi a jelölést a kijelölt sorokból.
 
-Csere előtt a program megerősítést kér, és jelzi, készül-e biztonsági másolat.
+**{{Replace preview}}.** Mielőtt bármi kiírásra kerülne, egy ablak fájlonként mutatja a változásokat. Ezt használja a
+*{{Replace all}}*, a *{{Replace in checked}}* és a *{{Multiple replace}}*; a *{{Replace all}}* előbb keres. Minden
+fájlnál látja az egyes sorokat úgy, ahogy most vannak (−, a találat pirossal), és úgy, ahogy lesznek (+, a csere
+zölddel). A fejléc mutatja az elérési utat, a fájl sorszámát az összesből és azt, hány fájl van már jóváhagyva; az
+ablak azt is jelzi, készülnek-e biztonsági másolatok.
+
+- **{{Replace in this file}}** (Enter): jóváhagyja ezt a fájlt, és megmutatja a következőt;
+- **{{Skip this file}}**: ezt a fájlt változatlanul hagyja;
+- **{{Replace in all remaining files}}**: jóváhagyja ezt a fájlt és az összes következőt;
+- **{{Cancel}}**: semmit nem cserél. Ha már vannak jóváhagyott fájlok, a program előbb megkérdezi: *{{Replace}}* (csak
+  azokban a fájlokban), *{{Replace nothing}}* vagy *{{Cancel}}* (vissza az előnézethez).
+
+A végéig semmi nem kerül kiírásra. Az *{{Office}}*- és *{{PDF}}*-dokumentumok nem jelennek meg, mert soha nem
+módosulnak. Az előnézet kikapcsolásához vegye ki a pipát a *{{Show this preview before every replace}}* elől; újra
+bekapcsolni a *{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}* alatt lehet. Előnézet nélkül a program
+csak megerősítést kér, és jelzi, készülnek-e biztonsági másolatok.
 
 Ajánlott munkamenet:
 
 1. töltse ki a *{{Find}}* és a *{{Replace}}* mezőt, és kattintson a **{{Search}}** gombra;
 2. nézze át a találatokat és az előnézet alatti előtte/utána keretet;
 3. vegye ki a jelölést abból, aminek nem szabad változnia;
-4. kattintson a **{{Replace in checked}}** gombra.
+4. kattintson a **{{Replace all}}** vagy a **{{Replace in checked}}** gombra, és ellenőrizzen minden fájlt az előnézeti ablakban.
 
 Ha a keresés után módosítja a *{{Find}}* mezőt vagy a beállításokat, a *{{Replace in checked}}* új keresést kér, hogy
 soha ne cseréljen mást, mint amit bejelölt. A keresés után másik program által módosított fájlhoz nem nyúl.
@@ -364,6 +379,7 @@ használja a `--backup` kapcsolót. Kilépési kódok: 0 van találat, 1 nincs t
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Szóköz | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

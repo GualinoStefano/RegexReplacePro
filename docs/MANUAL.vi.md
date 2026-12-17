@@ -181,14 +181,29 @@ Có hai cách:
 - **Thay trong tệp đã chọn**: chỉ thay thế những gì được đánh dấu trong kết quả. Mỗi tệp và mỗi dòng có ô đánh dấu
   riêng: bỏ đánh dấu những gì cần giữ nguyên. Phím **cách** đánh dấu hoặc bỏ đánh dấu các dòng đang chọn.
 
-Trước khi thay thế, chương trình yêu cầu xác nhận và cho biết có tạo bản sao lưu hay không.
+**Xem trước thay thế.** Trước khi ghi bất cứ thứ gì, một cửa sổ hiển thị các thay đổi lần lượt từng tệp. Cửa sổ này
+được dùng bởi *Thay thế tất cả*, *Thay trong tệp đã chọn* và *Thay nhiều mục*; *Thay thế tất cả* tìm kiếm trước.
+Với mỗi tệp, bạn thấy từng dòng như hiện tại (−, phần khớp màu đỏ) và như sẽ trở thành (+, phần thay thế màu xanh
+lá). Phần đầu hiển thị đường dẫn, số thứ tự của tệp trên tổng số và số tệp đã được xác nhận; cửa sổ cũng cho biết có
+tạo bản sao lưu hay không.
+
+- **Thay thế trong tệp này** (Enter): xác nhận tệp này và hiển thị tệp tiếp theo;
+- **Bỏ qua tệp này**: giữ nguyên tệp này;
+- **Thay thế trong tất cả các tệp còn lại**: xác nhận tệp này và tất cả các tệp sau;
+- **Hủy**: không thay thế gì. Nếu đã có tệp được xác nhận, chương trình hỏi trước: *Thay bằng* (chỉ những
+  tệp đó), *Không thay thế gì* hoặc *Hủy* (quay lại bản xem trước).
+
+Không có gì được ghi cho đến cuối. Tài liệu *Office* và *PDF* không được hiển thị, vì chúng không bao giờ bị
+sửa đổi. Bỏ chọn *Hiện bản xem trước này trước mỗi lần thay thế* để tắt bản xem trước, và bật lại trong
+*Công cụ → Cài đặt → Chung → Xem trước thay thế*. Khi tắt bản xem trước, chương trình chỉ hỏi xác
+nhận và cho biết có tạo bản sao lưu hay không.
 
 Cách làm việc được khuyên dùng:
 
 1. điền *Tìm* và *Thay bằng* rồi nhấp **Tìm kiếm**;
 2. xem kết quả và khung trước/sau bên dưới phần xem trước;
 3. bỏ đánh dấu những gì không được thay đổi;
-4. nhấp **Thay trong tệp đã chọn**.
+4. nhấp **Thay thế tất cả** hoặc **Thay trong tệp đã chọn** và kiểm tra từng tệp trong cửa sổ xem trước.
 
 Nếu bạn đổi *Tìm* hoặc các tùy chọn sau khi tìm, *Thay trong tệp đã chọn* sẽ yêu cầu bạn tìm lại, để không bao
 giờ thay thế thứ gì khác ngoài những gì bạn đã đánh dấu. Tệp bị chương trình khác thay đổi sau khi tìm sẽ không bị
@@ -353,6 +368,7 @@ vậy hãy dùng `--backup`. Mã thoát: 0 có kết quả, 1 không tìm thấy
 | F1 | Hướng dẫn biểu thức chính quy |
 | F2 | Trợ giúp regex |
 | F4 | Khung xem trước |
+| Enter (Xem trước thay thế) | Thay thế trong tệp này |
 | Phím cách | Đánh dấu mục đã chọn / Bỏ đánh dấu mục đã chọn |
 | Ctrl+Q | Thoát |
 

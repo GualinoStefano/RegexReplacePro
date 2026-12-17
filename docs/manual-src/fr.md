@@ -191,14 +191,29 @@ Il y a deux façons :
   ligne a sa propre case : décochez ce qui doit rester tel quel. La **barre d'espace** coche ou décoche les lignes
   sélectionnées.
 
-Avant de remplacer, le programme demande une confirmation et indique si des copies de sauvegarde seront faites.
+**{{Replace preview}}.** Avant toute écriture, une fenêtre montre les modifications fichier par fichier. Elle est
+utilisée par *{{Replace all}}*, *{{Replace in checked}}* et *{{Multiple replace}}* ; *{{Replace all}}* lance d'abord une
+recherche. Pour chaque fichier, vous voyez chaque ligne telle qu'elle est (−, occurrence en rouge) et telle qu'elle
+deviendra (+, remplacement en vert). L'en-tête indique le chemin, le numéro du fichier sur le total et combien de
+fichiers sont déjà confirmés ; la fenêtre indique aussi si des copies de sauvegarde seront faites.
+
+- **{{Replace in this file}}** (Entrée) : confirme ce fichier et affiche le suivant ;
+- **{{Skip this file}}** : laisse ce fichier inchangé ;
+- **{{Replace in all remaining files}}** : confirme ce fichier et tous les suivants ;
+- **{{Cancel}}** : ne remplace rien. Si des fichiers sont déjà confirmés, le programme demande d'abord : *{{Replace}}*
+  (seulement ces fichiers), *{{Replace nothing}}* ou *{{Cancel}}* (retour à l'aperçu).
+
+Rien n'est écrit avant la fin. Les documents *{{Office}}* et *{{PDF}}* ne sont pas affichés, car ils ne sont jamais
+modifiés. Décochez *{{Show this preview before every replace}}* pour désactiver l'aperçu, et réactivez-le dans
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Sans aperçu, le programme demande seulement une
+confirmation et indique si des copies de sauvegarde seront faites.
 
 Méthode conseillée :
 
 1. remplissez *{{Find}}* et *{{Replace}}* et cliquez sur **{{Search}}** ;
 2. regardez les résultats et la zone avant/après sous l'aperçu ;
 3. décochez ce qui ne doit pas changer ;
-4. cliquez sur **{{Replace in checked}}**.
+4. cliquez sur **{{Replace all}}** ou **{{Replace in checked}}** et vérifiez chaque fichier dans la fenêtre d'aperçu.
 
 Si vous modifiez *{{Find}}* ou les options après la recherche, *{{Replace in checked}}* vous demande de chercher à
 nouveau : il ne remplace jamais autre chose que ce que vous avez coché. Un fichier modifié par un autre programme
@@ -369,6 +384,7 @@ depuis la fenêtre : utilisez `--backup`. Codes de sortie : 0 trouvé, 1 rien tr
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Entrée ({{Replace preview}}) | {{Replace in this file}} |
 | Barre d'espace | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

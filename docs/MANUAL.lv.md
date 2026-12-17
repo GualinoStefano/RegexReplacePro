@@ -185,14 +185,29 @@ Ir divi veidi:
   izvēles rūtiņa: noņemiet atzīmi tam, kam jāpaliek nemainītam. **Atstarpes** taustiņš atzīmē vai noņem atzīmi
   atlasītajām rindām.
 
-Pirms aizstāšanas programma lūdz apstiprinājumu un pasaka, vai tiks veidotas rezerves kopijas.
+**Aizstāšanas priekšskatījums.** Pirms kaut kas tiek ierakstīts, logs parāda izmaiņas pa vienam failam. To izmanto
+*Aizstāt visu*, *Aizstāt atzīmētajos* un *Vairākas aizstāšanas*; *Aizstāt visu* vispirms veic meklēšanu. Katrā
+failā redzat katru rindu tādu, kāda tā ir tagad (−, atbilstība sarkanā krāsā), un tādu, kāda tā būs (+, aizstājums
+zaļā krāsā). Galvenē redzams ceļš, faila numurs no kopējā skaita un cik failu jau ir apstiprināti; logs arī norāda,
+vai tiks veidotas rezerves kopijas.
+
+- **Aizstāt šajā failā** (Enter): apstiprina šo failu un parāda nākamo;
+- **Izlaist šo failu**: atstāj šo failu nemainītu;
+- **Aizstāt visos atlikušajos failos**: apstiprina šo failu un visus nākamos;
+- **Atcelt**: neaizstāj neko. Ja daži faili jau ir apstiprināti, programma vispirms jautā: *Aizstāt* (tikai
+  šos failus), *Neko neaizstāt* vai *Atcelt* (atpakaļ uz priekšskatījumu).
+
+Nekas netiek ierakstīts līdz beigām. *Office* un *PDF* dokumenti netiek rādīti, jo tie nekad netiek mainīti.
+Lai izslēgtu priekšskatījumu, noņemiet atzīmi no *Rādīt šo priekšskatījumu pirms katras aizstāšanas*; atkal ieslēgt to var
+*Rīki → Iestatījumi → Vispārīgi → Aizstāšanas priekšskatījums*. Bez priekšskatījuma programma tikai prasa
+apstiprinājumu un norāda, vai tiks veidotas rezerves kopijas.
 
 Ieteicamā darba gaita:
 
 1. aizpildiet *Atrast* un *Aizstāt* un noklikšķiniet uz **Meklēt**;
 2. apskatiet rezultātus un lodziņu pirms/pēc zem priekšskatījuma;
 3. noņemiet atzīmi tam, kam nav jāmainās;
-4. noklikšķiniet uz **Aizstāt atzīmētajos**.
+4. noklikšķiniet uz **Aizstāt visu** vai **Aizstāt atzīmētajos** un pārbaudiet katru failu priekšskatījuma logā.
 
 Ja pēc meklēšanas maināt *Atrast* vai opcijas, *Aizstāt atzīmētajos* lūdz meklēt vēlreiz, lai nekad neaizstātu
 neko citu kā to, ko atzīmējāt. Fails, ko pēc meklēšanas mainījusi cita programma, netiek aizskarts.
@@ -359,6 +374,7 @@ versija), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support/Re
 | F1 | Regulāro izteiksmju pamācība |
 | F2 | Regex palīgs |
 | F4 | Priekšskatījuma panelis |
+| Enter (Aizstāšanas priekšskatījums) | Aizstāt šajā failā |
 | Atstarpe | Atzīmēt izvēlētos / Noņemt izvēlēto atzīmi |
 | Ctrl+Q | Iziet |
 

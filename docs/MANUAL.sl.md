@@ -184,14 +184,29 @@ Na voljo sta dva načina:
   svoje potrditveno polje: odstranite oznako s tistega, kar naj ostane nespremenjeno. **Preslednica** označi ali
   odznači izbrane vrstice.
 
-Pred zamenjavo program zahteva potrditev in pove, ali bodo narejene varnostne kopije.
+**Predogled zamenjave.** Preden se karkoli zapiše, okno pokaže spremembe datoteko za datoteko. Uporabljajo ga
+*Zamenjaj vse*, *Zamenjaj v označenih* in *Več zamenjav*; *Zamenjaj vse* najprej išče. Pri vsaki
+datoteki vidite vsako vrstico, kakršna je zdaj (−, ujemanje rdeče), in kakršna bo (+, zamenjava zeleno). Glava
+pokaže pot, številko datoteke od skupnega števila in koliko datotek je že potrjenih; okno pove tudi, ali bodo
+narejene varnostne kopije.
+
+- **Zamenjaj v tej datoteki** (Enter): potrdi to datoteko in pokaže naslednjo;
+- **Preskoči to datoteko**: pusti to datoteko nespremenjeno;
+- **Zamenjaj v vseh preostalih datotekah**: potrdi to datoteko in vse naslednje;
+- **Prekliči**: ne zamenja ničesar. Če so nekatere datoteke že potrjene, program najprej vpraša: *Zamenjaj* (samo
+  v teh datotekah), *Ne zamenjaj ničesar* ali *Prekliči* (nazaj na predogled).
+
+Do konca se nič ne zapiše. Dokumenti *Office* in *PDF* niso prikazani, ker se nikoli ne spreminjajo. Odstranite
+kljukico pri *Pokaži ta predogled pred vsako zamenjavo*, da izklopite predogled; znova ga vklopite v
+*Orodja → Nastavitve → Splošno → Predogled zamenjave*. Brez predogleda program le zahteva potrditev in pove,
+ali bodo narejene varnostne kopije.
 
 Priporočen način dela:
 
 1. izpolnite *Najdi* in *Zamenjaj* ter kliknite **Išči**;
 2. preglejte rezultate in okvir pred/po pod predogledom;
 3. odstranite oznako s tistega, kar se ne sme spremeniti;
-4. kliknite **Zamenjaj v označenih**.
+4. kliknite **Zamenjaj vse** ali **Zamenjaj v označenih** in preverite vsako datoteko v oknu predogleda.
 
 Če po iskanju spremenite *Najdi* ali možnosti, *Zamenjaj v označenih* zahteva novo iskanje, da nikoli ne
 zamenja česa drugega, kot ste označili. Datoteka, ki jo je po iskanju spremenil drug program, ostane nedotaknjena.
@@ -356,6 +371,7 @@ različica), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support
 | F1 | Vodnik po regularnih izrazih |
 | F2 | Pomoč za regex |
 | F4 | Podokno predogleda |
+| Enter (Predogled zamenjave) | Zamenjaj v tej datoteki |
 | Preslednica | Označi izbrane / Odznači izbrane |
 | Ctrl+Q | Izhod |
 

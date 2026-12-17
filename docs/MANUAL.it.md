@@ -187,14 +187,29 @@ Ci sono due modi:
   la sua casella: togli la spunta a quelli da lasciare come sono. La **barra spaziatrice** spunta o toglie la
   spunta alle righe selezionate.
 
-Prima di sostituire, il programma chiede conferma e dice se verranno fatte copie di backup.
+**Anteprima della sostituzione.** Prima di scrivere qualsiasi cosa, una finestra mostra le modifiche un file alla volta. La usano
+*Sostituisci tutto*, *Sostituisci nei selezionati* e *Sostituzioni multiple*; *Sostituisci tutto* prima esegue una ricerca. Per
+ogni file vedi ogni riga com'è adesso (−, corrispondenza in rosso) e come diventerà (+, sostituzione in verde).
+L'intestazione mostra il percorso, il numero del file sul totale e quanti file sono già confermati; la finestra dice
+anche se verranno fatte le copie di backup.
+
+- **Sostituisci in questo file** (Invio): conferma questo file e mostra il successivo;
+- **Salta questo file**: lascia questo file com'è;
+- **Sostituisci in tutti i file rimanenti**: conferma questo file e tutti quelli che seguono;
+- **Annulla**: non sostituisce niente. Se alcuni file sono già confermati, il programma prima chiede: *Sostituisci*
+  (solo quei file), *Non sostituire niente* o *Annulla* (torna all'anteprima).
+
+Niente viene scritto fino alla fine. I documenti *Office* e *PDF* non sono mostrati, perché non vengono mai
+modificati. Togli la spunta a *Mostra questa anteprima prima di ogni sostituzione* per disattivare l'anteprima, e riattivala
+in *Strumenti → Impostazioni → Generale → Anteprima della sostituzione*. Con l'anteprima disattivata, il programma chiede
+solo una conferma e dice se verranno fatte le copie di backup.
 
 Il modo di lavorare consigliato:
 
 1. compila *Trova* e *Sostituisci* e fai clic su **Cerca**;
 2. guarda i risultati e il riquadro prima/dopo sotto l'anteprima;
 3. togli la spunta a ciò che non deve cambiare;
-4. fai clic su **Sostituisci nei selezionati**.
+4. fai clic su **Sostituisci tutto** o **Sostituisci nei selezionati** e controlla ogni file nella finestra di anteprima.
 
 Se cambi *Trova* o le opzioni dopo la ricerca, *Sostituisci nei selezionati* ti chiede di cercare di nuovo, così non
 sostituisce mai qualcosa di diverso da ciò che hai spuntato. Un file modificato da un altro programma dopo la
@@ -363,6 +378,7 @@ annullare dalla finestra, quindi usa `--backup`. Codici di uscita: 0 trovato, 1 
 | F1 | Tutorial sulle regex |
 | F2 | Aiuto per le regex |
 | F4 | Pannello anteprima |
+| Invio (Anteprima della sostituzione) | Sostituisci in questo file |
 | Barra spaziatrice | Spunta i selezionati / Togli la spunta ai selezionati |
 | Ctrl+Q | Esci |
 

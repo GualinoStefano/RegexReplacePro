@@ -185,14 +185,29 @@ Są dwa sposoby:
 - **{{Replace in checked}}**: zamienia tylko to, co zaznaczono w wynikach. Każdy plik i każdy wiersz ma własne pole
   wyboru: odznacz to, co ma pozostać bez zmian. **Spacja** zaznacza lub odznacza wybrane wiersze.
 
-Przed zamianą program prosi o potwierdzenie i informuje, czy zostaną utworzone kopie zapasowe.
+**{{Replace preview}}.** Zanim cokolwiek zostanie zapisane, okno pokazuje zmiany plik po pliku. Korzystają z niego
+*{{Replace all}}*, *{{Replace in checked}}* i *{{Multiple replace}}*; *{{Replace all}}* najpierw wyszukuje. W każdym
+pliku widzisz każdy wiersz taki, jaki jest teraz (−, dopasowanie na czerwono), i taki, jaki będzie (+, zamiana na
+zielono). Nagłówek pokazuje ścieżkę, numer pliku spośród wszystkich i ile plików jest już zatwierdzonych; okno mówi
+też, czy zostaną zrobione kopie zapasowe.
+
+- **{{Replace in this file}}** (Enter): zatwierdza ten plik i pokazuje następny;
+- **{{Skip this file}}**: pozostawia ten plik bez zmian;
+- **{{Replace in all remaining files}}**: zatwierdza ten plik i wszystkie następne;
+- **{{Cancel}}**: niczego nie zamienia. Jeśli niektóre pliki są już zatwierdzone, program najpierw pyta: *{{Replace}}*
+  (tylko w tych plikach), *{{Replace nothing}}* lub *{{Cancel}}* (powrót do podglądu).
+
+Nic nie jest zapisywane aż do końca. Dokumenty *{{Office}}* i *{{PDF}}* nie są pokazywane, bo nigdy nie są zmieniane.
+Odznacz *{{Show this preview before every replace}}*, aby wyłączyć podgląd; włączysz go ponownie w
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Bez podglądu program prosi tylko o potwierdzenie
+i mówi, czy zostaną zrobione kopie zapasowe.
 
 Zalecany sposób pracy:
 
 1. wypełnij *{{Find}}* i *{{Replace}}* i kliknij **{{Search}}**;
 2. obejrzyj wyniki i ramkę przed/po pod podglądem;
 3. odznacz to, co nie powinno się zmienić;
-4. kliknij **{{Replace in checked}}**.
+4. kliknij **{{Replace all}}** lub **{{Replace in checked}}** i sprawdź każdy plik w oknie podglądu.
 
 Jeśli po wyszukiwaniu zmienisz *{{Find}}* lub opcje, *{{Replace in checked}}* poprosi o ponowne wyszukanie, aby
 nigdy nie zamienić czegoś innego niż zaznaczone. Plik zmieniony przez inny program po wyszukiwaniu pozostaje
@@ -360,6 +375,7 @@ opcje.
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Spacja | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

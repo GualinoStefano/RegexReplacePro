@@ -185,14 +185,29 @@ Są dwa sposoby:
 - **Zamień w zaznaczonych**: zamienia tylko to, co zaznaczono w wynikach. Każdy plik i każdy wiersz ma własne pole
   wyboru: odznacz to, co ma pozostać bez zmian. **Spacja** zaznacza lub odznacza wybrane wiersze.
 
-Przed zamianą program prosi o potwierdzenie i informuje, czy zostaną utworzone kopie zapasowe.
+**Podgląd zamiany.** Zanim cokolwiek zostanie zapisane, okno pokazuje zmiany plik po pliku. Korzystają z niego
+*Zamień wszystko*, *Zamień w zaznaczonych* i *Wielokrotna zamiana*; *Zamień wszystko* najpierw wyszukuje. W każdym
+pliku widzisz każdy wiersz taki, jaki jest teraz (−, dopasowanie na czerwono), i taki, jaki będzie (+, zamiana na
+zielono). Nagłówek pokazuje ścieżkę, numer pliku spośród wszystkich i ile plików jest już zatwierdzonych; okno mówi
+też, czy zostaną zrobione kopie zapasowe.
+
+- **Zamień w tym pliku** (Enter): zatwierdza ten plik i pokazuje następny;
+- **Pomiń ten plik**: pozostawia ten plik bez zmian;
+- **Zamień we wszystkich pozostałych plikach**: zatwierdza ten plik i wszystkie następne;
+- **Anuluj**: niczego nie zamienia. Jeśli niektóre pliki są już zatwierdzone, program najpierw pyta: *Zamień*
+  (tylko w tych plikach), *Nie zamieniaj niczego* lub *Anuluj* (powrót do podglądu).
+
+Nic nie jest zapisywane aż do końca. Dokumenty *Office* i *PDF* nie są pokazywane, bo nigdy nie są zmieniane.
+Odznacz *Pokazuj ten podgląd przed każdą zamianą*, aby wyłączyć podgląd; włączysz go ponownie w
+*Narzędzia → Ustawienia → Ogólne → Podgląd zamiany*. Bez podglądu program prosi tylko o potwierdzenie
+i mówi, czy zostaną zrobione kopie zapasowe.
 
 Zalecany sposób pracy:
 
 1. wypełnij *Znajdź* i *Zamień* i kliknij **Szukaj**;
 2. obejrzyj wyniki i ramkę przed/po pod podglądem;
 3. odznacz to, co nie powinno się zmienić;
-4. kliknij **Zamień w zaznaczonych**.
+4. kliknij **Zamień wszystko** lub **Zamień w zaznaczonych** i sprawdź każdy plik w oknie podglądu.
 
 Jeśli po wyszukiwaniu zmienisz *Znajdź* lub opcje, *Zamień w zaznaczonych* poprosi o ponowne wyszukanie, aby
 nigdy nie zamienić czegoś innego niż zaznaczone. Plik zmieniony przez inny program po wyszukiwaniu pozostaje
@@ -360,6 +375,7 @@ opcje.
 | F1 | Samouczek wyrażeń regularnych |
 | F2 | Pomoc dla regex |
 | F4 | Panel podglądu |
+| Enter (Podgląd zamiany) | Zamień w tym pliku |
 | Spacja | Zaznacz wybrane / Odznacz wybrane |
 | Ctrl+Q | Zakończ |
 

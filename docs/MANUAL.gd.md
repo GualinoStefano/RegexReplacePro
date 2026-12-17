@@ -161,14 +161,32 @@ Tha dà dhòigh ann:
 - **Cuir an àite nan uile** (Ctrl+Shift+R): lorgaidh e a-rithist agus cuiridh e an àite **anns gach faidhle a chaidh a lorg**, le cromag no às aonais.
 - **Cuir an àite san fheadhainn le cromag**: cuiridh e an àite dìreach na tha le cromag sna toraidhean. Tha bogsa-cromaige fhèin aig gach faidhle is gach loidhne: thoir air falbh a' chromag on rud a dh'fheumas fuireach mar a tha e. Cuiridh **Space** cromag ris na loidhnichean a thagh thu no bheir e air falbh i.
 
-Mus cuir e an àite, iarraidh am prògram dearbhadh agus innsidh e an tèid lethbhreacan-glèidhidh a dhèanamh.
+**Ro-shealladh air a’ chur ’na àite.** Mus tèid dad a sgrìobhadh, seallaidh uinneag na h-atharraichean aon fhaidhle aig an aon àm.
+Cleachdaidh *Cuir an àite nan uile*, *Cuir an àite san fheadhainn le cromag* agus *Iomadh cur an àite* i; nì *Cuir an àite nan uile* lorg an
+toiseach. Airson gach faidhle, chì thu gach loidhne mar a tha i an-dràsta (−, a' cho-fhreagairt ann an dearg) agus mar
+a bhios i (+, an teacsa ùr ann an uaine). Seallaidh am bann-cinn an t-slighe, àireamh an fhaidhle às an àireamh
+iomlan agus cia mheud faidhle a chaidh a dhearbhadh mu thràth; innsidh an uinneag cuideachd an tèid
+lethbhreacan-glèidhidh a dhèanamh.
+
+- **Cuir ’na àite san fhaidhle seo** (Enter): dearbhaidh e am faidhle seo agus seallaidh e an ath fhear;
+- **Leum thairis air an fhaidhle seo**: fàgaidh e am faidhle seo mar a tha e;
+- **Cuir ’na àite anns gach faidhle a tha air fhàgail**: dearbhaidh e am faidhle seo agus a h-uile fear a leanas;
+- **Sguir dheth**: cha chuir e dad an àite. Ma chaidh faidhlichean a dhearbhadh mu thràth, faighnichidh am prògram an
+  toiseach: *Cuir 'na àite* (na faidhlichean sin a-mhàin), *Na cuir dad ’na àite* no *Sguir dheth* (air ais dhan
+  ro-shealladh).
+
+Cha tèid dad a sgrìobhadh gus an deireadh. Cha tèid sgrìobhainnean *Office* is *PDF* a shealltainn, oir chan
+atharraichear iad gu bràth. Thoir air falbh a' chromag o *Seall an ro-shealladh seo ro gach cur ’na àite* gus an
+ro-shealladh a chur dheth, agus cuir air a-rithist e ann an *Innealan → Roghainnean → Coitcheann →
+Ro-shealladh air a’ chur ’na àite*. Às aonais an ro-sheallaidh, chan iarr am prògram ach dearbhadh agus innsidh e an tèid
+lethbhreacan-glèidhidh a dhèanamh.
 
 An dòigh-obrach a mholar:
 
 1. lìon *Lorg* is *Cuir 'na àite* agus briog air **Lorg**;
 2. seall air na toraidhean agus air a' bhogsa ro/às dèidh fon ro-shealladh;
 3. thoir air falbh a' chromag on rud nach bu chòir atharrachadh;
-4. briog air **Cuir an àite san fheadhainn le cromag**.
+4. briog air **Cuir an àite nan uile** no **Cuir an àite san fheadhainn le cromag** agus sgrùd gach faidhle ann an uinneag an ro-sheallaidh.
 
 Ma dh'atharraicheas tu *Lorg* no na roghainnean às dèidh an luirg, iarraidh *Cuir an àite san fheadhainn le cromag* ort lorg a-rithist, gus nach cuir e an àite rud sam bith ach na chuir thu cromag ris. Cha tèid suathadh ann am faidhle a dh'atharraich prògram eile às dèidh an luirg.
 
@@ -309,6 +327,7 @@ Cleachdaidh `rdr` an aon einnsean ris an uinneag, airson sgriobtaichean is obrai
 | F1 | Oideachadh air regex |
 | F2 | Cuidiche Regex |
 | F4 | Panail an ro-sheallaidh |
+| Enter (Ro-shealladh air a’ chur ’na àite) | Cuir ’na àite san fhaidhle seo |
 | Space | Cuir cromag ris na thagh thu / Thoir cromag far na thagh thu |
 | Ctrl+Q | Fàg an-seo |
 

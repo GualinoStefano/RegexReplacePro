@@ -183,14 +183,29 @@ Der er to måder:
   afkrydsningsfelt: fjern fluebenet ved det, der skal forblive uændret. **Mellemrum** sætter eller fjerner flueben
   ved de valgte linjer.
 
-Før der erstattes, beder programmet om bekræftelse og fortæller, om der laves sikkerhedskopier.
+**Forhåndsvisning af erstatning.** Før noget bliver skrevet, viser et vindue ændringerne én fil ad gangen. Det bruges af
+*Erstat alle*, *Erstat i markerede* og *Erstat flere*; *Erstat alle* søger først. For hver fil ser
+du hver linje, som den er nu (−, match i rødt), og som den bliver (+, erstatning i grønt). Overskriften viser stien,
+filens nummer ud af det samlede antal og hvor mange filer der allerede er bekræftet; vinduet fortæller også, om der
+laves sikkerhedskopier.
+
+- **Erstat i denne fil** (Enter): bekræfter denne fil og viser den næste;
+- **Spring denne fil over**: lader denne fil være uændret;
+- **Erstat i alle resterende filer**: bekræfter denne fil og alle de følgende;
+- **Annuller**: erstatter intet. Hvis nogle filer allerede er bekræftet, spørger programmet først: *Erstat* (kun
+  de filer), *Erstat intet* eller *Annuller* (tilbage til eksemplet).
+
+Intet bliver skrevet før til sidst. *Office*- og *PDF*-dokumenter vises ikke, fordi de aldrig ændres. Fjern
+fluebenet ved *Vis denne forhåndsvisning før hver erstatning* for at slå eksemplet fra, og slå det til igen i
+*Værktøjer → Indstillinger → Generelt → Forhåndsvisning af erstatning*. Uden eksempel beder programmet kun om en
+bekræftelse og fortæller, om der laves sikkerhedskopier.
 
 Anbefalet arbejdsgang:
 
 1. udfyld *Find* og *Erstat*, og klik på **Søg**;
 2. se resultaterne og før/efter-boksen under forhåndsvisningen;
 3. fjern fluebenet ved det, der ikke må ændres;
-4. klik på **Erstat i markerede**.
+4. klik på **Erstat alle** eller **Erstat i markerede** og kontroller hver fil i eksempelvinduet.
 
 Hvis du ændrer *Find* eller indstillingerne efter søgningen, beder *Erstat i markerede* dig om at søge igen,
 så der aldrig erstattes noget andet end det, du markerede. En fil, som et andet program har ændret efter søgningen,
@@ -354,6 +369,7 @@ Afslutningskoder: 0 fundet, 1 intet fundet, 2 fejl.
 | F1 | Vejledning i regulære udtryk |
 | F2 | Regex-hjælp |
 | F4 | Eksempelrude |
+| Enter (Forhåndsvisning af erstatning) | Erstat i denne fil |
 | Mellemrum | Markér valgte / Fjern markering af valgte |
 | Ctrl+Q | Afslut |
 

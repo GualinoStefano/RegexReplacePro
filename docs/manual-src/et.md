@@ -184,14 +184,29 @@ On kaks võimalust:
 - **{{Replace in checked}}**: asendab ainult seda, mis on tulemustes märgitud. Igal failil ja igal real on oma
   märkeruut: eemaldage märge sellelt, mis peab jääma muutmata. **Tühik** märgib või eemaldab märke valitud ridadelt.
 
-Enne asendamist küsib programm kinnitust ja ütleb, kas tehakse varukoopiad.
+**{{Replace preview}}.** Enne kui midagi kirjutatakse, näitab aken muudatusi faili kaupa. Seda kasutavad
+*{{Replace all}}*, *{{Replace in checked}}* ja *{{Multiple replace}}*; *{{Replace all}}* otsib kõigepealt. Iga faili
+puhul näete iga rida sellisena, nagu see praegu on (−, vaste punasega), ja sellisena, nagu see saab olema (+, asendus
+rohelisega). Päis näitab teed, faili numbrit koguarvust ja mitu faili on juba kinnitatud; aken ütleb ka, kas tehakse
+varukoopiad.
+
+- **{{Replace in this file}}** (Enter): kinnitab selle faili ja näitab järgmist;
+- **{{Skip this file}}**: jätab selle faili muutmata;
+- **{{Replace in all remaining files}}**: kinnitab selle faili ja kõik järgnevad;
+- **{{Cancel}}**: ei asenda midagi. Kui mõned failid on juba kinnitatud, küsib programm kõigepealt: *{{Replace}}*
+  (ainult need failid), *{{Replace nothing}}* või *{{Cancel}}* (tagasi eelvaatesse).
+
+Midagi ei kirjutata enne lõppu. *{{Office}}*- ja *{{PDF}}*-dokumente ei näidata, sest neid ei muudeta kunagi. Eelvaate
+väljalülitamiseks eemaldage linnuke valikult *{{Show this preview before every replace}}*; uuesti saab selle sisse
+lülitada menüüs *{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Ilma eelvaateta küsib programm
+ainult kinnitust ja ütleb, kas tehakse varukoopiad.
 
 Soovitatav töövoog:
 
 1. täitke *{{Find}}* ja *{{Replace}}* ning klõpsake **{{Search}}**;
 2. vaadake tulemusi ja eelvaate all olevat enne/pärast-kasti;
 3. eemaldage märge sellelt, mis ei tohi muutuda;
-4. klõpsake **{{Replace in checked}}**.
+4. klõpsake **{{Replace all}}** või **{{Replace in checked}}** ja kontrollige iga faili eelvaateaknas.
 
 Kui muudate pärast otsingut välja *{{Find}}* või valikuid, palub *{{Replace in checked}}* uuesti otsida, et see ei
 asendaks kunagi midagi muud kui see, mille märkisite. Faili, mida mõni muu programm on pärast otsingut muutnud, ei
@@ -357,6 +372,7 @@ valikut `--backup`. Väljumiskoodid: 0 leitud, 1 midagi ei leitud, 2 vead.
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Tühik | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

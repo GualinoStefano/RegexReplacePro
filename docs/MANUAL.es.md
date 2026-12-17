@@ -189,14 +189,29 @@ Hay dos maneras:
   propia casilla: desmarca lo que debe quedar igual. La **barra espaciadora** marca o desmarca las líneas
   seleccionadas.
 
-Antes de reemplazar, el programa pide confirmación e indica si se harán copias de seguridad.
+**Vista previa del reemplazo.** Antes de escribir nada, una ventana muestra los cambios archivo por archivo. La usan
+*Reemplazar todo*, *Reemplazar en marcados* y *Reemplazo múltiple*; *Reemplazar todo* primero hace una búsqueda. En
+cada archivo ve cada línea tal como está ahora (−, coincidencia en rojo) y como quedará (+, reemplazo en verde). La
+cabecera muestra la ruta, el número del archivo sobre el total y cuántos archivos ya están confirmados; la ventana
+también indica si se harán copias de seguridad.
+
+- **Reemplazar en este archivo** (Intro): confirma este archivo y muestra el siguiente;
+- **Saltar este archivo**: deja este archivo sin cambios;
+- **Reemplazar en todos los archivos restantes**: confirma este archivo y todos los siguientes;
+- **Cancelar**: no reemplaza nada. Si ya hay archivos confirmados, el programa pregunta antes: *Reemplazar* (solo
+  esos archivos), *No reemplazar nada* o *Cancelar* (volver a la vista previa).
+
+No se escribe nada hasta el final. Los documentos *Office* y *PDF* no se muestran, porque nunca se modifican.
+Desmarque *Mostrar esta vista previa antes de cada reemplazo* para desactivar la vista previa, y vuelva a activarla en
+*Herramientas → Configuración → General → Vista previa del reemplazo*. Sin vista previa, el programa solo pide una
+confirmación e indica si se harán copias de seguridad.
 
 Forma de trabajar recomendada:
 
 1. rellena *Buscar* y *Reemplazar* y haz clic en **Buscar**;
 2. mira los resultados y el cuadro antes/después bajo la vista previa;
 3. desmarca lo que no debe cambiar;
-4. haz clic en **Reemplazar en marcados**.
+4. haga clic en **Reemplazar todo** o **Reemplazar en marcados** y revise cada archivo en la ventana de vista previa.
 
 Si cambias *Buscar* o las opciones después de buscar, *Reemplazar en marcados* te pide buscar de nuevo, para no
 reemplazar nunca algo distinto de lo que marcaste. Un archivo modificado por otro programa después de la búsqueda
@@ -365,6 +380,7 @@ la ventana, así que usa `--backup`. Códigos de salida: 0 encontrado, 1 nada en
 | F1 | Tutorial de expresiones regulares |
 | F2 | Ayuda para regex |
 | F4 | Panel de vista previa |
+| Intro (Vista previa del reemplazo) | Reemplazar en este archivo |
 | Barra espaciadora | Marcar la selección / Desmarcar la selección |
 | Ctrl+Q | Salir |
 

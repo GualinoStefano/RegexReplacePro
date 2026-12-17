@@ -185,14 +185,29 @@ Ir divi veidi:
   izvēles rūtiņa: noņemiet atzīmi tam, kam jāpaliek nemainītam. **Atstarpes** taustiņš atzīmē vai noņem atzīmi
   atlasītajām rindām.
 
-Pirms aizstāšanas programma lūdz apstiprinājumu un pasaka, vai tiks veidotas rezerves kopijas.
+**{{Replace preview}}.** Pirms kaut kas tiek ierakstīts, logs parāda izmaiņas pa vienam failam. To izmanto
+*{{Replace all}}*, *{{Replace in checked}}* un *{{Multiple replace}}*; *{{Replace all}}* vispirms veic meklēšanu. Katrā
+failā redzat katru rindu tādu, kāda tā ir tagad (−, atbilstība sarkanā krāsā), un tādu, kāda tā būs (+, aizstājums
+zaļā krāsā). Galvenē redzams ceļš, faila numurs no kopējā skaita un cik failu jau ir apstiprināti; logs arī norāda,
+vai tiks veidotas rezerves kopijas.
+
+- **{{Replace in this file}}** (Enter): apstiprina šo failu un parāda nākamo;
+- **{{Skip this file}}**: atstāj šo failu nemainītu;
+- **{{Replace in all remaining files}}**: apstiprina šo failu un visus nākamos;
+- **{{Cancel}}**: neaizstāj neko. Ja daži faili jau ir apstiprināti, programma vispirms jautā: *{{Replace}}* (tikai
+  šos failus), *{{Replace nothing}}* vai *{{Cancel}}* (atpakaļ uz priekšskatījumu).
+
+Nekas netiek ierakstīts līdz beigām. *{{Office}}* un *{{PDF}}* dokumenti netiek rādīti, jo tie nekad netiek mainīti.
+Lai izslēgtu priekšskatījumu, noņemiet atzīmi no *{{Show this preview before every replace}}*; atkal ieslēgt to var
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Bez priekšskatījuma programma tikai prasa
+apstiprinājumu un norāda, vai tiks veidotas rezerves kopijas.
 
 Ieteicamā darba gaita:
 
 1. aizpildiet *{{Find}}* un *{{Replace}}* un noklikšķiniet uz **{{Search}}**;
 2. apskatiet rezultātus un lodziņu pirms/pēc zem priekšskatījuma;
 3. noņemiet atzīmi tam, kam nav jāmainās;
-4. noklikšķiniet uz **{{Replace in checked}}**.
+4. noklikšķiniet uz **{{Replace all}}** vai **{{Replace in checked}}** un pārbaudiet katru failu priekšskatījuma logā.
 
 Ja pēc meklēšanas maināt *{{Find}}* vai opcijas, *{{Replace in checked}}* lūdz meklēt vēlreiz, lai nekad neaizstātu
 neko citu kā to, ko atzīmējāt. Fails, ko pēc meklēšanas mainījusi cita programma, netiek aizskarts.
@@ -359,6 +374,7 @@ versija), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support/Re
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Atstarpe | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

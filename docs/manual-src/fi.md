@@ -189,14 +189,29 @@ On kaksi tapaa:
   rivillä on oma valintaruutunsa: poista valinta siitä, minkä pitää pysyä ennallaan. **Välilyönti** valitsee tai
   poistaa valinnan valituilta riveiltä.
 
-Ennen korvaamista ohjelma pyytää vahvistuksen ja kertoo, tehdäänkö varmuuskopiot.
+**{{Replace preview}}.** Ennen kuin mitään kirjoitetaan, ikkuna näyttää muutokset tiedosto kerrallaan. Sitä
+käyttävät *{{Replace all}}*, *{{Replace in checked}}* ja *{{Multiple replace}}*; *{{Replace all}}* hakee ensin. Jokaisesta
+tiedostosta näet jokaisen rivin sellaisena kuin se on nyt (−, osuma punaisella) ja sellaisena kuin siitä tulee (+,
+korvaus vihreällä). Otsikko näyttää polun, tiedoston numeron kokonaismäärästä ja kuinka monta tiedostoa on jo
+vahvistettu; ikkuna kertoo myös, tehdäänkö varmuuskopiot.
+
+- **{{Replace in this file}}** (Enter): vahvistaa tämän tiedoston ja näyttää seuraavan;
+- **{{Skip this file}}**: jättää tämän tiedoston ennalleen;
+- **{{Replace in all remaining files}}**: vahvistaa tämän tiedoston ja kaikki seuraavat;
+- **{{Cancel}}**: ei korvaa mitään. Jos joitakin tiedostoja on jo vahvistettu, ohjelma kysyy ensin: *{{Replace}}*
+  (vain ne tiedostot), *{{Replace nothing}}* tai *{{Cancel}}* (takaisin esikatseluun).
+
+Mitään ei kirjoiteta ennen loppua. *{{Office}}*- ja *{{PDF}}*-asiakirjoja ei näytetä, koska niitä ei koskaan muuteta.
+Poista valinta kohdasta *{{Show this preview before every replace}}*, jos haluat poistaa esikatselun käytöstä; ota se
+taas käyttöön kohdassa *{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Ilman esikatselua ohjelma
+pyytää vain vahvistuksen ja kertoo, tehdäänkö varmuuskopiot.
 
 Suositeltu työtapa:
 
 1. täytä *{{Find}}* ja *{{Replace}}* ja napsauta **{{Search}}**;
 2. katso tulokset ja esikatselun alla oleva ennen/jälkeen-ruutu;
 3. poista valinta siitä, mikä ei saa muuttua;
-4. napsauta **{{Replace in checked}}**.
+4. napsauta **{{Replace all}}** tai **{{Replace in checked}}** ja tarkista jokainen tiedosto esikatseluikkunassa.
 
 Jos muutat haun jälkeen kenttää *{{Find}}* tai asetuksia, *{{Replace in checked}}* pyytää hakemaan uudelleen, jotta
 se ei koskaan korvaa muuta kuin valitsemasi. Tiedostoa, jota toinen ohjelma on muuttanut haun jälkeen, ei kosketa.
@@ -363,6 +378,7 @@ käytä valitsinta `--backup`. Paluukoodit: 0 löytyi, 1 ei löytynyt mitään, 
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Välilyönti | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

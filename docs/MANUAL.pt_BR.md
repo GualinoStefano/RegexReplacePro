@@ -190,14 +190,29 @@ Há duas maneiras:
   própria caixa: desmarque o que deve ficar como está. A **barra de espaço** marca ou desmarca as linhas
   selecionadas.
 
-Antes de substituir, o programa pede confirmação e diz se serão feitas cópias de backup.
+**Prévia da substituição.** Antes de gravar qualquer coisa, uma janela mostra as alterações um arquivo por vez. Ela é
+usada por *Substituir tudo*, *Substituir nos marcados* e *Substituição múltipla*; *Substituir tudo* faz uma busca antes.
+Em cada arquivo você vê cada linha como está agora (−, ocorrência em vermelho) e como ficará (+, substituição em
+verde). O cabeçalho mostra o caminho, o número do arquivo sobre o total e quantos arquivos já estão confirmados; a
+janela também informa se serão feitas cópias de segurança.
+
+- **Substituir neste arquivo** (Enter): confirma este arquivo e mostra o próximo;
+- **Pular este arquivo**: deixa este arquivo sem alteração;
+- **Substituir em todos os arquivos restantes**: confirma este arquivo e todos os seguintes;
+- **Cancelar**: não substitui nada. Se alguns arquivos já estiverem confirmados, o programa pergunta antes:
+  *Substituir* (só esses arquivos), *Não substituir nada* ou *Cancelar* (voltar à visualização).
+
+Nada é gravado até o final. Documentos *Office* e *PDF* não aparecem, porque nunca são modificados. Desmarque
+*Mostrar esta prévia antes de cada substituição* para desativar a visualização, e reative-a em
+*Ferramentas → Configurações → Geral → Prévia da substituição*. Com a visualização desativada, o programa só pede
+uma confirmação e informa se serão feitas cópias de segurança.
 
 Forma de trabalhar recomendada:
 
 1. preencha *Localizar* e *Substituir* e clique em **Buscar**;
 2. veja os resultados e a caixa antes/depois abaixo da visualização;
 3. desmarque o que não deve mudar;
-4. clique em **Substituir nos marcados**.
+4. clique em **Substituir tudo** ou **Substituir nos marcados** e confira cada arquivo na janela de visualização.
 
 Se você mudar *Localizar* ou as opções depois da pesquisa, *Substituir nos marcados* pede para pesquisar de novo,
 assim nunca substitui algo diferente do que você marcou. Um arquivo alterado por outro programa depois da pesquisa
@@ -365,6 +380,7 @@ janela, então use `--backup`. Códigos de saída: 0 encontrado, 1 nada encontra
 | F1 | Tutorial de expressões regulares |
 | F2 | Ajuda para regex |
 | F4 | Painel de visualização |
+| Enter (Prévia da substituição) | Substituir neste arquivo |
 | Barra de espaço | Marcar a seleção / Desmarcar a seleção |
 | Ctrl+Q | Sair |
 

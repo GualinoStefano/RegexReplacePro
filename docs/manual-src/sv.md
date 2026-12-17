@@ -182,14 +182,29 @@ Det finns två sätt:
 - **{{Replace in checked}}**: ersätter bara det som är markerat i resultaten. Varje fil och varje rad har en egen
   kryssruta: avmarkera det som ska förbli oförändrat. **Mellanslag** markerar eller avmarkerar de valda raderna.
 
-Innan något ersätts ber programmet om bekräftelse och säger om säkerhetskopior kommer att göras.
+**{{Replace preview}}.** Innan något skrivs visar ett fönster ändringarna en fil i taget. Det används av
+*{{Replace all}}*, *{{Replace in checked}}* och *{{Multiple replace}}*; *{{Replace all}}* söker först. För varje fil
+ser du varje rad som den är nu (−, träffen i rött) och som den kommer att bli (+, ersättningen i grönt). Rubriken visar
+sökvägen, filens nummer av det totala antalet och hur många filer som redan är bekräftade; fönstret säger också om
+säkerhetskopior kommer att göras.
+
+- **{{Replace in this file}}** (Enter): bekräftar den här filen och visar nästa;
+- **{{Skip this file}}**: lämnar den här filen oförändrad;
+- **{{Replace in all remaining files}}**: bekräftar den här filen och alla följande;
+- **{{Cancel}}**: ersätter ingenting. Om några filer redan är bekräftade frågar programmet först: *{{Replace}}* (bara
+  de filerna), *{{Replace nothing}}* eller *{{Cancel}}* (tillbaka till förhandsvisningen).
+
+Ingenting skrivs förrän i slutet. *{{Office}}*- och *{{PDF}}*-dokument visas inte, eftersom de aldrig ändras. Avmarkera
+*{{Show this preview before every replace}}* för att stänga av förhandsvisningen, och slå på den igen i
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Utan förhandsvisning ber programmet bara om en
+bekräftelse och säger om säkerhetskopior kommer att göras.
 
 Rekommenderat arbetssätt:
 
 1. fyll i *{{Find}}* och *{{Replace}}* och klicka på **{{Search}}**;
 2. titta på resultaten och före/efter-rutan under förhandsvisningen;
 3. avmarkera det som inte får ändras;
-4. klicka på **{{Replace in checked}}**.
+4. klicka på **{{Replace all}}** eller **{{Replace in checked}}** och granska varje fil i förhandsvisningsfönstret.
 
 Om du ändrar *{{Find}}* eller alternativen efter sökningen ber *{{Replace in checked}}* dig att söka igen, så att den
 aldrig ersätter något annat än det du markerade. En fil som ändrats av ett annat program efter sökningen lämnas orörd.
@@ -353,6 +368,7 @@ alternativ) i en fil; *{{&Tools}} → {{Import settings…}}* läser in den på 
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Mellanslag | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

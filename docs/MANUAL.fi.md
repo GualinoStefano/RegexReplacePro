@@ -189,14 +189,29 @@ On kaksi tapaa:
   rivillä on oma valintaruutunsa: poista valinta siitä, minkä pitää pysyä ennallaan. **Välilyönti** valitsee tai
   poistaa valinnan valituilta riveiltä.
 
-Ennen korvaamista ohjelma pyytää vahvistuksen ja kertoo, tehdäänkö varmuuskopiot.
+**Korvauksen esikatselu.** Ennen kuin mitään kirjoitetaan, ikkuna näyttää muutokset tiedosto kerrallaan. Sitä
+käyttävät *Korvaa kaikki*, *Korvaa valituissa* ja *Monta korvausta*; *Korvaa kaikki* hakee ensin. Jokaisesta
+tiedostosta näet jokaisen rivin sellaisena kuin se on nyt (−, osuma punaisella) ja sellaisena kuin siitä tulee (+,
+korvaus vihreällä). Otsikko näyttää polun, tiedoston numeron kokonaismäärästä ja kuinka monta tiedostoa on jo
+vahvistettu; ikkuna kertoo myös, tehdäänkö varmuuskopiot.
+
+- **Korvaa tässä tiedostossa** (Enter): vahvistaa tämän tiedoston ja näyttää seuraavan;
+- **Ohita tämä tiedosto**: jättää tämän tiedoston ennalleen;
+- **Korvaa kaikissa jäljellä olevissa tiedostoissa**: vahvistaa tämän tiedoston ja kaikki seuraavat;
+- **Peruuta**: ei korvaa mitään. Jos joitakin tiedostoja on jo vahvistettu, ohjelma kysyy ensin: *Korvaa*
+  (vain ne tiedostot), *Älä korvaa mitään* tai *Peruuta* (takaisin esikatseluun).
+
+Mitään ei kirjoiteta ennen loppua. *Office*- ja *PDF*-asiakirjoja ei näytetä, koska niitä ei koskaan muuteta.
+Poista valinta kohdasta *Näytä tämä esikatselu ennen jokaista korvausta*, jos haluat poistaa esikatselun käytöstä; ota se
+taas käyttöön kohdassa *Työkalut → Asetukset → Yleiset → Korvauksen esikatselu*. Ilman esikatselua ohjelma
+pyytää vain vahvistuksen ja kertoo, tehdäänkö varmuuskopiot.
 
 Suositeltu työtapa:
 
 1. täytä *Etsi* ja *Korvaa* ja napsauta **Etsi**;
 2. katso tulokset ja esikatselun alla oleva ennen/jälkeen-ruutu;
 3. poista valinta siitä, mikä ei saa muuttua;
-4. napsauta **Korvaa valituissa**.
+4. napsauta **Korvaa kaikki** tai **Korvaa valituissa** ja tarkista jokainen tiedosto esikatseluikkunassa.
 
 Jos muutat haun jälkeen kenttää *Etsi* tai asetuksia, *Korvaa valituissa* pyytää hakemaan uudelleen, jotta
 se ei koskaan korvaa muuta kuin valitsemasi. Tiedostoa, jota toinen ohjelma on muuttanut haun jälkeen, ei kosketa.
@@ -363,6 +378,7 @@ käytä valitsinta `--backup`. Paluukoodit: 0 löytyi, 1 ei löytynyt mitään, 
 | F1 | Säännöllisten lausekkeiden opas |
 | F2 | Regex-apuri |
 | F4 | Esikatselu |
+| Enter (Korvauksen esikatselu) | Korvaa tässä tiedostossa |
 | Välilyönti | Merkitse valitut / Poista valittujen merkintä |
 | Ctrl+Q | Lopeta |
 

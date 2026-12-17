@@ -185,14 +185,29 @@ eşleşmeler yalnızca sayılır (özet bunu belirtir). Değiştirmeler ve rapor
   kutusu vardır: aynı kalması gerekenin işaretini kaldırın. **Boşluk** tuşu seçili satırları işaretler veya işaretini
   kaldırır.
 
-Değiştirmeden önce program onay ister ve yedek alınıp alınmayacağını söyler.
+**{{Replace preview}}.** Herhangi bir şey yazılmadan önce bir pencere değişiklikleri dosya dosya gösterir. Bunu
+*{{Replace all}}*, *{{Replace in checked}}* ve *{{Multiple replace}}* kullanır; *{{Replace all}}* önce bir arama yapar.
+Her dosyada her satırı şimdiki hâliyle (−, eşleşme kırmızı) ve olacağı hâliyle (+, yeni metin yeşil) görürsünüz.
+Başlıkta yol, dosyanın toplam içindeki numarası ve kaç dosyanın onaylandığı görünür; pencere ayrıca yedek kopya
+yapılıp yapılmayacağını da söyler.
+
+- **{{Replace in this file}}** (Enter): bu dosyayı onaylar ve sonrakini gösterir;
+- **{{Skip this file}}**: bu dosyayı değiştirmeden bırakır;
+- **{{Replace in all remaining files}}**: bu dosyayı ve sonraki tüm dosyaları onaylar;
+- **{{Cancel}}**: hiçbir şeyi değiştirmez. Onaylanmış dosyalar varsa program önce sorar: *{{Replace}}* (yalnızca o
+  dosyalar), *{{Replace nothing}}* veya *{{Cancel}}* (önizlemeye geri dön).
+
+Sona kadar hiçbir şey yazılmaz. *{{Office}}* ve *{{PDF}}* belgeleri gösterilmez, çünkü hiçbir zaman değiştirilmezler.
+Önizlemeyi kapatmak için *{{Show this preview before every replace}}* işaretini kaldırın; yeniden açmak için
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}* yolunu kullanın. Önizleme kapalıyken program yalnızca
+onay ister ve yedek kopya yapılıp yapılmayacağını söyler.
 
 Önerilen çalışma şekli:
 
 1. *{{Find}}* ve *{{Replace}}* alanlarını doldurun ve **{{Search}}** düğmesine tıklayın;
 2. sonuçlara ve önizlemenin altındaki önce/sonra kutusuna bakın;
 3. değişmemesi gerekenlerin işaretini kaldırın;
-4. **{{Replace in checked}}** düğmesine tıklayın.
+4. **{{Replace all}}** veya **{{Replace in checked}}** düğmesine tıklayın ve her dosyayı önizleme penceresinde kontrol edin.
 
 Aramadan sonra *{{Find}}* alanını veya seçenekleri değiştirirseniz, *{{Replace in checked}}* yeniden arama yapmanızı
 ister; böylece işaretlediğinizden başka bir şeyi asla değiştirmez. Aramadan sonra başka bir programın değiştirdiği bir
@@ -359,6 +374,7 @@ bir dosyaya kaydeder; *{{&Tools}} → {{Import settings…}}* onu diğer bilgisa
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Boşluk | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

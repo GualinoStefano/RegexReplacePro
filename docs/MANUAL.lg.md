@@ -161,14 +161,29 @@ Waliwo engeri bbiri:
 - **Wanyisa byonna** (Ctrl+Shift+R): kiddamu okunoonya era kikyusa **mu fayiro zonna ezizuuliddwa**, nga ziteereddwako akabonero oba nedda.
 - **Wanyisa mu zirondeddwa**: kikyusa ebyo byokka ebiteereddwako akabonero mu bivuddemu. Buli fayiro na buli lunyiriri birina akasanduuko kaabyo: ggyako akabonero ku ekyo ekirina okusigala nga bwe kiri. **Space** eteekako oba eggyako akabonero ku nnyiriri ezirondeddwa.
 
-Nga tennakyusa, puloguramu esaba okukakasa era ekugamba oba ebikoppi eby'okwerinda bijja kukolebwa.
+**Okulaba nga bw’okyusa.** Nga tewannaba kuwandiikibwa kintu kyonna, ddirisa liraga enkyukakyuka fayiro emu ku emu.
+Likozesebwa *Wanyisa byonna*, *Wanyisa mu zirondeddwa* ne *Okuwanyisa okungi*; *Wanyisa byonna* esooka kunoonya.
+Ku buli fayiro olaba buli lunyiriri nga bwe luli kati (−, ekikwatagana mu langi emmyufu) ne nga bwe lujja okuba (+,
+ekiggya mu langi eya kiragala). Omutwe guraga ekkubo, ennamba ya fayiro ku muwendo gwonna, n'omuwendo gwa fayiro
+ezakakasibwa; ddirisa era ligamba oba ebikoppi eby'okwerinda bijja kukolebwa.
+
+- **Kyusa mu fayiro eno** (Enter): kakasa fayiro eno era olage eddako;
+- **Buuka fayiro eno**: leka fayiro eno nga bw'eri;
+- **Kyusa mu fayiro zonna ezisigaddewo**: kakasa fayiro eno n'ezo zonna eziddako;
+- **Sazaamu**: tewali kikyusibwa. Singa waliwo fayiro ezaakakasibwa edda, puloguramu esooka kubuuza: *Wanyisa*
+  (mu fayiro ezo zokka), *Tokyusa kintu kyonna* oba *Sazaamu* (okudda ku kulaba).
+
+Tewali kiwandiikibwa okutuusa ku nkomerero. Ebiwandiiko bya *Office* ne *PDF* tebiragibwa, kubanga
+tebikyusibwa n'akatono. Ggyako akabonero ku *Laga okulaba kuno nga tonnakyusa buli mulundi* okuggyako okulaba, era
+okuzzaako mu *Ebikozesebwa → Enteekateeka → Ebya bulijjo → Okulaba nga bw’okyusa*. Okulaba bwe kuba nga kuggiddwako,
+puloguramu esaba okukakasa kwokka era egamba oba ebikoppi eby'okwerinda bijja kukolebwa.
 
 Engeri y'okukola esembwa:
 
 1. jjuza *Zuula* ne *Wanyisa* onyige **Noonya**;
 2. tunuulira ebivuddemu n'akasanduuko ak'olubereberye/oluvannyuma wansi w'okulaba;
 3. ggyako akabonero ku ekyo ekitalina kukyuka;
-4. nyiga **Wanyisa mu zirondeddwa**.
+4. nyiga **Wanyisa byonna** oba **Wanyisa mu zirondeddwa** okebere buli fayiro mu ddirisa ly'okulaba.
 
 Bw'okyusa *Zuula* oba eby'okulondako oluvannyuma lw'okunoonya, *Wanyisa mu zirondeddwa* ekusaba okuddamu okunoonya, kireme kukyusa kintu kirala okuggyako kye wateekako akabonero. Fayiro puloguramu endala gye yakyusa oluvannyuma lw'okunoonya tekwatibwako.
 
@@ -309,6 +324,7 @@ Lipoota bulijjo erimu ebikwatagana byonna, ne ebyo ebisukka ennyiriri 300 ku bul
 | F1 | Okuyiga regex |
 | F2 | Omuyambi wa Regex |
 | F4 | Olubaawo lw'okulaba |
+| Enter (Okulaba nga bw’okyusa) | Kyusa mu fayiro eno |
 | Space | Teeka akabonero ku birondeddwa / Ggyako akabonero ku birondeddwa |
 | Ctrl+Q | Fuluma |
 

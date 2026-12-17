@@ -187,14 +187,29 @@ Ada dua cara:
   centangnya sendiri: hapus centang pada yang harus tetap sama. **Spasi** mencentang atau menghapus centang baris
   yang dipilih.
 
-Sebelum mengganti, program meminta konfirmasi dan memberi tahu apakah cadangan akan dibuat.
+**Pratinjau penggantian.** Sebelum apa pun ditulis, sebuah jendela menampilkan perubahan satu file demi satu file.
+Jendela ini dipakai oleh *Ganti semua*, *Ganti di yang dicentang*, dan *Penggantian ganda*; *Ganti semua*
+mencari terlebih dahulu. Untuk setiap file Anda melihat setiap baris seperti sekarang (−, kecocokan berwarna merah) dan
+seperti nantinya (+, pengganti berwarna hijau). Judulnya menampilkan jalur, nomor file dari total, dan berapa file
+yang sudah dikonfirmasi; jendela juga memberi tahu apakah salinan cadangan akan dibuat.
+
+- **Ganti di berkas ini** (Enter): mengonfirmasi file ini dan menampilkan file berikutnya;
+- **Lewati berkas ini**: membiarkan file ini tanpa perubahan;
+- **Ganti di semua berkas yang tersisa**: mengonfirmasi file ini dan semua file berikutnya;
+- **Batal**: tidak mengganti apa pun. Jika beberapa file sudah dikonfirmasi, program bertanya dulu: *Ganti*
+  (hanya file-file itu), *Jangan ganti apa pun*, atau *Batal* (kembali ke pratinjau).
+
+Tidak ada yang ditulis sampai akhir. Dokumen *Office* dan *PDF* tidak ditampilkan, karena tidak pernah diubah.
+Hapus centang *Tampilkan pratinjau ini sebelum setiap penggantian* untuk mematikan pratinjau, dan nyalakan lagi di
+*Alat → Pengaturan → Umum → Pratinjau penggantian*. Tanpa pratinjau, program hanya meminta konfirmasi
+dan memberi tahu apakah salinan cadangan akan dibuat.
 
 Cara kerja yang disarankan:
 
 1. isi *Temukan* dan *Ganti* lalu klik **Cari**;
 2. lihat hasil dan kotak sebelum/sesudah di bawah pratinjau;
 3. hapus centang pada yang tidak boleh berubah;
-4. klik **Ganti di yang dicentang**.
+4. klik **Ganti semua** atau **Ganti di yang dicentang** dan periksa setiap file di jendela pratinjau.
 
 Jika Anda mengubah *Temukan* atau opsi setelah pencarian, *Ganti di yang dicentang* meminta Anda mencari lagi, agar
 tidak pernah mengganti sesuatu selain yang Anda centang. Berkas yang diubah program lain setelah pencarian tidak
@@ -362,6 +377,7 @@ gunakan `--backup`. Kode keluar: 0 ditemukan, 1 tidak ditemukan apa pun, 2 kesal
 | F1 | Tutorial ekspresi reguler |
 | F2 | Bantuan regex |
 | F4 | Panel pratinjau |
+| Enter (Pratinjau penggantian) | Ganti di berkas ini |
 | Spasi | Centang yang dipilih / Hapus centang yang dipilih |
 | Ctrl+Q | Keluar |
 

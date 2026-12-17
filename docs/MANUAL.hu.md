@@ -187,14 +187,29 @@ Két mód van:
   saját jelölőnégyzete van: vegye ki a jelölést abból, aminek változatlannak kell maradnia. A **Szóköz** bejelöli vagy
   kiveszi a jelölést a kijelölt sorokból.
 
-Csere előtt a program megerősítést kér, és jelzi, készül-e biztonsági másolat.
+**A csere előnézete.** Mielőtt bármi kiírásra kerülne, egy ablak fájlonként mutatja a változásokat. Ezt használja a
+*Összes cseréje*, a *Csere a kijelöltekben* és a *Többszörös csere*; a *Összes cseréje* előbb keres. Minden
+fájlnál látja az egyes sorokat úgy, ahogy most vannak (−, a találat pirossal), és úgy, ahogy lesznek (+, a csere
+zölddel). A fejléc mutatja az elérési utat, a fájl sorszámát az összesből és azt, hány fájl van már jóváhagyva; az
+ablak azt is jelzi, készülnek-e biztonsági másolatok.
+
+- **Csere ebben a fájlban** (Enter): jóváhagyja ezt a fájlt, és megmutatja a következőt;
+- **Fájl kihagyása**: ezt a fájlt változatlanul hagyja;
+- **Csere az összes hátralévő fájlban**: jóváhagyja ezt a fájlt és az összes következőt;
+- **Mégse**: semmit nem cserél. Ha már vannak jóváhagyott fájlok, a program előbb megkérdezi: *Csere erre* (csak
+  azokban a fájlokban), *Semmit se cseréljen* vagy *Mégse* (vissza az előnézethez).
+
+A végéig semmi nem kerül kiírásra. Az *Office*- és *PDF*-dokumentumok nem jelennek meg, mert soha nem
+módosulnak. Az előnézet kikapcsolásához vegye ki a pipát a *Az előnézet megjelenítése minden csere előtt* elől; újra
+bekapcsolni a *Eszközök → Beállítások → Általános → A csere előnézete* alatt lehet. Előnézet nélkül a program
+csak megerősítést kér, és jelzi, készülnek-e biztonsági másolatok.
 
 Ajánlott munkamenet:
 
 1. töltse ki a *Keresett szöveg* és a *Csere erre* mezőt, és kattintson a **Keresés** gombra;
 2. nézze át a találatokat és az előnézet alatti előtte/utána keretet;
 3. vegye ki a jelölést abból, aminek nem szabad változnia;
-4. kattintson a **Csere a kijelöltekben** gombra.
+4. kattintson a **Összes cseréje** vagy a **Csere a kijelöltekben** gombra, és ellenőrizzen minden fájlt az előnézeti ablakban.
 
 Ha a keresés után módosítja a *Keresett szöveg* mezőt vagy a beállításokat, a *Csere a kijelöltekben* új keresést kér, hogy
 soha ne cseréljen mást, mint amit bejelölt. A keresés után másik program által módosított fájlhoz nem nyúl.
@@ -364,6 +379,7 @@ használja a `--backup` kapcsolót. Kilépési kódok: 0 van találat, 1 nincs t
 | F1 | Reguláris kifejezések oktatóanyag |
 | F2 | Regex-segéd |
 | F4 | Előnézeti panel |
+| Enter (A csere előnézete) | Csere ebben a fájlban |
 | Szóköz | Kiválasztottak bejelölése / Kiválasztottak jelölésének törlése |
 | Ctrl+Q | Kilépés |
 

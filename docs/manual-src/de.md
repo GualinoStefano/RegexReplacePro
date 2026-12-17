@@ -189,14 +189,29 @@ Es gibt zwei Wege:
   hat ihr eigenes Kästchen: Entferne den Haken bei allem, was bleiben soll. Die **Leertaste** setzt oder entfernt
   den Haken bei den ausgewählten Zeilen.
 
-Vor dem Ersetzen fragt das Programm nach einer Bestätigung und sagt, ob Sicherungskopien angelegt werden.
+**{{Replace preview}}.** Bevor etwas geschrieben wird, zeigt ein Fenster die Änderungen Datei für Datei. Es wird von
+*{{Replace all}}*, *{{Replace in checked}}* und *{{Multiple replace}}* verwendet; *{{Replace all}}* sucht zuerst. Für
+jede Datei sehen Sie jede Zeile, wie sie jetzt ist (−, Treffer in Rot) und wie sie werden wird (+, Ersetzung in
+Grün). Die Kopfzeile zeigt den Pfad, die Nummer der Datei von der Gesamtzahl und wie viele Dateien schon bestätigt
+sind; das Fenster sagt auch, ob Sicherungskopien angelegt werden.
+
+- **{{Replace in this file}}** (Eingabe): bestätigt diese Datei und zeigt die nächste;
+- **{{Skip this file}}**: lässt diese Datei unverändert;
+- **{{Replace in all remaining files}}**: bestätigt diese Datei und alle folgenden;
+- **{{Cancel}}**: ersetzt nichts. Wenn schon Dateien bestätigt sind, fragt das Programm zuerst: *{{Replace}}* (nur
+  diese Dateien), *{{Replace nothing}}* oder *{{Cancel}}* (zurück zur Vorschau).
+
+Erst am Ende wird etwas geschrieben. *{{Office}}*- und *{{PDF}}*-Dokumente werden nicht gezeigt, weil sie nie geändert
+werden. Entfernen Sie das Häkchen bei *{{Show this preview before every replace}}*, um die Vorschau auszuschalten;
+wieder einschalten können Sie sie unter *{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Ohne
+Vorschau fragt das Programm nur nach einer Bestätigung und sagt, ob Sicherungskopien angelegt werden.
 
 Empfohlene Arbeitsweise:
 
 1. *{{Find}}* und *{{Replace}}* ausfüllen und auf **{{Search}}** klicken;
 2. die Ergebnisse und das Vorher/Nachher-Feld unter der Vorschau ansehen;
 3. den Haken bei allem entfernen, was sich nicht ändern soll;
-4. auf **{{Replace in checked}}** klicken.
+4. klicken Sie auf **{{Replace all}}** oder **{{Replace in checked}}** und prüfen Sie jede Datei im Vorschaufenster.
 
 Änderst du *{{Find}}* oder die Optionen nach der Suche, verlangt *{{Replace in checked}}* eine neue Suche, damit
 nie etwas anderes ersetzt wird als angehakt. Eine Datei, die nach der Suche von einem anderen Programm geändert
@@ -369,6 +384,7 @@ machen, also `--backup` verwenden. Rückgabewerte: 0 gefunden, 1 nichts gefunden
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Eingabe ({{Replace preview}}) | {{Replace in this file}} |
 | Leertaste | {{Check selected}} / {{Uncheck selected}} |
 | Strg+Q | {{E&xit}} |
 

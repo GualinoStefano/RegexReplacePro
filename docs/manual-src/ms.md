@@ -188,14 +188,29 @@ Terdapat dua cara:
   mempunyai kotak tandanya sendiri: nyahtanda apa yang mesti kekal sama. **Jarak** menanda atau menyahtanda baris
   yang dipilih.
 
-Sebelum menggantikan, program meminta pengesahan dan memberitahu sama ada sandaran akan dibuat.
+**{{Replace preview}}.** Sebelum apa-apa ditulis, satu tetingkap menunjukkan perubahan satu fail demi satu fail. Ia
+digunakan oleh *{{Replace all}}*, *{{Replace in checked}}* dan *{{Multiple replace}}*; *{{Replace all}}* membuat
+carian dahulu. Bagi setiap fail anda melihat setiap baris seperti sekarang (−, padanan berwarna merah) dan seperti
+yang akan jadi (+, gantian berwarna hijau). Pengepala menunjukkan laluan, nombor fail daripada jumlah dan berapa fail
+yang telah disahkan; tetingkap juga memberitahu sama ada salinan sandaran akan dibuat.
+
+- **{{Replace in this file}}** (Enter): mengesahkan fail ini dan menunjukkan fail seterusnya;
+- **{{Skip this file}}**: membiarkan fail ini tanpa perubahan;
+- **{{Replace in all remaining files}}**: mengesahkan fail ini dan semua fail seterusnya;
+- **{{Cancel}}**: tidak menggantikan apa-apa. Jika ada fail yang telah disahkan, program bertanya dahulu:
+  *{{Replace}}* (hanya fail-fail itu), *{{Replace nothing}}* atau *{{Cancel}}* (kembali ke pratonton).
+
+Tiada apa-apa ditulis sehingga akhir. Dokumen *{{Office}}* dan *{{PDF}}* tidak ditunjukkan, kerana ia tidak pernah
+diubah. Nyahtanda *{{Show this preview before every replace}}* untuk mematikan pratonton, dan hidupkannya semula di
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Tanpa pratonton, program hanya meminta pengesahan
+dan memberitahu sama ada salinan sandaran akan dibuat.
 
 Cara kerja yang disyorkan:
 
 1. isi *{{Find}}* dan *{{Replace}}* dan klik **{{Search}}**;
 2. lihat keputusan dan kotak sebelum/selepas di bawah pratonton;
 3. nyahtanda apa yang tidak boleh berubah;
-4. klik **{{Replace in checked}}**.
+4. klik **{{Replace all}}** atau **{{Replace in checked}}** dan semak setiap fail dalam tetingkap pratonton.
 
 Jika anda menukar *{{Find}}* atau pilihan selepas carian, *{{Replace in checked}}* meminta anda mencari semula, supaya
 ia tidak pernah menggantikan sesuatu selain apa yang anda tanda. Fail yang diubah oleh program lain selepas carian
@@ -363,6 +378,7 @@ tetingkap, jadi gunakan `--backup`. Kod keluar: 0 ditemui, 1 tiada apa ditemui, 
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Jarak | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

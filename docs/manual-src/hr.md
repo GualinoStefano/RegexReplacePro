@@ -186,14 +186,29 @@ Postoje dva načina:
   svoj potvrdni okvir: uklonite oznaku s onoga što treba ostati isto. **Razmaknica** označava ili uklanja oznaku s
   odabranih redaka.
 
-Prije zamjene program traži potvrdu i kaže hoće li se izraditi sigurnosne kopije.
+**{{Replace preview}}.** Prije nego što se išta zapiše, prozor prikazuje promjene datoteku po datoteku. Koriste ga
+*{{Replace all}}*, *{{Replace in checked}}* i *{{Multiple replace}}*; *{{Replace all}}* najprije pretražuje. Za svaku
+datoteku vidite svaki redak kakav je sada (−, podudaranje crveno) i kakav će biti (+, zamjena zeleno). Zaglavlje
+prikazuje putanju, broj datoteke od ukupnog broja i koliko je datoteka već potvrđeno; prozor također kaže hoće li se
+napraviti sigurnosne kopije.
+
+- **{{Replace in this file}}** (Enter): potvrđuje ovu datoteku i prikazuje sljedeću;
+- **{{Skip this file}}**: ostavlja ovu datoteku nepromijenjenom;
+- **{{Replace in all remaining files}}**: potvrđuje ovu datoteku i sve sljedeće;
+- **{{Cancel}}**: ne zamjenjuje ništa. Ako su neke datoteke već potvrđene, program najprije pita: *{{Replace}}* (samo
+  u tim datotekama), *{{Replace nothing}}* ili *{{Cancel}}* (natrag na pregled).
+
+Ništa se ne zapisuje do kraja. Dokumenti *{{Office}}* i *{{PDF}}* ne prikazuju se, jer se nikad ne mijenjaju. Uklonite
+kvačicu s *{{Show this preview before every replace}}* da biste isključili pregled; ponovno ga uključite u
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Bez pregleda program samo traži potvrdu i kaže hoće
+li se napraviti sigurnosne kopije.
 
 Preporučeni način rada:
 
 1. ispunite *{{Find}}* i *{{Replace}}* i kliknite **{{Search}}**;
 2. pogledajte rezultate i okvir prije/poslije ispod pregleda;
 3. uklonite oznaku s onoga što se ne smije mijenjati;
-4. kliknite **{{Replace in checked}}**.
+4. kliknite **{{Replace all}}** ili **{{Replace in checked}}** i provjerite svaku datoteku u prozoru pregleda.
 
 Ako nakon pretraživanja promijenite *{{Find}}* ili mogućnosti, *{{Replace in checked}}* traži novo pretraživanje, pa
 nikad ne zamijeni nešto drugo od onoga što ste označili. Datoteka koju je drugi program promijenio nakon
@@ -359,6 +374,7 @@ verzija), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support/Re
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Razmaknica | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

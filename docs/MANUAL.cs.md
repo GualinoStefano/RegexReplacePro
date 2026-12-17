@@ -186,14 +186,29 @@ Existují dva způsoby:
   zaškrtávací políčko: zrušte zaškrtnutí u toho, co má zůstat beze změny. **Mezerník** zaškrtne nebo zruší
   zaškrtnutí vybraných řádků.
 
-Před nahrazením program požádá o potvrzení a řekne, zda vytvoří záložní kopie.
+**Náhled nahrazení.** Než se cokoli zapíše, okno ukáže změny soubor po souboru. Používají ho
+*Nahradit vše*, *Nahradit v zaškrtnutých* a *Hromadné nahrazení*; *Nahradit vše* nejprve vyhledává. U každého
+souboru vidíte každý řádek, jak vypadá teď (−, shoda červeně), a jak bude vypadat (+, náhrada zeleně). Záhlaví
+ukazuje cestu, číslo souboru z celkového počtu a kolik souborů už je potvrzeno; okno také říká, zda se vytvoří
+záložní kopie.
+
+- **Nahradit v tomto souboru** (Enter): potvrdí tento soubor a ukáže další;
+- **Přeskočit tento soubor**: ponechá tento soubor beze změny;
+- **Nahradit ve všech zbývajících souborech**: potvrdí tento soubor a všechny následující;
+- **Zrušit**: nic nenahradí. Pokud už jsou některé soubory potvrzeny, program se nejprve zeptá: *Nahradit* (jen
+  v těchto souborech), *Nic nenahrazovat* nebo *Zrušit* (zpět k náhledu).
+
+Až do konce se nic nezapisuje. Dokumenty *Office* a *PDF* se nezobrazují, protože se nikdy nemění. Zrušte
+zaškrtnutí *Zobrazit tento náhled před každým nahrazením*, pokud chcete náhled vypnout; znovu ho zapnete v
+*Nástroje → Nastavení → Obecné → Náhled nahrazení*. Bez náhledu program jen požádá o potvrzení a řekne,
+zda se vytvoří záložní kopie.
 
 Doporučený postup:
 
 1. vyplňte *Najít* a *Nahradit* a klikněte na **Hledat**;
 2. prohlédněte si výsledky a rámeček před/po pod náhledem;
 3. zrušte zaškrtnutí u toho, co se nemá změnit;
-4. klikněte na **Nahradit v zaškrtnutých**.
+4. klikněte na **Nahradit vše** nebo **Nahradit v zaškrtnutých** a zkontrolujte každý soubor v okně náhledu.
 
 Pokud po hledání změníte *Najít* nebo možnosti, *Nahradit v zaškrtnutých* vás požádá o nové hledání, aby nikdy
 nenahradil něco jiného, než co jste zaškrtli. Soubor, který po hledání změnil jiný program, zůstane nedotčený.
@@ -357,6 +372,7 @@ Návratové kódy: 0 nalezeno, 1 nic nenalezeno, 2 chyby.
 | F1 | Návod k regulárním výrazům |
 | F2 | Pomocník pro regex |
 | F4 | Panel náhledu |
+| Enter (Náhled nahrazení) | Nahradit v tomto souboru |
 | Mezerník | Zaškrtnout vybrané / Zrušit zaškrtnutí vybraných |
 | Ctrl+Q | Konec |
 

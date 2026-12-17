@@ -182,14 +182,29 @@ Det finst to måtar:
   avkryssingsboks: fjern avkryssinga for det som skal vere uendra. **Mellomrom** kryssar av eller fjernar
   avkryssinga for dei valde linjene.
 
-Før noko vert erstatta, ber programmet om stadfesting og seier om det vert laga tryggleikskopiar.
+**{{Replace preview}}.** Før noko blir skrive, viser eit vindauge endringane éi fil om gongen. Det blir brukt av
+*{{Replace all}}*, *{{Replace in checked}}* og *{{Multiple replace}}*; *{{Replace all}}* søkjer først. For kvar fil ser
+du kvar linje slik ho er no (−, treffet i raudt) og slik ho blir (+, erstatninga i grønt). Overskrifta viser stien,
+nummeret på fila av totalen og kor mange filer som alt er stadfesta; vindauget seier òg om det blir laga
+tryggingskopiar.
+
+- **{{Replace in this file}}** (Enter): stadfester denne fila og viser den neste;
+- **{{Skip this file}}**: lèt denne fila vere uendra;
+- **{{Replace in all remaining files}}**: stadfester denne fila og alle dei følgjande;
+- **{{Cancel}}**: erstattar ingenting. Viss nokre filer alt er stadfesta, spør programmet først: *{{Replace}}* (berre
+  dei filene), *{{Replace nothing}}* eller *{{Cancel}}* (tilbake til førehandsvisinga).
+
+Ingenting blir skrive før til slutt. *{{Office}}*- og *{{PDF}}*-dokument blir ikkje viste, fordi dei aldri blir
+endra. Fjern haken ved *{{Show this preview before every replace}}* for å slå av førehandsvisinga, og slå ho på att i
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Utan førehandsvising ber programmet berre om ei
+stadfesting og seier om det blir laga tryggingskopiar.
 
 Tilrådd arbeidsmåte:
 
 1. fyll ut *{{Find}}* og *{{Replace}}* og klikk **{{Search}}**;
 2. sjå på resultata og før/etter-boksen under førehandsvisinga;
 3. fjern avkryssinga for det som ikkje skal endrast;
-4. klikk **{{Replace in checked}}**.
+4. klikk på **{{Replace all}}** eller **{{Replace in checked}}** og kontroller kvar fil i førehandsvisingsvindauget.
 
 Viss du endrar *{{Find}}* eller alternativa etter søket, ber *{{Replace in checked}}* deg om å søkje på nytt, så det
 aldri vert erstatta noko anna enn det du kryssa av. Ei fil som eit anna program har endra etter søket, vert ikkje
@@ -354,6 +369,7 @@ fil; *{{&Tools}} → {{Import settings…}}* lastar henne inn på den andre PC-e
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Mellomrom | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

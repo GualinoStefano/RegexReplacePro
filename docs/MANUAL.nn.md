@@ -182,14 +182,29 @@ Det finst to måtar:
   avkryssingsboks: fjern avkryssinga for det som skal vere uendra. **Mellomrom** kryssar av eller fjernar
   avkryssinga for dei valde linjene.
 
-Før noko vert erstatta, ber programmet om stadfesting og seier om det vert laga tryggleikskopiar.
+**Førehandsvising av erstatning.** Før noko blir skrive, viser eit vindauge endringane éi fil om gongen. Det blir brukt av
+*Byt ut alle*, *Byt ut i avmerkte* og *Byt ut fleire*; *Byt ut alle* søkjer først. For kvar fil ser
+du kvar linje slik ho er no (−, treffet i raudt) og slik ho blir (+, erstatninga i grønt). Overskrifta viser stien,
+nummeret på fila av totalen og kor mange filer som alt er stadfesta; vindauget seier òg om det blir laga
+tryggingskopiar.
+
+- **Erstatt i denne fila** (Enter): stadfester denne fila og viser den neste;
+- **Hopp over denne fila**: lèt denne fila vere uendra;
+- **Erstatt i alle filene som er att**: stadfester denne fila og alle dei følgjande;
+- **Avbryt**: erstattar ingenting. Viss nokre filer alt er stadfesta, spør programmet først: *Byt ut* (berre
+  dei filene), *Ikkje erstatt noko* eller *Avbryt* (tilbake til førehandsvisinga).
+
+Ingenting blir skrive før til slutt. *Office*- og *PDF*-dokument blir ikkje viste, fordi dei aldri blir
+endra. Fjern haken ved *Vis denne førehandsvisinga før kvar erstatning* for å slå av førehandsvisinga, og slå ho på att i
+*Verktøy → Innstillingar → Generelt → Førehandsvising av erstatning*. Utan førehandsvising ber programmet berre om ei
+stadfesting og seier om det blir laga tryggingskopiar.
 
 Tilrådd arbeidsmåte:
 
 1. fyll ut *Finn* og *Byt ut* og klikk **Søk**;
 2. sjå på resultata og før/etter-boksen under førehandsvisinga;
 3. fjern avkryssinga for det som ikkje skal endrast;
-4. klikk **Byt ut i avmerkte**.
+4. klikk på **Byt ut alle** eller **Byt ut i avmerkte** og kontroller kvar fil i førehandsvisingsvindauget.
 
 Viss du endrar *Finn* eller alternativa etter søket, ber *Byt ut i avmerkte* deg om å søkje på nytt, så det
 aldri vert erstatta noko anna enn det du kryssa av. Ei fil som eit anna program har endra etter søket, vert ikkje
@@ -354,6 +369,7 @@ fil; *Verktøy → Importer innstillingar* lastar henne inn på den andre PC-en.
 | F1 | Rettleiing i regulære uttrykk |
 | F2 | Regex-hjelp |
 | F4 | Førehandsvising |
+| Enter (Førehandsvising av erstatning) | Erstatt i denne fila |
 | Mellomrom | Merk av valde / Fjern avmerking av valde |
 | Ctrl+Q | Avslutt |
 

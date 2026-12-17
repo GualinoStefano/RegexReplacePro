@@ -184,14 +184,29 @@ On kaks võimalust:
 - **Asenda märgitutes**: asendab ainult seda, mis on tulemustes märgitud. Igal failil ja igal real on oma
   märkeruut: eemaldage märge sellelt, mis peab jääma muutmata. **Tühik** märgib või eemaldab märke valitud ridadelt.
 
-Enne asendamist küsib programm kinnitust ja ütleb, kas tehakse varukoopiad.
+**Asenduse eelvaade.** Enne kui midagi kirjutatakse, näitab aken muudatusi faili kaupa. Seda kasutavad
+*Asenda kõik*, *Asenda märgitutes* ja *Mitu asendust*; *Asenda kõik* otsib kõigepealt. Iga faili
+puhul näete iga rida sellisena, nagu see praegu on (−, vaste punasega), ja sellisena, nagu see saab olema (+, asendus
+rohelisega). Päis näitab teed, faili numbrit koguarvust ja mitu faili on juba kinnitatud; aken ütleb ka, kas tehakse
+varukoopiad.
+
+- **Asenda selles failis** (Enter): kinnitab selle faili ja näitab järgmist;
+- **Jäta see fail vahele**: jätab selle faili muutmata;
+- **Asenda kõigis ülejäänud failides**: kinnitab selle faili ja kõik järgnevad;
+- **Loobu**: ei asenda midagi. Kui mõned failid on juba kinnitatud, küsib programm kõigepealt: *Asenda*
+  (ainult need failid), *Ära asenda midagi* või *Loobu* (tagasi eelvaatesse).
+
+Midagi ei kirjutata enne lõppu. *Office*- ja *PDF*-dokumente ei näidata, sest neid ei muudeta kunagi. Eelvaate
+väljalülitamiseks eemaldage linnuke valikult *Näita seda eelvaadet enne iga asendust*; uuesti saab selle sisse
+lülitada menüüs *Tööriistad → Sätted → Üldine → Asenduse eelvaade*. Ilma eelvaateta küsib programm
+ainult kinnitust ja ütleb, kas tehakse varukoopiad.
 
 Soovitatav töövoog:
 
 1. täitke *Otsi* ja *Asenda* ning klõpsake **Otsi**;
 2. vaadake tulemusi ja eelvaate all olevat enne/pärast-kasti;
 3. eemaldage märge sellelt, mis ei tohi muutuda;
-4. klõpsake **Asenda märgitutes**.
+4. klõpsake **Asenda kõik** või **Asenda märgitutes** ja kontrollige iga faili eelvaateaknas.
 
 Kui muudate pärast otsingut välja *Otsi* või valikuid, palub *Asenda märgitutes* uuesti otsida, et see ei
 asendaks kunagi midagi muud kui see, mille märkisite. Faili, mida mõni muu programm on pärast otsingut muutnud, ei
@@ -357,6 +372,7 @@ valikut `--backup`. Väljumiskoodid: 0 leitud, 1 midagi ei leitud, 2 vead.
 | F1 | Regulaaravaldiste õpetus |
 | F2 | Regexi abi |
 | F4 | Eelvaate paneel |
+| Enter (Asenduse eelvaade) | Asenda selles failis |
 | Tühik | Märgi valitud / Eemalda valitute märgistus |
 | Ctrl+Q | Välju |
 

@@ -161,14 +161,28 @@ Windows에서는 프로그램이 개인 인증서로 서명되어 있어 Windows
 - **{{Replace all}}** (Ctrl+Shift+R): 다시 검색한 뒤 체크 여부와 관계없이 **찾은 모든 파일**에서 바꿉니다.
 - **{{Replace in checked}}**: 결과에서 체크된 것만 바꿉니다. 각 파일과 각 줄에는 저마다 확인란이 있습니다. 그대로 둘 것은 체크를 해제하세요. **스페이스** 키로 선택한 줄의 체크를 켜거나 끕니다.
 
-바꾸기 전에 프로그램은 확인을 요청하고, 백업을 만들지 여부를 알려 줍니다.
+**{{Replace preview}}.** 무언가를 쓰기 전에, 창이 변경 내용을 파일별로 하나씩 보여 줍니다. 이 창은
+*{{Replace all}}*, *{{Replace in checked}}*, *{{Multiple replace}}*에서 사용되며, *{{Replace all}}*은 먼저 검색을 합니다.
+각 파일마다 모든 줄의 지금 모습(−, 일치 항목은 빨간색)과 바뀔 모습(+, 바꿀 내용은 초록색)을 볼 수 있습니다. 머리글에는
+경로, 전체 중 몇 번째 파일인지, 이미 확인된 파일 수가 표시되며, 백업 사본을 만들지 여부도 창에 표시됩니다.
+
+- **{{Replace in this file}}** (Enter): 이 파일을 확정하고 다음 파일을 보여 줍니다.
+- **{{Skip this file}}**: 이 파일은 바꾸지 않습니다.
+- **{{Replace in all remaining files}}**: 이 파일과 이후의 모든 파일을 확정합니다.
+- **{{Cancel}}**: 아무것도 바꾸지 않습니다. 이미 확정된 파일이 있으면 먼저 묻습니다: *{{Replace}}* (그 파일만),
+  *{{Replace nothing}}* 또는 *{{Cancel}}* (미리 보기로 돌아가기).
+
+끝날 때까지 아무것도 쓰지 않습니다. *{{Office}}* 및 *{{PDF}}* 문서는 절대 수정되지 않으므로 표시되지 않습니다.
+미리 보기를 끄려면 *{{Show this preview before every replace}}*의 선택을 해제하고, 다시 켜려면
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*를 사용합니다. 미리 보기가 꺼져 있으면 확인만 묻고
+백업 사본을 만들지 여부를 알려 줍니다.
 
 권장하는 작업 순서:
 
 1. *{{Find}}*와 *{{Replace}}*를 채우고 **{{Search}}**를 클릭합니다;
 2. 결과와 미리 보기 아래의 변경 전/후 상자를 확인합니다;
 3. 바뀌면 안 되는 것의 체크를 해제합니다;
-4. **{{Replace in checked}}**를 클릭합니다.
+4. **{{Replace all}}** 또는 **{{Replace in checked}}**를 클릭하고 미리 보기 창에서 각 파일을 확인합니다.
 
 검색한 뒤 *{{Find}}*나 옵션을 바꾸면 *{{Replace in checked}}*가 다시 검색하라고 요청하므로, 체크한 것 외의 내용이 바뀌는 일은 없습니다. 검색 후 다른 프로그램이 수정한 파일은 건드리지 않습니다.
 
@@ -309,6 +323,7 @@ Windows에서는 프로그램이 개인 인증서로 서명되어 있어 Windows
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | 스페이스 | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 

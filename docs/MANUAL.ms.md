@@ -188,14 +188,29 @@ Terdapat dua cara:
   mempunyai kotak tandanya sendiri: nyahtanda apa yang mesti kekal sama. **Jarak** menanda atau menyahtanda baris
   yang dipilih.
 
-Sebelum menggantikan, program meminta pengesahan dan memberitahu sama ada sandaran akan dibuat.
+**Pratonton penggantian.** Sebelum apa-apa ditulis, satu tetingkap menunjukkan perubahan satu fail demi satu fail. Ia
+digunakan oleh *Ganti semua*, *Ganti dalam yang ditanda* dan *Penggantian berbilang*; *Ganti semua* membuat
+carian dahulu. Bagi setiap fail anda melihat setiap baris seperti sekarang (−, padanan berwarna merah) dan seperti
+yang akan jadi (+, gantian berwarna hijau). Pengepala menunjukkan laluan, nombor fail daripada jumlah dan berapa fail
+yang telah disahkan; tetingkap juga memberitahu sama ada salinan sandaran akan dibuat.
+
+- **Ganti dalam fail ini** (Enter): mengesahkan fail ini dan menunjukkan fail seterusnya;
+- **Langkau fail ini**: membiarkan fail ini tanpa perubahan;
+- **Ganti dalam semua fail yang tinggal**: mengesahkan fail ini dan semua fail seterusnya;
+- **Batal**: tidak menggantikan apa-apa. Jika ada fail yang telah disahkan, program bertanya dahulu:
+  *Ganti* (hanya fail-fail itu), *Jangan ganti apa-apa* atau *Batal* (kembali ke pratonton).
+
+Tiada apa-apa ditulis sehingga akhir. Dokumen *Office* dan *PDF* tidak ditunjukkan, kerana ia tidak pernah
+diubah. Nyahtanda *Tunjukkan pratonton ini sebelum setiap penggantian* untuk mematikan pratonton, dan hidupkannya semula di
+*Alat → Tetapan → Umum → Pratonton penggantian*. Tanpa pratonton, program hanya meminta pengesahan
+dan memberitahu sama ada salinan sandaran akan dibuat.
 
 Cara kerja yang disyorkan:
 
 1. isi *Cari* dan *Ganti* dan klik **Cari**;
 2. lihat keputusan dan kotak sebelum/selepas di bawah pratonton;
 3. nyahtanda apa yang tidak boleh berubah;
-4. klik **Ganti dalam yang ditanda**.
+4. klik **Ganti semua** atau **Ganti dalam yang ditanda** dan semak setiap fail dalam tetingkap pratonton.
 
 Jika anda menukar *Cari* atau pilihan selepas carian, *Ganti dalam yang ditanda* meminta anda mencari semula, supaya
 ia tidak pernah menggantikan sesuatu selain apa yang anda tanda. Fail yang diubah oleh program lain selepas carian
@@ -363,6 +378,7 @@ tetingkap, jadi gunakan `--backup`. Kod keluar: 0 ditemui, 1 tiada apa ditemui, 
 | F1 | Tutorial ungkapan nalar |
 | F2 | Bantuan regex |
 | F4 | Panel pratonton |
+| Enter (Pratonton penggantian) | Ganti dalam fail ini |
 | Jarak | Tanda yang dipilih / Nyahtanda yang dipilih |
 | Ctrl+Q | Keluar |
 

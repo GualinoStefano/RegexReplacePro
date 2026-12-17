@@ -181,14 +181,29 @@ Có hai cách:
 - **{{Replace in checked}}**: chỉ thay thế những gì được đánh dấu trong kết quả. Mỗi tệp và mỗi dòng có ô đánh dấu
   riêng: bỏ đánh dấu những gì cần giữ nguyên. Phím **cách** đánh dấu hoặc bỏ đánh dấu các dòng đang chọn.
 
-Trước khi thay thế, chương trình yêu cầu xác nhận và cho biết có tạo bản sao lưu hay không.
+**{{Replace preview}}.** Trước khi ghi bất cứ thứ gì, một cửa sổ hiển thị các thay đổi lần lượt từng tệp. Cửa sổ này
+được dùng bởi *{{Replace all}}*, *{{Replace in checked}}* và *{{Multiple replace}}*; *{{Replace all}}* tìm kiếm trước.
+Với mỗi tệp, bạn thấy từng dòng như hiện tại (−, phần khớp màu đỏ) và như sẽ trở thành (+, phần thay thế màu xanh
+lá). Phần đầu hiển thị đường dẫn, số thứ tự của tệp trên tổng số và số tệp đã được xác nhận; cửa sổ cũng cho biết có
+tạo bản sao lưu hay không.
+
+- **{{Replace in this file}}** (Enter): xác nhận tệp này và hiển thị tệp tiếp theo;
+- **{{Skip this file}}**: giữ nguyên tệp này;
+- **{{Replace in all remaining files}}**: xác nhận tệp này và tất cả các tệp sau;
+- **{{Cancel}}**: không thay thế gì. Nếu đã có tệp được xác nhận, chương trình hỏi trước: *{{Replace}}* (chỉ những
+  tệp đó), *{{Replace nothing}}* hoặc *{{Cancel}}* (quay lại bản xem trước).
+
+Không có gì được ghi cho đến cuối. Tài liệu *{{Office}}* và *{{PDF}}* không được hiển thị, vì chúng không bao giờ bị
+sửa đổi. Bỏ chọn *{{Show this preview before every replace}}* để tắt bản xem trước, và bật lại trong
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Replace preview}}*. Khi tắt bản xem trước, chương trình chỉ hỏi xác
+nhận và cho biết có tạo bản sao lưu hay không.
 
 Cách làm việc được khuyên dùng:
 
 1. điền *{{Find}}* và *{{Replace}}* rồi nhấp **{{Search}}**;
 2. xem kết quả và khung trước/sau bên dưới phần xem trước;
 3. bỏ đánh dấu những gì không được thay đổi;
-4. nhấp **{{Replace in checked}}**.
+4. nhấp **{{Replace all}}** hoặc **{{Replace in checked}}** và kiểm tra từng tệp trong cửa sổ xem trước.
 
 Nếu bạn đổi *{{Find}}* hoặc các tùy chọn sau khi tìm, *{{Replace in checked}}* sẽ yêu cầu bạn tìm lại, để không bao
 giờ thay thế thứ gì khác ngoài những gì bạn đã đánh dấu. Tệp bị chương trình khác thay đổi sau khi tìm sẽ không bị
@@ -353,6 +368,7 @@ vậy hãy dùng `--backup`. Mã thoát: 0 có kết quả, 1 không tìm thấy
 | F1 | {{Regex tutorial}} |
 | F2 | {{Regex helper}} |
 | F4 | {{Preview panel}} |
+| Enter ({{Replace preview}}) | {{Replace in this file}} |
 | Phím cách | {{Check selected}} / {{Uncheck selected}} |
 | Ctrl+Q | {{E&xit}} |
 
