@@ -51,6 +51,8 @@ Programmi keelt saab igal ajal muuta menüüs *Vaade → Keel*.
 *Exploreri menüü*. Seejärel saate paremklõpsata mis tahes kaustal ja valida
 *Otsi siit RegexReplace Proiga*.
 
+**Uuendused.** Programm annab teada, kui uus versioon ilmub: vt [peatükk 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Peaaken
@@ -321,13 +323,20 @@ Aruanne sisaldab alati kõiki vasteid, ka neid, mis ületavad loendis faili koht
 *Tööriistad → Sätted* (**Ctrl+,**). Iga muudatus kehtib kohe.
 
 - **Üldine**: *Väline redaktor*, *Varukoopiate kaust*, *Teema*, *Keel*, *Otsingu vahemälu*,
-  *Otsinguprotsessid*, *Exploreri menüü*.
+  *Otsinguprotsessid*, *Exploreri menüü*, *Uuendused*.
 - **Kodeering**: faile loetakse kõigepealt UTF-8-na; kui see ebaõnnestub, tuvastatakse kodeering automaatselt või
   programm proovib eelistatud kodeeringuid järjest. Muutke neid ainult siis, kui mõnes failis on valed märgid.
 - **Ajalugu**: iga välja varasemate väärtuste loendid.
 
 **Teemad ja keeled.** *Vaade → Teema* pakub üle 70 heleda ja tumeda teema (hiirega peale liikudes näete
 eelvaadet); *Vaade → Keel* pakub 47 keelt. Mõlemad võivad järgida Windowsi (*Sama mis Windowsis*).
+
+**Uuendused.** Käivitamisel küsib programm kõige rohkem kord päevas GitHubilt, milline Release on uusim; see saadab
+ainult programmi nime ja versiooni, mitte isikuandmeid. Kui Release on uuem, pakub teade *Laadi alla* (avab
+Release'i lehe brauseris: midagi ei laadita alla ega paigaldata automaatselt), *Jäta see versioon vahele* (selle
+versiooni kohta rohkem automaatseid teateid ei tule) ja *Hiljem*. *Abi → Otsi uuendusi* kontrollib
+kohe ja ütleb alati tulemuse. Menüüs *Tööriistad → Sätted → Üldine → Uuendused* lülitab
+*Otsi uuendusi käivitamisel* automaatse kontrolli sisse või välja ja *Otsi kohe* kontrollib kohe.
 
 **Teisele arvutile kolimine.** *Tööriistad → Ekspordi sätted* salvestab kõik (ajaloo, salvestatud otsingud,
 valikud) faili; *Tööriistad → Impordi sätted* laadib selle teises arvutis.
@@ -395,6 +404,10 @@ sõna-sõnaliseks otsimiseks pange nende ette `\` (`\.` leiab punkti) või lüli
 kaustas on otsingu vahemälu tõttu palju kiiremad.
 
 **Asendasin kogemata midagi.** Vajutage enne programmi sulgemist **Ctrl+Z** või võtke failid varukoopiate kaustast.
+
+**Uus versioon on ilmunud, aga programm sellest ei teata.** Kontrollige, et *Otsi uuendusi käivitamisel* oleks
+sees (*Tööriistad → Sätted → Üldine → Uuendused*), või kasutage *Abi → Otsi uuendusi*.
+Kontroll vajab internetiühendust aadressiga github.com.
 
 **Probleemist või ideest teatamine:** avage GitHubis [issue](https://github.com/GualinoStefano/RegexReplacePro/issues).
 

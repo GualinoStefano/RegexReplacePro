@@ -51,6 +51,8 @@ Programmas valodu jebkurā laikā var mainīt izvēlnē *{{&View}} → {{Languag
 *{{Explorer menu}}*. Pēc tam varat ar labo pogu noklikšķināt uz jebkuras mapes un izvēlēties
 *{{Search here with RegexReplace Pro}}*.
 
+**Atjauninājumi.** Programma paziņo, kad iznāk jauna versija: skatiet [14. nodaļu](#s14).
+
 <a name="s2"></a>
 
 ## 2. Galvenais logs
@@ -322,7 +324,7 @@ Atskaitē vienmēr ir visas atbilstības, arī tās, kas pārsniedz sarakstā r�
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Katra izmaiņa stājas spēkā uzreiz.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: faili vispirms tiek lasīti kā UTF-8; ja tas neizdodas, kodējums tiek noteikts automātiski vai
   programma pēc kārtas izmēģina vēlamos kodējumus. Mainiet tos tikai tad, ja dažos failos redzamas nepareizas
   rakstzīmes.
@@ -330,6 +332,14 @@ Atskaitē vienmēr ir visas atbilstības, arī tās, kas pārsniedz sarakstā r�
 
 **Motīvi un valodas.** *{{&View}} → {{Theme}}* piedāvā vairāk nekā 70 gaišus un tumšus motīvus (novietojot peli,
 redzams priekšskatījums); *{{&View}} → {{Language}}* piedāvā 47 valodas. Abi var sekot Windows (*{{Same as Windows}}*).
+
+**Atjauninājumi.** Startējot programma ne biežāk kā reizi dienā pajautā GitHub, kurš Release ir jaunākais; tā
+nosūta tikai programmas nosaukumu un versiju, nekādus personas datus. Ja Release ir jaunāks, paziņojums piedāvā
+*{{Download}}* (atver Release lapu pārlūkā: nekas netiek automātiski lejupielādēts vai instalēts),
+*{{Skip this version}}* (vairs nekādu automātisku paziņojumu par šo versiju) un *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* pārbauda uzreiz un vienmēr paziņo rezultātu. Sadaļā
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* *{{Check for updates at startup}}* ieslēdz vai izslēdz
+automātisko pārbaudi, bet *{{Check now}}* pārbauda uzreiz.
 
 **Pārcelšana uz citu datoru.** *{{&Tools}} → {{Export settings…}}* saglabā visu (vēsturi, saglabātās meklēšanas,
 opcijas) failā; *{{&Tools}} → {{Import settings…}}* to ielādē otrā datorā.
@@ -398,6 +408,10 @@ pašā mapē ir daudz ātrākas, pateicoties meklēšanas kešatmiņai.
 
 **Kļūdas pēc kaut ko aizstāju.** Pirms programmas aizvēršanas nospiediet **Ctrl+Z** vai paņemiet failus no rezerves
 kopiju mapes.
+
+**Ir iznākusi jauna versija, bet programma to nepaziņo.** Pārbaudiet, vai *{{Check for updates at startup}}* ir
+ieslēgts (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), vai izmantojiet
+*{{&Help}} → {{Check for updates…}}*. Pārbaudei vajadzīga interneta piekļuve github.com.
 
 **Ziņot par problēmu vai ideju:** atveriet [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) vietnē
 GitHub.

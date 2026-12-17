@@ -51,6 +51,8 @@ La llengua del programa es pot canviar en qualsevol moment a *{{&View}} → {{La
 **Cercar des de l'Explorador de fitxers (Windows).** A *{{&Tools}} → {{Settings…}} → {{General}}* marqueu
 *{{Explorer menu}}*. Després podreu fer clic dret a qualsevol carpeta i triar *{{Search here with RegexReplace Pro}}*.
 
+**Actualitzacions.** El programa us avisa quan surt una versió nova: vegeu el [capítol 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. La finestra principal
@@ -327,7 +329,7 @@ L'informe conté sempre totes les coincidències, fins i tot les que passen de l
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Cada canvi s'aplica de seguida.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: els fitxers es llegeixen primer com a UTF-8; si falla, la codificació es detecta automàticament,
   o el programa prova per ordre les codificacions preferides. Canvieu-les només si alguns fitxers mostren caràcters
   incorrectes.
@@ -336,6 +338,14 @@ L'informe conté sempre totes les coincidències, fins i tot les que passen de l
 **Temes i llengües.** *{{&View}} → {{Theme}}* ofereix més de 70 temes clars i foscos (en passar-hi per sobre se'n veu
 la previsualització); *{{&View}} → {{Language}}* ofereix 47 llengües. Tots dos poden seguir Windows
 (*{{Same as Windows}}*).
+
+**Actualitzacions.** En iniciar-se, com a molt un cop al dia, el programa pregunta a GitHub quina és l'última
+Release; només envia el nom i la versió del programa, cap dada personal. Si la Release és més recent, un missatge
+ofereix *{{Download}}* (obre la pàgina de la Release al navegador: no es baixa ni s'instal·la res automàticament),
+*{{Skip this version}}* (cap més avís automàtic per a aquesta versió) i *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* comprova al moment i sempre n'indica el resultat. A
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*, *{{Check for updates at startup}}* activa o desactiva la
+comprovació automàtica, i *{{Check now}}* comprova al moment.
 
 **Passar a un altre PC.** *{{&Tools}} → {{Export settings…}}* desa tot (historial, cerques desades, opcions) en un
 fitxer; *{{&Tools}} → {{Import settings…}}* el carrega a l'altre PC.
@@ -405,6 +415,10 @@ mateixa carpeta són molt més ràpides gràcies a la memòria cau de cerca.
 
 **He substituït una cosa per error.** Premeu **Ctrl+Z** abans de tancar el programa, o recupereu els fitxers de la
 carpeta de còpies de seguretat.
+
+**Ha sortit una versió nova però el programa no ho diu.** Comproveu que *{{Check for updates at startup}}* estigui
+activat (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), o feu servir *{{&Help}} → {{Check for updates…}}*.
+La comprovació necessita accés a internet cap a github.com.
 
 **Informar d'un problema o una idea:** obriu un [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) a
 GitHub.

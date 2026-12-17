@@ -48,6 +48,8 @@ Ngôn ngữ của chương trình có thể đổi bất cứ lúc nào trong *{
 **Tìm kiếm từ File Explorer (Windows).** Trong *{{&Tools}} → {{Settings…}} → {{General}}* đánh dấu *{{Explorer menu}}*.
 Sau đó bạn có thể nhấp chuột phải vào bất kỳ thư mục nào và chọn *{{Search here with RegexReplace Pro}}*.
 
+**Cập nhật.** Chương trình báo cho bạn khi có phiên bản mới: xem [chương 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Cửa sổ chính
@@ -317,13 +319,21 @@ Báo cáo luôn chứa mọi kết quả khớp, kể cả những kết quả v
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Mỗi thay đổi có hiệu lực ngay lập tức.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: tệp được đọc trước tiên dưới dạng UTF-8; nếu thất bại, bảng mã được tự động nhận diện, hoặc
   chương trình thử lần lượt các bảng mã ưu tiên. Chỉ thay đổi khi một số tệp hiển thị ký tự sai.
 - **{{History}}**: danh sách các mục trước đây của mỗi ô.
 
 **Giao diện và ngôn ngữ.** *{{&View}} → {{Theme}}* có hơn 70 giao diện sáng và tối (di chuột qua để xem trước);
 *{{&View}} → {{Language}}* có 47 ngôn ngữ. Cả hai đều có thể theo Windows (*{{Same as Windows}}*).
+
+**Cập nhật.** Khi khởi động, tối đa mỗi ngày một lần, chương trình hỏi GitHub bản Release nào mới nhất; chương
+trình chỉ gửi tên và phiên bản của chương trình, không có dữ liệu cá nhân. Nếu Release mới hơn, một thông báo đưa ra
+*{{Download}}* (mở trang Release trong trình duyệt: không có gì được tự động tải về hay cài đặt),
+*{{Skip this version}}* (không còn thông báo tự động cho phiên bản đó) và *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* kiểm tra ngay và luôn cho biết kết quả. Trong
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*, *{{Check for updates at startup}}* bật hoặc tắt việc kiểm
+tra tự động, và *{{Check now}}* kiểm tra ngay.
 
 **Chuyển sang máy khác.** *{{&Tools}} → {{Export settings…}}* lưu mọi thứ (lịch sử, tìm kiếm đã lưu, tùy chọn) vào
 một tệp; *{{&Tools}} → {{Import settings…}}* nạp tệp đó trên máy kia.
@@ -391,6 +401,10 @@ chúng theo nghĩa đen, đặt `\` phía trước (`\.` tìm dấu chấm) ho�
 mục nhanh hơn nhiều nhờ bộ nhớ đệm tìm kiếm.
 
 **Tôi lỡ thay thế nhầm.** Nhấn **Ctrl+Z** trước khi đóng chương trình, hoặc lấy lại tệp từ thư mục sao lưu.
+
+**Đã có phiên bản mới nhưng chương trình không báo.** Hãy kiểm tra *{{Check for updates at startup}}* đang bật
+(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), hoặc dùng *{{&Help}} → {{Check for updates…}}*. Việc kiểm
+tra cần truy cập internet tới github.com.
 
 **Báo cáo sự cố hoặc ý tưởng:** mở một [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) trên GitHub.
 

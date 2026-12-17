@@ -51,6 +51,8 @@ The language of the program can be changed at any time in *View → Language*.
 **Search from File Explorer (Windows).** In *Tools → Settings → General* tick
 *Explorer menu*. You can then right-click any folder and choose *Search here with RegexReplace Pro*.
 
+**Updates.** The program tells you when a new version is out: see [chapter 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. The main window
@@ -323,13 +325,20 @@ The report always contains every match, even those beyond the 300 lines per file
 *Tools → Settings* (**Ctrl+,**). Every change is applied at once.
 
 - **General**: *External editor*, *Backup folder*, *Theme*, *Language*, *Search cache*,
-  *Search processes*, *Explorer menu*.
+  *Search processes*, *Explorer menu*, *Updates*.
 - **Encoding**: files are read as UTF-8 first; if that fails the encoding is detected automatically, or the
   program tries the preferred encodings in order. Change them only if some files show wrong characters.
 - **History**: the lists of past entries of each field.
 
 **Themes and languages.** *View → Theme* offers more than 70 light and dark themes (hovering previews
 them); *View → Language* offers 47 languages. Both can follow Windows (*Same as Windows*).
+
+**Updates.** At startup, at most once a day, the program asks GitHub which Release is the latest; it sends only the
+program name and version, no personal data. If the Release is newer, a message offers *Download* (opens the
+Release page in the browser: nothing is downloaded or installed automatically), *Skip this version* (no more
+automatic notices for that version) and *Later*. *Help → Check for updates* checks right away and always
+tells you the result. In *Tools → Settings → General → Updates*, *Check for updates at startup*
+turns the automatic check on or off, and *Check now* checks right away.
 
 **Moving to another PC.** *Tools → Export settings* saves everything (history, saved searches,
 options) to a file; *Tools → Import settings* loads it on the other PC.
@@ -398,6 +407,10 @@ folder are much faster, thanks to the search cache.
 
 **I replaced something by mistake.** Press **Ctrl+Z** before closing the program, or take the files from the
 backup folder.
+
+**A new version is out but the program does not say so.** Check that *Check for updates at startup* is on
+(*Tools → Settings → General → Updates*), or use *Help → Check for updates*. The check
+needs internet access to github.com.
 
 **Reporting a problem or an idea:** open an [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 on GitHub.

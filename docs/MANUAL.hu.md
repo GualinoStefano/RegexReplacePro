@@ -52,6 +52,8 @@ A program nyelve bármikor módosítható: *Nézet → Nyelv*.
 *Intéző menü* lehetőséget. Ezután bármelyik mappára jobb gombbal kattintva választhatja a
 *Keresés itt a RegexReplace Prorel* parancsot.
 
+**Frissítések.** A program szól, ha új verzió jelenik meg: lásd a [14. fejezetet](#s14).
+
 <a name="s2"></a>
 
 ## 2. A főablak
@@ -326,7 +328,7 @@ A jelentés mindig minden találatot tartalmaz, a listában fájlonként megjele
 *Eszközök → Beállítások* (**Ctrl+,**). Minden változtatás azonnal érvényes.
 
 - **Általános**: *Külső szerkesztő*, *Biztonsági mentések mappája*, *Téma*, *Nyelv*, *Keresési gyorsítótár*,
-  *Keresési folyamatok*, *Intéző menü*.
+  *Keresési folyamatok*, *Intéző menü*, *Frissítések*.
 - **Kódolás**: a fájlokat először UTF-8-ként olvassa; ha ez nem sikerül, automatikusan felismeri a kódolást, vagy
   sorban kipróbálja az előnyben részesített kódolásokat. Csak akkor módosítsa ezeket, ha egyes fájlok hibás
   karaktereket mutatnak.
@@ -334,6 +336,14 @@ A jelentés mindig minden találatot tartalmaz, a listában fájlonként megjele
 
 **Témák és nyelvek.** A *Nézet → Téma* több mint 70 világos és sötét témát kínál (fölé víve előnézet
 jelenik meg); a *Nézet → Nyelv* 47 nyelvet. Mindkettő követheti a Windowst (*Mint a Windowsban*).
+
+**Frissítések.** Induláskor, legfeljebb naponta egyszer, a program megkérdezi a GitHubot, melyik a legújabb
+Release; csak a program nevét és verzióját küldi el, személyes adatot nem. Ha a Release újabb, egy üzenet felkínálja a
+*Letöltés* (megnyitja a Release oldalát a böngészőben: semmi nem töltődik le és nem települ magától), a
+*Verzió kihagyása* (arról a verzióról nem lesz több automatikus értesítés) és a *Később* lehetőséget. A
+*Súgó → Frissítések keresése* azonnal ellenőriz, és mindig közli az eredményt. A
+*Eszközök → Beállítások → Általános → Frissítések* alatt a *Frissítések keresése indításkor* be- vagy
+kikapcsolja az automatikus ellenőrzést, a *Keresés most* pedig azonnal ellenőriz.
 
 **Átköltözés másik gépre.** A *Eszközök → Beállítások exportálása* mindent (előzmények, mentett keresések,
 beállítások) fájlba ment; a *Eszközök → Beállítások importálása* betölti azt a másik gépen.
@@ -405,6 +415,10 @@ későbbi keresések a keresési gyorsítótárnak köszönhetően sokkal gyorsa
 
 **Véletlenül lecseréltem valamit.** Nyomja meg a **Ctrl+Z** billentyűt a program bezárása előtt, vagy vegye vissza a
 fájlokat a biztonsági mappából.
+
+**Megjelent egy új verzió, de a program nem szól róla.** Ellenőrizze, hogy a *Frissítések keresése indításkor* be
+van-e kapcsolva (*Eszközök → Beállítások → Általános → Frissítések*), vagy használja a
+*Súgó → Frissítések keresése* menüpontot. Az ellenőrzéshez internet-hozzáférés kell a github.com felé.
 
 **Probléma vagy ötlet bejelentése:** nyisson egy [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 bejegyzést a GitHubon.

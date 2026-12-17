@@ -52,6 +52,8 @@ Ohjelman kielen voi vaihtaa milloin tahansa kohdassa *Näytä → Kieli*.
 *Resurssienhallinnan valikko*. Sen jälkeen voit napsauttaa mitä tahansa kansiota hiiren oikealla ja valita
 *Hae täältä RegexReplace Proilla*.
 
+**Päivitykset.** Ohjelma kertoo, kun uusi versio ilmestyy: katso [luku 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Pääikkuna
@@ -325,7 +327,7 @@ Raportti sisältää aina kaikki osumat, myös luettelossa näytettävien 300 ri
 *Työkalut → Asetukset* (**Ctrl+,**). Jokainen muutos tulee voimaan heti.
 
 - **Yleiset**: *Ulkoinen muokkain*, *Varmuuskopiokansio*, *Teema*, *Kieli*, *Haun välimuisti*,
-  *Hakuprosessit*, *Resurssienhallinnan valikko*.
+  *Hakuprosessit*, *Resurssienhallinnan valikko*, *Päivitykset*.
 - **Merkistö**: tiedostot luetaan ensin UTF-8:na; jos se ei onnistu, merkistökoodaus tunnistetaan automaattisesti,
   tai ohjelma kokeilee ensisijaisia koodauksia järjestyksessä. Muuta niitä vain, jos joissakin tiedostoissa näkyy
   vääriä merkkejä.
@@ -333,6 +335,14 @@ Raportti sisältää aina kaikki osumat, myös luettelossa näytettävien 300 ri
 
 **Teemat ja kielet.** *Näytä → Teema* tarjoaa yli 70 vaaleaa ja tummaa teemaa (osoittaminen näyttää
 esikatselun); *Näytä → Kieli* tarjoaa 47 kieltä. Molemmat voivat seurata Windowsia (*Sama kuin Windowsissa*).
+
+**Päivitykset.** Käynnistyessään ohjelma kysyy enintään kerran päivässä GitHubilta, mikä Release on uusin; se
+lähettää vain ohjelman nimen ja version, ei henkilötietoja. Jos Release on uudempi, ilmoitus tarjoaa *Lataa*
+(avaa Release-sivun selaimessa: mitään ei ladata eikä asenneta automaattisesti), *Ohita tämä versio* (ei enää
+automaattisia ilmoituksia tästä versiosta) ja *Myöhemmin*. *Ohje → Tarkista päivitykset* tarkistaa heti ja
+kertoo aina tuloksen. Kohdassa *Työkalut → Asetukset → Yleiset → Päivitykset*
+*Tarkista päivitykset käynnistettäessä* ottaa automaattisen tarkistuksen käyttöön tai pois, ja *Tarkista nyt* tarkistaa
+heti.
 
 **Siirto toiselle tietokoneelle.** *Työkalut → Vie asetukset* tallentaa kaiken (historian, tallennetut haut,
 asetukset) tiedostoon; *Työkalut → Tuo asetukset* lataa sen toisella tietokoneella.
@@ -401,6 +411,10 @@ haluat hakea niitä kirjaimellisesti, laita niiden eteen `\` (`\.` löytää pis
 kansiossa ovat paljon nopeampia hakuvälimuistin ansiosta.
 
 **Korvasin jotain vahingossa.** Paina **Ctrl+Z** ennen ohjelman sulkemista tai hae tiedostot varmuuskopiokansiosta.
+
+**Uusi versio on ilmestynyt, mutta ohjelma ei kerro siitä.** Tarkista, että *Tarkista päivitykset käynnistettäessä* on
+käytössä (*Työkalut → Asetukset → Yleiset → Päivitykset*), tai käytä *Ohje → Tarkista päivitykset*.
+Tarkistus tarvitsee internetyhteyden github.comiin.
 
 **Ongelmasta tai ideasta ilmoittaminen:** avaa [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 GitHubissa.

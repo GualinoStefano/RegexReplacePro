@@ -52,6 +52,8 @@ Programos kalbą bet kada galima pakeisti meniu *Rodymas → Kalba*.
 *Naršyklės meniu*. Tada galėsite dešiniuoju mygtuku spustelėti bet kurį aplanką ir pasirinkti
 *Ieškoti čia su RegexReplace Pro*.
 
+**Atnaujinimai.** Programa praneša, kai pasirodo nauja versija: žr. [14 skyrių](#s14).
+
 <a name="s2"></a>
 
 ## 2. Pagrindinis langas
@@ -323,13 +325,21 @@ Ataskaitoje visada yra visi atitikmenys, net ir viršijantys sąraše rodomas 30
 *Įrankiai → Nustatymai* (**Ctrl+,**). Kiekvienas pakeitimas įsigalioja iš karto.
 
 - **Bendra**: *Išorinis redaktorius*, *Atsarginių kopijų aplankas*, *Tema*, *Kalba*, *Paieškos podėlis*,
-  *Paieškos procesai*, *Naršyklės meniu*.
+  *Paieškos procesai*, *Naršyklės meniu*, *Naujinimai*.
 - **Koduotė**: failai pirmiausia skaitomi kaip UTF-8; jei nepavyksta, koduotė nustatoma automatiškai arba programa
   iš eilės bando pageidaujamas koduotes. Keiskite jas tik tada, jei kai kuriuose failuose matomi neteisingi simboliai.
 - **Istorija**: kiekvieno laukelio ankstesnių reikšmių sąrašai.
 
 **Temos ir kalbos.** *Rodymas → Tema* siūlo daugiau nei 70 šviesių ir tamsių temų (užvedus pelę rodoma
 peržiūra); *Rodymas → Kalba* siūlo 47 kalbas. Abi gali sekti „Windows“ (*Kaip Windows*).
+
+**Atnaujinimai.** Paleidžiama programa ne dažniau kaip kartą per dieną paklausia GitHub, kuris Release yra
+naujausias; ji siunčia tik programos pavadinimą ir versiją, jokių asmens duomenų. Jei Release naujesnis, pranešimas
+siūlo *Atsisiųsti* (atidaro Release puslapį naršyklėje: niekas neatsisiunčiama ir neįdiegiama automatiškai),
+*Praleisti šią versiją* (daugiau automatinių pranešimų apie tą versiją nebus) ir *Vėliau*.
+*Žinynas → Ieškoti naujinimų* patikrina iš karto ir visada praneša rezultatą. Skiltyje
+*Įrankiai → Nustatymai → Bendra → Naujinimai* *Ieškoti naujinimų paleidžiant* įjungia arba išjungia
+automatinį tikrinimą, o *Ieškoti dabar* patikrina iš karto.
 
 **Perkėlimas į kitą kompiuterį.** *Įrankiai → Eksportuoti nustatymus* įrašo viską (istoriją, įrašytas paieškas,
 parinktis) į failą; *Įrankiai → Importuoti nustatymus* įkelia jį kitame kompiuteryje.
@@ -399,6 +409,10 @@ pačiame aplanke dėl paieškos podėlio yra daug greitesnės.
 
 **Per klaidą kažką pakeičiau.** Prieš uždarydami programą paspauskite **Ctrl+Z** arba paimkite failus iš atsarginių
 kopijų aplanko.
+
+**Pasirodė nauja versija, bet programa apie tai nepraneša.** Patikrinkite, ar *Ieškoti naujinimų paleidžiant*
+įjungtas (*Įrankiai → Nustatymai → Bendra → Naujinimai*), arba naudokite
+*Žinynas → Ieškoti naujinimų*. Tikrinimui reikia interneto ryšio su github.com.
 
 **Pranešti apie problemą ar idėją:** sukurkite [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 „GitHub“ svetainėje.

@@ -50,6 +50,8 @@ Språket i programmet kan endres når som helst i *Vis → Språk*.
 **Søk fra Filutforsker (Windows).** Kryss av for *Utforsker-meny* i *Verktøy → Innstillinger → Generelt*.
 Deretter kan du høyreklikke på en hvilken som helst mappe og velge *Søk her med RegexReplace Pro*.
 
+**Oppdateringer.** Programmet sier fra når en ny versjon kommer: se [kapittel 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Hovedvinduet
@@ -318,13 +320,21 @@ Rapporten inneholder alltid alle treff, også dem utover de 300 linjene per fil 
 *Verktøy → Innstillinger* (**Ctrl+,**). Hver endring gjelder umiddelbart.
 
 - **Generelt**: *Eksternt redigeringsprogram*, *Mappe for sikkerhetskopier*, *Tema*, *Språk*, *Søkebuffer*,
-  *Søkeprosesser*, *Utforsker-meny*.
+  *Søkeprosesser*, *Utforsker-meny*, *Oppdateringer*.
 - **Tegnkoding**: filer leses først som UTF-8; hvis det mislykkes, gjenkjennes tegnkodingen automatisk, eller
   programmet prøver de foretrukne kodingene i rekkefølge. Endre dem bare hvis noen filer viser feil tegn.
 - **Historikk**: listene over tidligere oppføringer i hvert felt.
 
 **Temaer og språk.** *Vis → Tema* tilbyr over 70 lyse og mørke temaer (når du holder musen over, vises en
 forhåndsvisning); *Vis → Språk* tilbyr 47 språk. Begge kan følge Windows (*Samme som Windows*).
+
+**Oppdateringer.** Ved oppstart spør programmet høyst én gang om dagen GitHub hvilken Release som er den nyeste;
+det sender bare programmets navn og versjon, ingen personopplysninger. Hvis Release er nyere, tilbyr en melding
+*Last ned* (åpner Release-siden i nettleseren: ingenting lastes ned eller installeres automatisk),
+*Hopp over denne versjonen* (ingen flere automatiske varsler for den versjonen) og *Senere*.
+*Hjelp → Se etter oppdateringer* sjekker med en gang og sier alltid resultatet. I
+*Verktøy → Innstillinger → Generelt → Oppdateringer* slår *Se etter oppdateringer ved oppstart* den automatiske
+sjekken på eller av, og *Se etter nå* sjekker med en gang.
 
 **Flytte til en annen PC.** *Verktøy → Eksporter innstillinger* lagrer alt (historikk, lagrede søk, alternativer) i en
 fil; *Verktøy → Importer innstillinger* laster den inn på den andre PC-en.
@@ -394,6 +404,10 @@ mappe går mye raskere takket være søkebufferen.
 
 **Jeg erstattet noe ved en feil.** Trykk **Ctrl+Z** før du lukker programmet, eller hent filene fra mappen med
 sikkerhetskopier.
+
+**En ny versjon har kommet, men programmet sier ikke fra.** Kontroller at *Se etter oppdateringer ved oppstart* er på
+(*Verktøy → Innstillinger → Generelt → Oppdateringer*), eller bruk *Hjelp → Se etter oppdateringer*. Sjekken
+trenger internettilgang til github.com.
 
 **Melde et problem eller en idé:** åpne et [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) på
 GitHub.

@@ -52,6 +52,8 @@ Ohjelman kielen voi vaihtaa milloin tahansa kohdassa *{{&View}} → {{Language}}
 *{{Explorer menu}}*. Sen jälkeen voit napsauttaa mitä tahansa kansiota hiiren oikealla ja valita
 *{{Search here with RegexReplace Pro}}*.
 
+**Päivitykset.** Ohjelma kertoo, kun uusi versio ilmestyy: katso [luku 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Pääikkuna
@@ -325,7 +327,7 @@ Raportti sisältää aina kaikki osumat, myös luettelossa näytettävien 300 ri
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Jokainen muutos tulee voimaan heti.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: tiedostot luetaan ensin UTF-8:na; jos se ei onnistu, merkistökoodaus tunnistetaan automaattisesti,
   tai ohjelma kokeilee ensisijaisia koodauksia järjestyksessä. Muuta niitä vain, jos joissakin tiedostoissa näkyy
   vääriä merkkejä.
@@ -333,6 +335,14 @@ Raportti sisältää aina kaikki osumat, myös luettelossa näytettävien 300 ri
 
 **Teemat ja kielet.** *{{&View}} → {{Theme}}* tarjoaa yli 70 vaaleaa ja tummaa teemaa (osoittaminen näyttää
 esikatselun); *{{&View}} → {{Language}}* tarjoaa 47 kieltä. Molemmat voivat seurata Windowsia (*{{Same as Windows}}*).
+
+**Päivitykset.** Käynnistyessään ohjelma kysyy enintään kerran päivässä GitHubilta, mikä Release on uusin; se
+lähettää vain ohjelman nimen ja version, ei henkilötietoja. Jos Release on uudempi, ilmoitus tarjoaa *{{Download}}*
+(avaa Release-sivun selaimessa: mitään ei ladata eikä asenneta automaattisesti), *{{Skip this version}}* (ei enää
+automaattisia ilmoituksia tästä versiosta) ja *{{Later}}*. *{{&Help}} → {{Check for updates…}}* tarkistaa heti ja
+kertoo aina tuloksen. Kohdassa *{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*
+*{{Check for updates at startup}}* ottaa automaattisen tarkistuksen käyttöön tai pois, ja *{{Check now}}* tarkistaa
+heti.
 
 **Siirto toiselle tietokoneelle.** *{{&Tools}} → {{Export settings…}}* tallentaa kaiken (historian, tallennetut haut,
 asetukset) tiedostoon; *{{&Tools}} → {{Import settings…}}* lataa sen toisella tietokoneella.
@@ -401,6 +411,10 @@ haluat hakea niitä kirjaimellisesti, laita niiden eteen `\` (`\.` löytää pis
 kansiossa ovat paljon nopeampia hakuvälimuistin ansiosta.
 
 **Korvasin jotain vahingossa.** Paina **Ctrl+Z** ennen ohjelman sulkemista tai hae tiedostot varmuuskopiokansiosta.
+
+**Uusi versio on ilmestynyt, mutta ohjelma ei kerro siitä.** Tarkista, että *{{Check for updates at startup}}* on
+käytössä (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), tai käytä *{{&Help}} → {{Check for updates…}}*.
+Tarkistus tarvitsee internetyhteyden github.comiin.
 
 **Ongelmasta tai ideasta ilmoittaminen:** avaa [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 GitHubissa.

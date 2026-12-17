@@ -50,6 +50,8 @@ Jazyk programu môžete kedykoľvek zmeniť v *{{&View}} → {{Language}}*.
 **Hľadanie z Prieskumníka (Windows).** V *{{&Tools}} → {{Settings…}} → {{General}}* začiarknite *{{Explorer menu}}*.
 Potom môžete kliknúť pravým tlačidlom na ľubovoľný priečinok a zvoliť *{{Search here with RegexReplace Pro}}*.
 
+**Aktualizácie.** Program vám povie, keď vyjde nová verzia: pozri [kapitola 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Hlavné okno
@@ -320,13 +322,20 @@ Zostava vždy obsahuje všetky zhody, aj tie nad 300 riadkov na súbor zobrazen�
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Každá zmena platí okamžite.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: súbory sa najprv čítajú ako UTF-8; ak to zlyhá, kódovanie sa rozpozná automaticky alebo program
   postupne skúša uprednostňované kódovania. Meňte ich len vtedy, keď niektoré súbory ukazujú nesprávne znaky.
 - **{{History}}**: zoznamy predchádzajúcich zadaní každého poľa.
 
 **Motívy a jazyky.** *{{&View}} → {{Theme}}* ponúka viac ako 70 svetlých a tmavých motívov (prejdenie myšou ukáže
 náhľad); *{{&View}} → {{Language}}* ponúka 47 jazykov. Oboje sa môže riadiť systémom Windows (*{{Same as Windows}}*).
+
+**Aktualizácie.** Pri spustení sa program najviac raz denne opýta GitHubu, ktoré vydanie (Release) je najnovšie;
+posiela len názov a verziu programu, žiadne osobné údaje. Ak je Release novší, správa ponúkne *{{Download}}* (otvorí
+stránku Release v prehliadači: nič sa automaticky nesťahuje ani neinštaluje), *{{Skip this version}}* (pre túto
+verziu už žiadne automatické upozornenia) a *{{Later}}*. *{{&Help}} → {{Check for updates…}}* skontroluje hneď a vždy
+oznámi výsledok. V *{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* zapína alebo vypína
+*{{Check for updates at startup}}* automatickú kontrolu a *{{Check now}}* skontroluje hneď.
 
 **Prechod na iný počítač.** *{{&Tools}} → {{Export settings…}}* uloží všetko (históriu, uložené hľadania, možnosti)
 do súboru; *{{&Tools}} → {{Import settings…}}* ho načíta na druhom počítači.
@@ -394,6 +403,10 @@ hľadať doslova, dajte pred ne `\` (`\.` nájde bodku) alebo vypnite *{{Regex}}
 priečinku sú vďaka vyrovnávacej pamäti hľadania oveľa rýchlejšie.
 
 **Omylom som niečo nahradil.** Stlačte **Ctrl+Z** pred zatvorením programu alebo vezmite súbory z priečinka záloh.
+
+**Vyšla nová verzia, ale program to neoznámil.** Skontrolujte, či je zapnuté *{{Check for updates at startup}}*
+(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), alebo použite *{{&Help}} → {{Check for updates…}}*.
+Kontrola potrebuje prístup na internet k github.com.
 
 **Nahlásenie problému alebo nápadu:** otvorte [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) na
 GitHube.

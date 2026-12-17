@@ -51,6 +51,8 @@ Limba programului se poate schimba oricând din *Vizualizare → Limbă*.
 **Căutare din Explorer (Windows).** În *Instrumente → Setări → General* bifați *Meniul Explorer*. Apoi
 puteți da clic dreapta pe orice folder și alege *Caută aici cu RegexReplace Pro*.
 
+**Actualizări.** Programul vă anunță când apare o versiune nouă: vedeți [capitolul 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Fereastra principală
@@ -325,13 +327,21 @@ listă.
 *Instrumente → Setări* (**Ctrl+,**). Fiecare modificare se aplică imediat.
 
 - **General**: *Editor extern*, *Dosar de rezervă*, *Temă*, *Limbă*, *Cache de căutare*,
-  *Procese de căutare*, *Meniul Explorer*.
+  *Procese de căutare*, *Meniul Explorer*, *Actualizări*.
 - **Codificare**: fișierele sunt citite mai întâi ca UTF-8; dacă nu reușește, codificarea este detectată automat
   sau programul încearcă pe rând codificările preferate. Schimbați-le doar dacă unele fișiere arată caractere greșite.
 - **Istoric**: listele cu valorile anterioare ale fiecărui câmp.
 
 **Teme și limbi.** *Vizualizare → Temă* oferă peste 70 de teme deschise și închise (trecând cu mouse-ul se vede o
 previzualizare); *Vizualizare → Limbă* oferă 47 de limbi. Ambele pot urma Windows (*Ca Windows*).
+
+**Actualizări.** La pornire, cel mult o dată pe zi, programul întreabă GitHub care este cea mai nouă Release;
+trimite doar numele și versiunea programului, nicio dată personală. Dacă Release-ul este mai nou, un mesaj oferă
+*Descarcă* (deschide pagina Release-ului în browser: nimic nu se descarcă și nu se instalează automat),
+*Sari peste această versiune* (fără alte anunțuri automate pentru acea versiune) și *Mai târziu*.
+*Ajutor → Caută actualizări* verifică imediat și spune întotdeauna rezultatul. În
+*Instrumente → Setări → General → Actualizări*, *Caută actualizări la pornire* pornește sau oprește
+verificarea automată, iar *Caută acum* verifică imediat.
 
 **Mutarea pe alt PC.** *Instrumente → Exportă setările* salvează tot (istoric, căutări salvate, opțiuni) într-un
 fișier; *Instrumente → Importă setările* îl încarcă pe celălalt PC.
@@ -402,6 +412,10 @@ același folder sunt mult mai rapide datorită memoriei cache de căutare.
 
 **Am înlocuit ceva din greșeală.** Apăsați **Ctrl+Z** înainte de a închide programul sau luați fișierele din folderul
 de copii de rezervă.
+
+**A apărut o versiune nouă, dar programul nu o anunță.** Verificați dacă *Caută actualizări la pornire* este
+activat (*Instrumente → Setări → General → Actualizări*) sau folosiți *Ajutor → Caută actualizări*.
+Verificarea are nevoie de acces la internet către github.com.
 
 **Raportarea unei probleme sau a unei idei:** deschideți un
 [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) pe GitHub.

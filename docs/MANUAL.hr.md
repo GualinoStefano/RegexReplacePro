@@ -51,6 +51,8 @@ Jezik programa možete promijeniti u bilo kojem trenutku u *Prikaz → Jezik*.
 *Izbornik Explorera*. Zatim možete desnom tipkom kliknuti bilo koju mapu i odabrati
 *Traži ovdje s RegexReplace Pro*.
 
+**Ažuriranja.** Program vam javlja kad izađe nova verzija: pogledajte [poglavlje 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Glavni prozor
@@ -323,13 +325,20 @@ Izvješće uvijek sadrži sva podudaranja, čak i ona iznad 300 redaka po datote
 *Alati → Postavke* (**Ctrl+,**). Svaka promjena vrijedi odmah.
 
 - **Općenito**: *Vanjski uređivač*, *Mapa sigurnosnih kopija*, *Tema*, *Jezik*, *Predmemorija pretraživanja*,
-  *Procesi pretraživanja*, *Izbornik Explorera*.
+  *Procesi pretraživanja*, *Izbornik Explorera*, *Ažuriranja*.
 - **Kodiranje**: datoteke se najprije čitaju kao UTF-8; ako to ne uspije, kodiranje se prepoznaje automatski ili
   program redom isprobava željena kodiranja. Mijenjajte ih samo ako neke datoteke prikazuju pogrešne znakove.
 - **Povijest**: popisi prijašnjih unosa svakog polja.
 
 **Teme i jezici.** *Prikaz → Tema* nudi više od 70 svijetlih i tamnih tema (prelazak mišem prikazuje pregled);
 *Prikaz → Jezik* nudi 47 jezika. Oboje može pratiti Windows (*Kao Windows*).
+
+**Ažuriranja.** Pri pokretanju program najviše jednom dnevno pita GitHub koje je izdanje (Release) najnovije; šalje
+samo naziv i verziju programa, nikakve osobne podatke. Ako je izdanje novije, poruka nudi *Preuzmi* (otvara
+stranicu izdanja u pregledniku: ništa se ne preuzima ni instalira automatski), *Preskoči ovu verziju* (nema više
+automatskih obavijesti za tu verziju) i *Kasnije*. *Pomoć → Provjeri ažuriranja* odmah provjerava i uvijek
+kaže rezultat. U *Alati → Postavke → Općenito → Ažuriranja* *Provjeri ažuriranja pri pokretanju* uključuje
+ili isključuje automatsku provjeru, a *Provjeri sada* odmah provjerava.
 
 **Prelazak na drugo računalo.** *Alati → Izvezi postavke* sprema sve (povijest, spremljena pretraživanja,
 mogućnosti) u datoteku; *Alati → Uvezi postavke* je učitava na drugom računalu.
@@ -398,6 +407,10 @@ pretraživanja u istoj mapi mnogo su brža zahvaljujući priručnoj memoriji pre
 
 **Greškom sam nešto zamijenio.** Pritisnite **Ctrl+Z** prije zatvaranja programa ili uzmite datoteke iz mape za
 sigurnosne kopije.
+
+**Izašla je nova verzija, ali program to ne javlja.** Provjerite je li uključeno *Provjeri ažuriranja pri pokretanju*
+(*Alati → Postavke → Općenito → Ažuriranja*) ili upotrijebite *Pomoć → Provjeri ažuriranja*.
+Za provjeru je potreban pristup internetu prema github.com.
 
 **Prijava problema ili ideje:** otvorite [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) na GitHubu.
 

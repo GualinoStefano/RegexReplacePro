@@ -51,6 +51,8 @@ Bahasa program boleh ditukar pada bila-bila masa dalam *Paparan → Bahasa*.
 *Menu Explorer*. Selepas itu anda boleh klik kanan pada mana-mana folder dan memilih
 *Cari di sini dengan RegexReplace Pro*.
 
+**Kemas kini.** Program memberitahu anda apabila versi baharu keluar: lihat [bab 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Tetingkap utama
@@ -326,13 +328,21 @@ Laporan sentiasa mengandungi semua padanan, termasuk yang melebihi 300 baris set
 *Alat → Tetapan* (**Ctrl+,**). Setiap perubahan berkuat kuasa serta-merta.
 
 - **Umum**: *Editor luaran*, *Folder sandaran*, *Tema*, *Bahasa*, *Cache carian*,
-  *Proses carian*, *Menu Explorer*.
+  *Proses carian*, *Menu Explorer*, *Kemas kini*.
 - **Pengekodan**: fail dibaca dahulu sebagai UTF-8; jika gagal, pengekodan dikesan secara automatik, atau program
   mencuba pengekodan pilihan mengikut urutan. Ubahnya hanya jika sesetengah fail memaparkan aksara yang salah.
 - **Sejarah**: senarai entri terdahulu bagi setiap medan.
 
 **Tema dan bahasa.** *Paparan → Tema* menawarkan lebih 70 tema cerah dan gelap (menuding memaparkan pratonton);
 *Paparan → Bahasa* menawarkan 47 bahasa. Kedua-duanya boleh mengikut Windows (*Sama seperti Windows*).
+
+**Kemas kini.** Semasa bermula, paling banyak sekali sehari, program bertanya kepada GitHub Release mana yang
+terkini; ia hanya menghantar nama dan versi program, tiada data peribadi. Jika Release lebih baharu, satu mesej
+menawarkan *Muat turun* (membuka halaman Release dalam pelayar: tiada apa-apa dimuat turun atau dipasang secara
+automatik), *Langkau versi ini* (tiada lagi notis automatik untuk versi itu) dan *Kemudian*.
+*Bantuan → Semak kemas kini* menyemak serta-merta dan sentiasa memberitahu keputusannya. Dalam
+*Alat → Tetapan → Umum → Kemas kini*, *Semak kemas kini semasa permulaan* menghidupkan atau
+mematikan semakan automatik, dan *Semak sekarang* menyemak serta-merta.
 
 **Berpindah ke PC lain.** *Alat → Eksport tetapan* menyimpan semuanya (sejarah, carian tersimpan, pilihan)
 ke dalam satu fail; *Alat → Import tetapan* memuatkannya pada PC lain.
@@ -402,6 +412,10 @@ yang sama jauh lebih pantas berkat cache carian.
 
 **Saya tersilap menggantikan sesuatu.** Tekan **Ctrl+Z** sebelum menutup program, atau ambil fail daripada folder
 sandaran.
+
+**Versi baharu sudah keluar tetapi program tidak memberitahu.** Pastikan *Semak kemas kini semasa permulaan* hidup
+(*Alat → Tetapan → Umum → Kemas kini*), atau gunakan *Bantuan → Semak kemas kini*. Semakan
+memerlukan akses internet ke github.com.
 
 **Melaporkan masalah atau idea:** buka [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) di GitHub.
 

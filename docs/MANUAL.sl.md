@@ -49,6 +49,8 @@ Jezik programa lahko kadarkoli spremenite v *Pogled → Jezik*.
 **Iskanje iz Raziskovalca (Windows).** V *Orodja → Nastavitve → Splošno* označite *Meni Raziskovalca*.
 Nato lahko z desno tipko kliknete katerokoli mapo in izberete *Išči tukaj z RegexReplace Pro*.
 
+**Posodobitve.** Program vas obvesti, ko izide nova različica: glejte [poglavje 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Glavno okno
@@ -320,13 +322,20 @@ Poročilo vedno vsebuje vse zadetke, tudi tiste nad 300 vrsticami na datoteko, p
 *Orodja → Nastavitve* (**Ctrl+,**). Vsaka sprememba velja takoj.
 
 - **Splošno**: *Zunanji urejevalnik*, *Mapa za varnostne kopije*, *Tema*, *Jezik*, *Predpomnilnik iskanja*,
-  *Iskalni procesi*, *Meni Raziskovalca*.
+  *Iskalni procesi*, *Meni Raziskovalca*, *Posodobitve*.
 - **Kodiranje**: datoteke se najprej berejo kot UTF-8; če to ne uspe, se kodiranje prepozna samodejno ali pa
   program po vrsti preizkusi prednostna kodiranja. Spremenite jih samo, če nekatere datoteke kažejo napačne znake.
 - **Zgodovina**: seznami prejšnjih vnosov vsakega polja.
 
 **Teme in jeziki.** *Pogled → Tema* ponuja več kot 70 svetlih in temnih tem (premik miške prikaže predogled);
 *Pogled → Jezik* ponuja 47 jezikov. Oboje lahko sledi sistemu Windows (*Enako kot Windows*).
+
+**Posodobitve.** Ob zagonu program največ enkrat na dan vpraša GitHub, katera izdaja (Release) je najnovejša;
+pošlje samo ime in različico programa, nobenih osebnih podatkov. Če je izdaja novejša, sporočilo ponudi
+*Prenesi* (odpre stran izdaje v brskalniku: nič se ne prenese ali namesti samodejno), *Preskoči to različico*
+(nič več samodejnih obvestil za to različico) in *Pozneje*. *Pomoč → Preveri posodobitve* takoj preveri in
+vedno pove rezultat. V *Orodja → Nastavitve → Splošno → Posodobitve* *Ob zagonu preveri posodobitve*
+vklopi ali izklopi samodejno preverjanje, *Preveri zdaj* pa takoj preveri.
 
 **Prenos na drug računalnik.** *Orodja → Izvozi nastavitve* shrani vse (zgodovino, shranjena iskanja,
 možnosti) v datoteko; *Orodja → Uvozi nastavitve* jo naloži na drugem računalniku.
@@ -395,6 +404,10 @@ isti mapi so zaradi predpomnilnika iskanja veliko hitrejša.
 
 **Pomotoma sem nekaj zamenjal.** Pritisnite **Ctrl+Z**, preden zaprete program, ali vzemite datoteke iz mape za
 varnostne kopije.
+
+**Izšla je nova različica, a program tega ne pove.** Preverite, ali je *Ob zagonu preveri posodobitve* vklopljeno
+(*Orodja → Nastavitve → Splošno → Posodobitve*), ali uporabite *Pomoč → Preveri posodobitve*.
+Preverjanje potrebuje dostop do interneta in github.com.
 
 **Prijava težave ali zamisli:** odprite [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) na GitHubu.
 

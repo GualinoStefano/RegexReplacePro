@@ -49,6 +49,8 @@ Programmets sprog kan til enhver tid ændres i *{{&View}} → {{Language}}*.
 **Søg fra Stifinder (Windows).** Sæt flueben ved *{{Explorer menu}}* i *{{&Tools}} → {{Settings…}} → {{General}}*.
 Derefter kan du højreklikke på en hvilken som helst mappe og vælge *{{Search here with RegexReplace Pro}}*.
 
+**Opdateringer.** Programmet giver besked, når der kommer en ny version: se [kapitel 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Hovedvinduet
@@ -318,13 +320,20 @@ Rapporten indeholder altid alle fund, også dem ud over de 300 linjer pr. fil, s
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Hver ændring gælder med det samme.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: filer læses først som UTF-8; hvis det mislykkes, genkendes tegnsættet automatisk, eller
   programmet prøver de foretrukne tegnsæt i rækkefølge. Ændr dem kun, hvis nogle filer viser forkerte tegn.
 - **{{History}}**: listerne med tidligere indtastninger i hvert felt.
 
 **Temaer og sprog.** *{{&View}} → {{Theme}}* tilbyder over 70 lyse og mørke temaer (når du holder musen over, vises
 en forhåndsvisning); *{{&View}} → {{Language}}* tilbyder 47 sprog. Begge kan følge Windows (*{{Same as Windows}}*).
+
+**Opdateringer.** Ved start spørger programmet højst én gang om dagen GitHub, hvilken Release der er den nyeste;
+det sender kun programmets navn og version, ingen personlige data. Hvis Release er nyere, tilbyder en meddelelse
+*{{Download}}* (åbner Release-siden i browseren: intet hentes eller installeres automatisk), *{{Skip this version}}*
+(ikke flere automatiske beskeder for den version) og *{{Later}}*. *{{&Help}} → {{Check for updates…}}* tjekker med det
+samme og fortæller altid resultatet. I *{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* slår
+*{{Check for updates at startup}}* det automatiske tjek til eller fra, og *{{Check now}}* tjekker med det samme.
 
 **Flytning til en anden pc.** *{{&Tools}} → {{Export settings…}}* gemmer alt (historik, gemte søgninger,
 indstillinger) i en fil; *{{&Tools}} → {{Import settings…}}* indlæser den på den anden pc.
@@ -394,6 +403,10 @@ søgninger i samme mappe er meget hurtigere takket være søgecachen.
 
 **Jeg erstattede noget ved en fejl.** Tryk på **Ctrl+Z**, før du lukker programmet, eller hent filerne fra mappen
 med sikkerhedskopier.
+
+**Der er kommet en ny version, men programmet siger det ikke.** Kontroller, at *{{Check for updates at startup}}*
+er slået til (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), eller brug
+*{{&Help}} → {{Check for updates…}}*. Tjekket kræver internetadgang til github.com.
 
 **Rapportér et problem eller en idé:** åbn et [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) på
 GitHub.

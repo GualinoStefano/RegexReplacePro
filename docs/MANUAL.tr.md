@@ -51,6 +51,8 @@ Programın dili istediğiniz zaman *Görünüm → Dil* menüsünden değiştiri
 seçeneğini işaretleyin. Ardından herhangi bir klasöre sağ tıklayıp *RegexReplace Pro ile burada ara*
 seçeneğini seçebilirsiniz.
 
+**Güncellemeler.** Yeni bir sürüm çıktığında program size haber verir: bkz. [Bölüm 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Ana pencere
@@ -323,13 +325,21 @@ Rapor her zaman tüm eşleşmeleri içerir; listede dosya başına gösterilen 3
 *Araçlar → Ayarlar* (**Ctrl+,**). Her değişiklik hemen uygulanır.
 
 - **Genel**: *Harici düzenleyici*, *Yedek klasörü*, *Tema*, *Dil*, *Arama önbelleği*,
-  *Arama işlemleri*, *Gezgin menüsü*.
+  *Arama işlemleri*, *Gezgin menüsü*, *Güncellemeler*.
 - **Kodlama**: dosyalar önce UTF-8 olarak okunur; bu başarısız olursa kodlama otomatik algılanır veya program
   tercih edilen kodlamaları sırayla dener. Bunları yalnızca bazı dosyalar yanlış karakterler gösteriyorsa değiştirin.
 - **Geçmiş**: her alanın önceki değer listeleri.
 
 **Temalar ve diller.** *Görünüm → Tema* 70'ten fazla açık ve koyu tema sunar (üzerine gelince önizleme
 gösterir); *Görünüm → Dil* 47 dil sunar. İkisi de Windows'u izleyebilir (*Windows ile aynı*).
+
+**Güncellemeler.** Program açılışta, günde en fazla bir kez, GitHub'a en yeni Release'in hangisi olduğunu sorar;
+yalnızca programın adını ve sürümünü gönderir, kişisel veri göndermez. Release daha yeniyse bir mesaj
+*İndir* (Release sayfasını tarayıcıda açar: hiçbir şey otomatik olarak indirilmez veya kurulmaz),
+*Bu sürümü atla* (o sürüm için artık otomatik bildirim yok) ve *Daha sonra* seçeneklerini sunar.
+*Yardım → Güncellemeleri denetle* hemen denetler ve sonucu her zaman söyler.
+*Araçlar → Ayarlar → Genel → Güncellemeler* içinde *Başlangıçta güncellemeleri denetle* otomatik denetimi
+açar veya kapatır, *Şimdi denetle* ise hemen denetler.
 
 **Başka bir bilgisayara taşıma.** *Araçlar → Ayarları dışa aktar* her şeyi (geçmiş, kayıtlı aramalar, seçenekler)
 bir dosyaya kaydeder; *Araçlar → Ayarları içe aktar* onu diğer bilgisayara yükler.
@@ -400,6 +410,10 @@ aramalar, arama önbelleği sayesinde çok daha hızlıdır.
 
 **Yanlışlıkla bir şey değiştirdim.** Programı kapatmadan önce **Ctrl+Z** tuşlarına basın veya dosyaları yedek
 klasöründen geri alın.
+
+**Yeni bir sürüm çıktı ama program bunu söylemiyor.** *Başlangıçta güncellemeleri denetle* seçeneğinin açık olduğunu
+denetleyin (*Araçlar → Ayarlar → Genel → Güncellemeler*) veya *Yardım → Güncellemeleri denetle*
+kullanın. Denetim için github.com'a internet erişimi gerekir.
 
 **Bir sorun veya fikir bildirmek:** GitHub'da bir [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 açın.

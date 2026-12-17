@@ -52,6 +52,8 @@ La langue du programme se change à tout moment dans *Affichage → Langue*.
 *Menu de l'Explorateur*. Vous pourrez ensuite faire un clic droit sur n'importe quel dossier et choisir
 *Chercher ici avec RegexReplace Pro*.
 
+**Mises à jour.** Le programme vous prévient quand une nouvelle version sort : voir le [chapitre 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. La fenêtre principale
@@ -331,7 +333,7 @@ Le rapport contient toujours toutes les occurrences, même au-delà des 300 lign
 *Outils → Paramètres* (**Ctrl+,**). Chaque modification s'applique immédiatement.
 
 - **Général** : *Éditeur externe*, *Dossier de sauvegarde*, *Thème*, *Langue*, *Cache de recherche*,
-  *Processus de recherche*, *Menu de l'Explorateur*.
+  *Processus de recherche*, *Menu de l'Explorateur*, *Mises à jour*.
 - **Encodage** : les fichiers sont d'abord lus en UTF-8 ; en cas d'échec, l'encodage est détecté
   automatiquement, ou le programme essaie dans l'ordre les encodages préférés. Ne les changez que si certains
   fichiers affichent des caractères erronés.
@@ -339,6 +341,14 @@ Le rapport contient toujours toutes les occurrences, même au-delà des 300 lign
 
 **Thèmes et langues.** *Affichage → Thème* propose plus de 70 thèmes clairs et sombres (le survol en donne un
 aperçu) ; *Affichage → Langue* propose 47 langues. Les deux peuvent suivre Windows (*Comme Windows*).
+
+**Mises à jour.** Au démarrage, au plus une fois par jour, le programme demande à GitHub quelle est la dernière
+Release ; il n'envoie que le nom et la version du programme, aucune donnée personnelle. Si la Release est plus
+récente, un message propose *Télécharger* (ouvre la page de la Release dans le navigateur : rien n'est téléchargé ni
+installé automatiquement), *Ignorer cette version* (plus d'avis automatiques pour cette version) et *Plus tard*.
+*Aide → Rechercher des mises à jour* vérifie tout de suite et indique toujours le résultat. Dans
+*Outils → Paramètres → Général → Mises à jour*, *Rechercher les mises à jour au démarrage* active ou désactive la
+vérification automatique, et *Rechercher maintenant* vérifie tout de suite.
 
 **Passer à un autre PC.** *Outils → Exporter les paramètres* enregistre tout (historique, recherches enregistrées,
 options) dans un fichier ; *Outils → Importer les paramètres* le charge sur l'autre PC.
@@ -410,6 +420,10 @@ recherches suivantes dans le même dossier sont bien plus rapides grâce au cach
 
 **J'ai remplacé quelque chose par erreur.** Appuyez sur **Ctrl+Z** avant de fermer le programme, ou reprenez les
 fichiers dans le dossier de sauvegarde.
+
+**Une nouvelle version est sortie mais le programme ne le dit pas.** Vérifiez que
+*Rechercher les mises à jour au démarrage* est activé (*Outils → Paramètres → Général → Mises à jour*), ou utilisez
+*Aide → Rechercher des mises à jour*. La vérification a besoin d'un accès à internet vers github.com.
 
 **Signaler un problème ou une idée :** ouvrez une [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 sur GitHub.

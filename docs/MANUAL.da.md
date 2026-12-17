@@ -49,6 +49,8 @@ Programmets sprog kan til enhver tid ændres i *Vis → Sprog*.
 **Søg fra Stifinder (Windows).** Sæt flueben ved *Stifinder-menu* i *Værktøjer → Indstillinger → Generelt*.
 Derefter kan du højreklikke på en hvilken som helst mappe og vælge *Søg her med RegexReplace Pro*.
 
+**Opdateringer.** Programmet giver besked, når der kommer en ny version: se [kapitel 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Hovedvinduet
@@ -318,13 +320,20 @@ Rapporten indeholder altid alle fund, også dem ud over de 300 linjer pr. fil, s
 *Værktøjer → Indstillinger* (**Ctrl+,**). Hver ændring gælder med det samme.
 
 - **Generelt**: *Ekstern editor*, *Backupmappe*, *Tema*, *Sprog*, *Søgecache*,
-  *Søgeprocesser*, *Stifinder-menu*.
+  *Søgeprocesser*, *Stifinder-menu*, *Opdateringer*.
 - **Tegnkodning**: filer læses først som UTF-8; hvis det mislykkes, genkendes tegnsættet automatisk, eller
   programmet prøver de foretrukne tegnsæt i rækkefølge. Ændr dem kun, hvis nogle filer viser forkerte tegn.
 - **Historik**: listerne med tidligere indtastninger i hvert felt.
 
 **Temaer og sprog.** *Vis → Tema* tilbyder over 70 lyse og mørke temaer (når du holder musen over, vises
 en forhåndsvisning); *Vis → Sprog* tilbyder 47 sprog. Begge kan følge Windows (*Samme som Windows*).
+
+**Opdateringer.** Ved start spørger programmet højst én gang om dagen GitHub, hvilken Release der er den nyeste;
+det sender kun programmets navn og version, ingen personlige data. Hvis Release er nyere, tilbyder en meddelelse
+*Hent* (åbner Release-siden i browseren: intet hentes eller installeres automatisk), *Spring denne version over*
+(ikke flere automatiske beskeder for den version) og *Senere*. *Hjælp → Søg efter opdateringer* tjekker med det
+samme og fortæller altid resultatet. I *Værktøjer → Indstillinger → Generelt → Opdateringer* slår
+*Søg efter opdateringer ved start* det automatiske tjek til eller fra, og *Søg nu* tjekker med det samme.
 
 **Flytning til en anden pc.** *Værktøjer → Eksportér indstillinger* gemmer alt (historik, gemte søgninger,
 indstillinger) i en fil; *Værktøjer → Importér indstillinger* indlæser den på den anden pc.
@@ -394,6 +403,10 @@ søgninger i samme mappe er meget hurtigere takket være søgecachen.
 
 **Jeg erstattede noget ved en fejl.** Tryk på **Ctrl+Z**, før du lukker programmet, eller hent filerne fra mappen
 med sikkerhedskopier.
+
+**Der er kommet en ny version, men programmet siger det ikke.** Kontroller, at *Søg efter opdateringer ved start*
+er slået til (*Værktøjer → Indstillinger → Generelt → Opdateringer*), eller brug
+*Hjælp → Søg efter opdateringer*. Tjekket kræver internetadgang til github.com.
 
 **Rapportér et problem eller en idé:** åbn et [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) på
 GitHub.

@@ -51,6 +51,8 @@ Język programu można zmienić w dowolnej chwili w *Widok → Język*.
 *Menu Eksploratora*. Potem możesz kliknąć prawym przyciskiem dowolny folder i wybrać
 *Szukaj tutaj w RegexReplace Pro*.
 
+**Aktualizacje.** Program informuje, gdy pojawi się nowa wersja: zobacz [rozdział 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Okno główne
@@ -322,7 +324,7 @@ Raport zawsze zawiera wszystkie trafienia, także te ponad 300 wierszy na plik p
 *Narzędzia → Ustawienia* (**Ctrl+,**). Każda zmiana działa od razu.
 
 - **Ogólne**: *Zewnętrzny edytor*, *Folder kopii zapasowych*, *Motyw*, *Język*, *Pamięć podręczna wyszukiwania*,
-  *Procesy wyszukiwania*, *Menu Eksploratora*.
+  *Procesy wyszukiwania*, *Menu Eksploratora*, *Aktualizacje*.
 - **Kodowanie**: pliki są najpierw czytane jako UTF-8; jeśli to się nie uda, kodowanie jest wykrywane
   automatycznie albo program próbuje po kolei preferowanych kodowań. Zmieniaj je tylko wtedy, gdy niektóre pliki
   pokazują błędne znaki.
@@ -330,6 +332,14 @@ Raport zawsze zawiera wszystkie trafienia, także te ponad 300 wierszy na plik p
 
 **Motywy i języki.** *Widok → Motyw* oferuje ponad 70 jasnych i ciemnych motywów (najechanie pokazuje
 podgląd); *Widok → Język* oferuje 47 języków. Oba mogą podążać za systemem Windows (*Jak w Windows*).
+
+**Aktualizacje.** Przy uruchomieniu, najwyżej raz dziennie, program pyta GitHub, które wydanie (Release) jest
+najnowsze; wysyła tylko nazwę i wersję programu, żadnych danych osobowych. Jeśli Release jest nowszy, komunikat
+proponuje *Pobierz* (otwiera stronę Release w przeglądarce: nic nie jest pobierane ani instalowane
+automatycznie), *Pomiń tę wersję* (koniec automatycznych powiadomień o tej wersji) i *Później*.
+*Pomoc → Sprawdź aktualizacje* sprawdza od razu i zawsze podaje wynik. W
+*Narzędzia → Ustawienia → Ogólne → Aktualizacje* opcja *Sprawdzaj aktualizacje przy uruchomieniu* włącza lub wyłącza
+automatyczne sprawdzanie, a *Sprawdź teraz* sprawdza od razu.
 
 **Przeniesienie na inny komputer.** *Narzędzia → Eksportuj ustawienia* zapisuje wszystko (historię, zapisane
 wyszukiwania, opcje) w pliku; *Narzędzia → Importuj ustawienia* wczytuje go na drugim komputerze.
@@ -399,6 +409,10 @@ wyszukiwania w tym samym folderze są dużo szybsze dzięki pamięci podręcznej
 
 **Przez pomyłkę coś zamieniłem.** Naciśnij **Ctrl+Z** przed zamknięciem programu albo weź pliki z folderu kopii
 zapasowych.
+
+**Wyszła nowa wersja, ale program o tym nie mówi.** Sprawdź, czy *Sprawdzaj aktualizacje przy uruchomieniu* jest włączone
+(*Narzędzia → Ustawienia → Ogólne → Aktualizacje*), albo użyj *Pomoc → Sprawdź aktualizacje*.
+Sprawdzanie wymaga dostępu do internetu i github.com.
 
 **Zgłoszenie problemu lub pomysłu:** otwórz [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) na
 GitHubie.

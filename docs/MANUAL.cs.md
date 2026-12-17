@@ -52,6 +52,8 @@ Jazyk programu lze kdykoli změnit v *Zobrazit → Jazyk*.
 *Nabídka Průzkumníka*. Pak můžete kliknout pravým tlačítkem na libovolnou složku a zvolit
 *Hledat zde pomocí RegexReplace Pro*.
 
+**Aktualizace.** Program vám řekne, když vyjde nová verze: viz [kapitola 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Hlavní okno
@@ -321,13 +323,20 @@ Sestava vždy obsahuje všechny shody, i ty nad 300 řádků na soubor zobrazen�
 *Nástroje → Nastavení* (**Ctrl+,**). Každá změna platí okamžitě.
 
 - **Obecné**: *Externí editor*, *Složka záloh*, *Motiv*, *Jazyk*, *Mezipaměť hledání*,
-  *Procesy hledání*, *Nabídka Průzkumníka*.
+  *Procesy hledání*, *Nabídka Průzkumníka*, *Aktualizace*.
 - **Kódování**: soubory se nejprve čtou jako UTF-8; pokud to selže, kódování se rozpozná automaticky, nebo
   program postupně zkouší upřednostňovaná kódování. Měňte je jen tehdy, když některé soubory ukazují špatné znaky.
 - **Historie**: seznamy dřívějších zadání každého pole.
 
 **Motivy a jazyky.** *Zobrazit → Motiv* nabízí přes 70 světlých a tmavých motivů (najetí myší ukáže náhled);
 *Zobrazit → Jazyk* nabízí 47 jazyků. Obojí se může řídit systémem Windows (*Stejný jako Windows*).
+
+**Aktualizace.** Při spuštění se program nejvýše jednou denně zeptá GitHubu, které vydání (Release) je nejnovější;
+posílá jen název a verzi programu, žádné osobní údaje. Je-li Release novější, zpráva nabídne *Stáhnout* (otevře
+stránku Release v prohlížeči: nic se automaticky nestahuje ani neinstaluje), *Přeskočit tuto verzi* (pro tuto verzi
+už žádná automatická upozornění) a *Později*. *Nápověda → Zkontrolovat aktualizace* zkontroluje hned a vždy oznámí
+výsledek. V *Nástroje → Nastavení → Obecné → Aktualizace* zapíná nebo vypíná
+*Kontrolovat aktualizace při spuštění* automatickou kontrolu a *Zkontrolovat nyní* zkontroluje hned.
 
 **Přechod na jiný počítač.** *Nástroje → Exportovat nastavení* uloží vše (historii, uložená hledání, možnosti) do
 souboru; *Nástroje → Importovat nastavení* ho načte na druhém počítači.
@@ -395,6 +404,10 @@ hledat doslova, dejte před ně `\` (`\.` najde tečku) nebo vypněte *Regex*.
 jsou díky mezipaměti hledání mnohem rychlejší.
 
 **Omylem jsem něco nahradil.** Stiskněte **Ctrl+Z** před zavřením programu, nebo vezměte soubory ze složky záloh.
+
+**Vyšla nová verze, ale program to neoznámil.** Zkontrolujte, zda je zapnuto *Kontrolovat aktualizace při spuštění*
+(*Nástroje → Nastavení → Obecné → Aktualizace*), nebo použijte *Nápověda → Zkontrolovat aktualizace*.
+Kontrola potřebuje přístup k internetu na github.com.
 
 **Nahlášení problému nebo nápadu:** otevřete [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) na
 GitHubu.

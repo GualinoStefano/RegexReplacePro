@@ -50,6 +50,8 @@ Bahasa program dapat diubah kapan saja di *Tampilan → Bahasa*.
 **Mencari dari File Explorer (Windows).** Di *Alat → Pengaturan → Umum* centang *Menu Explorer*.
 Setelah itu Anda dapat mengklik kanan folder mana pun dan memilih *Cari di sini dengan RegexReplace Pro*.
 
+**Pembaruan.** Program memberi tahu Anda saat versi baru keluar: lihat [bab 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Jendela utama
@@ -325,7 +327,7 @@ Laporan selalu berisi semua kecocokan, termasuk yang melebihi 300 baris per berk
 *Alat → Pengaturan* (**Ctrl+,**). Setiap perubahan langsung berlaku.
 
 - **Umum**: *Editor eksternal*, *Folder cadangan*, *Tema*, *Bahasa*, *Cache pencarian*,
-  *Proses pencarian*, *Menu Explorer*.
+  *Proses pencarian*, *Menu Explorer*, *Pembaruan*.
 - **Pengodean**: berkas dibaca dulu sebagai UTF-8; jika gagal, pengodean dideteksi otomatis, atau program mencoba
   pengodean pilihan secara berurutan. Ubah hanya jika beberapa berkas menampilkan karakter yang salah.
 - **Riwayat**: daftar entri sebelumnya untuk setiap kolom.
@@ -333,6 +335,14 @@ Laporan selalu berisi semua kecocokan, termasuk yang melebihi 300 baris per berk
 **Tema dan bahasa.** *Tampilan → Tema* menyediakan lebih dari 70 tema terang dan gelap (mengarahkan kursor
 menampilkan pratinjau); *Tampilan → Bahasa* menyediakan 47 bahasa. Keduanya dapat mengikuti Windows
 (*Sama seperti Windows*).
+
+**Pembaruan.** Saat dimulai, paling banyak sekali sehari, program bertanya ke GitHub Release mana yang terbaru;
+program hanya mengirim nama dan versi program, tanpa data pribadi. Jika Release lebih baru, sebuah pesan menawarkan
+*Unduh* (membuka halaman Release di browser: tidak ada yang diunduh atau dipasang otomatis),
+*Lewati versi ini* (tidak ada lagi pemberitahuan otomatis untuk versi itu), dan *Nanti*.
+*Bantuan → Periksa pembaruan* langsung memeriksa dan selalu memberi tahu hasilnya. Di
+*Alat → Pengaturan → Umum → Pembaruan*, *Periksa pembaruan saat mulai* menyalakan atau mematikan
+pemeriksaan otomatis, dan *Periksa sekarang* langsung memeriksa.
 
 **Pindah ke PC lain.** *Alat → Ekspor pengaturan* menyimpan semuanya (riwayat, pencarian tersimpan, opsi) ke
 satu berkas; *Alat → Impor pengaturan* memuatnya di PC lain.
@@ -401,6 +411,10 @@ yang sama jauh lebih cepat berkat cache pencarian.
 
 **Saya tidak sengaja mengganti sesuatu.** Tekan **Ctrl+Z** sebelum menutup program, atau ambil berkas dari folder
 cadangan.
+
+**Versi baru sudah keluar tetapi program tidak memberi tahu.** Pastikan *Periksa pembaruan saat mulai* menyala
+(*Alat → Pengaturan → Umum → Pembaruan*), atau gunakan *Bantuan → Periksa pembaruan*.
+Pemeriksaan memerlukan akses internet ke github.com.
 
 **Melaporkan masalah atau ide:** buka [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) di GitHub.
 

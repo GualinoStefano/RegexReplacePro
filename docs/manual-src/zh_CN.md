@@ -43,6 +43,8 @@
 
 **从文件资源管理器搜索（Windows）。** 在 *{{&Tools}} → {{Settings…}} → {{General}}* 中勾选 *{{Explorer menu}}*。之后可以右键单击任意文件夹并选择 *{{Search here with RegexReplace Pro}}*。
 
+**更新。** 有新版本发布时，程序会通知您：请参阅[第 14 章](#s14)。
+
 <a name="s2"></a>
 
 ## 2. 主窗口
@@ -277,11 +279,17 @@
 
 *{{&Tools}} → {{Settings…}}*（**Ctrl+,**）。每项更改都会立即生效。
 
-- **{{General}}**：*{{External editor}}*、*{{Backup folder}}*、*{{Theme}}*、*{{Language}}*、*{{Search cache}}*、*{{Search processes}}*、*{{Explorer menu}}*。
+- **{{General}}**：*{{External editor}}*、*{{Backup folder}}*、*{{Theme}}*、*{{Language}}*、*{{Search cache}}*、*{{Search processes}}*、*{{Explorer menu}}*、*{{Updates}}*。
 - **{{Encoding}}**：文件首先按 UTF-8 读取；如果失败，则自动检测编码，或依次尝试首选编码。只有当某些文件显示乱码时才需要修改。
 - **{{History}}**：各输入框以前输入内容的列表。
 
 **主题与语言。** *{{&View}} → {{Theme}}* 提供 70 多种浅色和深色主题（鼠标悬停时显示预览）；*{{&View}} → {{Language}}* 提供 47 种语言。两者都可以跟随 Windows（*{{Same as Windows}}*）。
+
+**更新。** 启动时，程序每天最多一次向 GitHub 询问最新的 Release 是哪个；它只发送程序名称和版本，不发送任何个人
+数据。如果该 Release 更新，会弹出一条消息，提供 *{{Download}}*（在浏览器中打开 Release 页面：不会自动下载或安装
+任何东西）、*{{Skip this version}}*（不再自动提醒该版本）和 *{{Later}}*。*{{&Help}} → {{Check for updates…}}*
+会立即检查并始终告诉您结果。在 *{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* 中，
+*{{Check for updates at startup}}* 用于开启或关闭自动检查，*{{Check now}}* 立即检查。
 
 **迁移到另一台电脑。** *{{&Tools}} → {{Export settings…}}* 将所有内容（历史记录、已保存的搜索、选项）保存到一个文件；*{{&Tools}} → {{Import settings…}}* 在另一台电脑上载入它。
 
@@ -341,6 +349,10 @@
 **第一次搜索很慢。** 通常是杀毒软件在每次打开文件时进行检查。在同一文件夹中再次搜索时，借助搜索缓存会快得多。
 
 **我误替换了内容。** 在关闭程序之前按 **Ctrl+Z**，或从备份文件夹中取回文件。
+
+**新版本已发布，但程序没有提示。** 请确认 *{{Check for updates at startup}}* 已开启
+（*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*），或使用 *{{&Help}} → {{Check for updates…}}*。
+检查需要能通过互联网访问 github.com。
 
 **报告问题或提出想法：** 在 GitHub 上创建一个 [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)。
 

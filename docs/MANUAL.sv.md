@@ -49,6 +49,8 @@ Programmets språk kan ändras när som helst i *Visa → Språk*.
 **Sök från Utforskaren (Windows).** Markera *Utforskarens meny* i *Verktyg → Inställningar → Allmänt*. Sedan
 kan du högerklicka på vilken mapp som helst och välja *Sök här med RegexReplace Pro*.
 
+**Uppdateringar.** Programmet säger till när en ny version finns: se [kapitel 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Huvudfönstret
@@ -317,13 +319,21 @@ Rapporten innehåller alltid alla träffar, även de utöver de 300 rader per fi
 *Verktyg → Inställningar* (**Ctrl+,**). Varje ändring gäller direkt.
 
 - **Allmänt**: *Extern redigerare*, *Mapp för säkerhetskopior*, *Tema*, *Språk*, *Sökcache*,
-  *Sökprocesser*, *Utforskarens meny*.
+  *Sökprocesser*, *Utforskarens meny*, *Uppdateringar*.
 - **Kodning**: filer läses först som UTF-8; om det misslyckas identifieras teckenkodningen automatiskt, eller så
   provar programmet de föredragna kodningarna i tur och ordning. Ändra dem bara om vissa filer visar fel tecken.
 - **Historik**: listorna med tidigare inmatningar i varje fält.
 
 **Teman och språk.** *Visa → Tema* erbjuder mer än 70 ljusa och mörka teman (hovring visar en
 förhandsvisning); *Visa → Språk* erbjuder 47 språk. Båda kan följa Windows (*Samma som Windows*).
+
+**Uppdateringar.** Vid start frågar programmet högst en gång om dagen GitHub vilken Release som är den senaste; det
+skickar bara programmets namn och version, inga personuppgifter. Om Release är nyare erbjuder ett meddelande
+*Ladda ned* (öppnar Release-sidan i webbläsaren: ingenting laddas ner eller installeras automatiskt),
+*Hoppa över den här versionen* (inga fler automatiska meddelanden för den versionen) och *Senare*.
+*Hjälp → Sök efter uppdateringar* kontrollerar direkt och berättar alltid resultatet. I
+*Verktyg → Inställningar → Allmänt → Uppdateringar* slår *Sök efter uppdateringar vid start* på eller av den
+automatiska kontrollen, och *Sök nu* kontrollerar direkt.
 
 **Flytta till en annan dator.** *Verktyg → Exportera inställningar* sparar allt (historik, sparade sökningar,
 alternativ) i en fil; *Verktyg → Importera inställningar* läser in den på den andra datorn.
@@ -393,6 +403,10 @@ samma mapp går mycket snabbare tack vare sökcachen.
 
 **Jag ersatte något av misstag.** Tryck på **Ctrl+Z** innan du stänger programmet, eller hämta filerna från
 säkerhetskopiemappen.
+
+**En ny version finns men programmet säger inget.** Kontrollera att *Sök efter uppdateringar vid start* är på
+(*Verktyg → Inställningar → Allmänt → Uppdateringar*), eller använd *Hjälp → Sök efter uppdateringar*.
+Kontrollen behöver internetåtkomst till github.com.
 
 **Rapportera ett problem eller en idé:** öppna ett [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 på GitHub.

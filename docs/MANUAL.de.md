@@ -51,6 +51,8 @@ Die Sprache des Programms lässt sich jederzeit unter *Ansicht → Sprache* änd
 *Explorer-Menü* anhaken. Danach kannst du jeden Ordner mit der rechten Maustaste anklicken und
 *Hier mit RegexReplace Pro suchen* wählen.
 
+**Updates.** Das Programm sagt Ihnen, wenn eine neue Version erscheint: siehe [Kapitel 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Das Hauptfenster
@@ -330,7 +332,7 @@ Der Bericht enthält immer alle Treffer, auch die über die 300 Zeilen pro Datei
 *Extras → Einstellungen* (**Strg+,**). Jede Änderung gilt sofort.
 
 - **Allgemein**: *Externer Editor*, *Sicherungsordner*, *Design*, *Sprache*, *Suchcache*,
-  *Suchprozesse*, *Explorer-Menü*.
+  *Suchprozesse*, *Explorer-Menü*, *Updates*.
 - **Kodierung**: Dateien werden zuerst als UTF-8 gelesen; klappt das nicht, wird die Kodierung automatisch
   erkannt, oder das Programm probiert die bevorzugten Kodierungen der Reihe nach. Ändere sie nur, wenn manche
   Dateien falsche Zeichen zeigen.
@@ -339,6 +341,14 @@ Der Bericht enthält immer alle Treffer, auch die über die 300 Zeilen pro Datei
 **Designs und Sprachen.** *Ansicht → Design* bietet über 70 helle und dunkle Designs (beim Darüberfahren
 erscheint eine Vorschau); *Ansicht → Sprache* bietet 47 Sprachen. Beides kann Windows folgen
 (*Wie Windows*).
+
+**Updates.** Beim Start fragt das Programm höchstens einmal am Tag bei GitHub nach, welches Release das neueste
+ist; es sendet nur den Programmnamen und die Version, keine persönlichen Daten. Ist das Release neuer, bietet eine
+Meldung *Herunterladen* (öffnet die Release-Seite im Browser: nichts wird automatisch heruntergeladen oder
+installiert), *Diese Version überspringen* (keine automatischen Hinweise mehr für diese Version) und *Später*.
+*Hilfe → Nach Updates suchen* prüft sofort und meldet immer das Ergebnis. Unter
+*Extras → Einstellungen → Allgemein → Updates* schaltet *Beim Start nach Updates suchen* die automatische
+Prüfung ein oder aus, und *Jetzt suchen* prüft sofort.
 
 **Umzug auf einen anderen PC.** *Extras → Einstellungen exportieren* speichert alles (Verlauf, gespeicherte Suchen,
 Optionen) in einer Datei; *Extras → Einstellungen importieren* lädt sie auf dem anderen PC.
@@ -409,6 +419,10 @@ Ordner sind dank des Suchcaches viel schneller.
 
 **Ich habe versehentlich etwas ersetzt.** Drücke **Strg+Z**, bevor du das Programm schließt, oder hole die Dateien
 aus dem Sicherungsordner.
+
+**Eine neue Version ist erschienen, aber das Programm meldet sie nicht.** Prüfen Sie, ob
+*Beim Start nach Updates suchen* eingeschaltet ist (*Extras → Einstellungen → Allgemein → Updates*), oder
+verwenden Sie *Hilfe → Nach Updates suchen*. Die Prüfung braucht Internetzugang zu github.com.
 
 **Ein Problem oder eine Idee melden:** öffne ein [Issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 auf GitHub.

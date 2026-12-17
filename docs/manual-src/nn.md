@@ -49,6 +49,8 @@ Språket i programmet kan endrast når som helst i *{{&View}} → {{Language}}*.
 **Søk frå Filutforskar (Windows).** Kryss av for *{{Explorer menu}}* i *{{&Tools}} → {{Settings…}} → {{General}}*.
 Deretter kan du høgreklikke på kva mappe som helst og velje *{{Search here with RegexReplace Pro}}*.
 
+**Oppdateringar.** Programmet seier frå når ein ny versjon kjem: sjå [kapittel 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Hovudvindauget
@@ -318,13 +320,21 @@ Rapporten inneheld alltid alle treff, òg dei utover dei 300 linjene per fil som
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Kvar endring gjeld med ein gong.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: filer vert først lesne som UTF-8; viss det ikkje går, vert teiknkodinga kjend att automatisk,
   eller programmet prøver dei føretrekte kodingane i rekkjefølgje. Endre dei berre viss nokre filer viser feil teikn.
 - **{{History}}**: listene over tidlegare oppføringar i kvart felt.
 
 **Tema og språk.** *{{&View}} → {{Theme}}* tilbyr over 70 lyse og mørke tema (når du held musa over, kjem det ei
 førehandsvising); *{{&View}} → {{Language}}* tilbyr 47 språk. Begge kan følgje Windows (*{{Same as Windows}}*).
+
+**Oppdateringar.** Ved oppstart spør programmet høgst éin gong om dagen GitHub kva Release som er den nyaste; det
+sender berre namnet og versjonen til programmet, ingen personopplysningar. Viss Release er nyare, tilbyr ei melding
+*{{Download}}* (opnar Release-sida i nettlesaren: ingenting blir lasta ned eller installert automatisk),
+*{{Skip this version}}* (ingen fleire automatiske varsel for den versjonen) og *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* sjekkar med ein gong og seier alltid resultatet. I
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* slår *{{Check for updates at startup}}* den automatiske
+sjekken på eller av, og *{{Check now}}* sjekkar med ein gong.
 
 **Flytte til ein annan PC.** *{{&Tools}} → {{Export settings…}}* lagrar alt (historikk, lagra søk, alternativ) i ei
 fil; *{{&Tools}} → {{Import settings…}}* lastar henne inn på den andre PC-en.
@@ -393,6 +403,10 @@ same mappe går mykje raskare takka vere søkjebufferen.
 
 **Eg erstatta noko ved ein feil.** Trykk **Ctrl+Z** før du lukkar programmet, eller hent filene frå mappa med
 tryggleikskopiar.
+
+**Ein ny versjon har kome, men programmet seier ikkje frå.** Kontroller at *{{Check for updates at startup}}* er på
+(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), eller bruk *{{&Help}} → {{Check for updates…}}*. Sjekken
+treng internettilgang til github.com.
 
 **Melde frå om eit problem eller ein idé:** opne eit [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 på GitHub.

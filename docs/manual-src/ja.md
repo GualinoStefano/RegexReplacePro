@@ -44,6 +44,8 @@ Windows ではプログラムは個人の証明書で署名されているため
 
 **エクスプローラーから検索 (Windows)。** *{{&Tools}} → {{Settings…}} → {{General}}* で *{{Explorer menu}}* にチェックを入れます。以後、任意のフォルダーを右クリックして *{{Search here with RegexReplace Pro}}* を選べます。
 
+**更新。** 新しいバージョンが出るとプログラムが知らせます。[第 14 章](#s14)を参照してください。
+
 <a name="s2"></a>
 
 ## 2. メインウィンドウ
@@ -280,11 +282,19 @@ Windows ではプログラムは個人の証明書で署名されているため
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**)。変更はすぐに反映されます。
 
-- **{{General}}**: *{{External editor}}*、*{{Backup folder}}*、*{{Theme}}*、*{{Language}}*、*{{Search cache}}*、*{{Search processes}}*、*{{Explorer menu}}*。
+- **{{General}}**: *{{External editor}}*、*{{Backup folder}}*、*{{Theme}}*、*{{Language}}*、*{{Search cache}}*、*{{Search processes}}*、*{{Explorer menu}}*、*{{Updates}}*。
 - **{{Encoding}}**: ファイルはまず UTF-8 として読み込まれます。失敗した場合は、エンコーディングが自動判定されるか、優先するエンコーディングが順に試されます。一部のファイルで文字化けする場合にだけ変更してください。
 - **{{History}}**: 各欄の過去の値の一覧。
 
 **テーマと言語。** *{{&View}} → {{Theme}}* には 70 以上の明るいテーマと暗いテーマがあります (マウスを合わせるとプレビューが表示されます)。*{{&View}} → {{Language}}* では 47 言語から選べます。どちらも Windows に合わせることができます (*{{Same as Windows}}*)。
+
+**更新。** 起動時に、1 日に 1 回まで、プログラムは最新の Release がどれかを GitHub に問い合わせます。送るのは
+プログラムの名前とバージョンだけで、個人データは送りません。Release が新しい場合、メッセージに
+*{{Download}}*(ブラウザーで Release のページを開きます。自動でダウンロードやインストールはされません)、
+*{{Skip this version}}*(そのバージョンについては自動の通知をしません)、*{{Later}}* が表示されます。
+*{{&Help}} → {{Check for updates…}}* はすぐに確認し、結果を必ず表示します。
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* では、*{{Check for updates at startup}}* で自動確認を
+オン・オフでき、*{{Check now}}* ですぐに確認できます。
 
 **別の PC への移行。** *{{&Tools}} → {{Export settings…}}* ですべて (履歴、保存した検索、オプション) を 1 つのファイルに保存し、*{{&Tools}} → {{Import settings…}}* で別の PC に読み込みます。
 
@@ -344,6 +354,10 @@ Windows ではプログラムは個人の証明書で署名されているため
 **最初の検索が遅い。** 多くの場合、ウイルス対策ソフトがファイルを開くたびに検査しています。同じフォルダーでの 2 回目以降の検索は、検索キャッシュのおかげでずっと速くなります。
 
 **間違って置換してしまった。** プログラムを閉じる前に **Ctrl+Z** を押すか、バックアップフォルダーからファイルを取り戻してください。
+
+**新しいバージョンが出たのに知らせがない。** *{{Check for updates at startup}}* がオンになっているか確認するか
+(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*)、*{{&Help}} → {{Check for updates…}}* を使ってください。
+確認には github.com へのインターネット接続が必要です。
 
 **問題やアイデアの報告:** GitHub で [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) を作成してください。
 

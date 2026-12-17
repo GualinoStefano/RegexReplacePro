@@ -51,6 +51,8 @@ Limba programului se poate schimba oricând din *{{&View}} → {{Language}}*.
 **Căutare din Explorer (Windows).** În *{{&Tools}} → {{Settings…}} → {{General}}* bifați *{{Explorer menu}}*. Apoi
 puteți da clic dreapta pe orice folder și alege *{{Search here with RegexReplace Pro}}*.
 
+**Actualizări.** Programul vă anunță când apare o versiune nouă: vedeți [capitolul 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Fereastra principală
@@ -325,13 +327,21 @@ listă.
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Fiecare modificare se aplică imediat.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: fișierele sunt citite mai întâi ca UTF-8; dacă nu reușește, codificarea este detectată automat
   sau programul încearcă pe rând codificările preferate. Schimbați-le doar dacă unele fișiere arată caractere greșite.
 - **{{History}}**: listele cu valorile anterioare ale fiecărui câmp.
 
 **Teme și limbi.** *{{&View}} → {{Theme}}* oferă peste 70 de teme deschise și închise (trecând cu mouse-ul se vede o
 previzualizare); *{{&View}} → {{Language}}* oferă 47 de limbi. Ambele pot urma Windows (*{{Same as Windows}}*).
+
+**Actualizări.** La pornire, cel mult o dată pe zi, programul întreabă GitHub care este cea mai nouă Release;
+trimite doar numele și versiunea programului, nicio dată personală. Dacă Release-ul este mai nou, un mesaj oferă
+*{{Download}}* (deschide pagina Release-ului în browser: nimic nu se descarcă și nu se instalează automat),
+*{{Skip this version}}* (fără alte anunțuri automate pentru acea versiune) și *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* verifică imediat și spune întotdeauna rezultatul. În
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*, *{{Check for updates at startup}}* pornește sau oprește
+verificarea automată, iar *{{Check now}}* verifică imediat.
 
 **Mutarea pe alt PC.** *{{&Tools}} → {{Export settings…}}* salvează tot (istoric, căutări salvate, opțiuni) într-un
 fișier; *{{&Tools}} → {{Import settings…}}* îl încarcă pe celălalt PC.
@@ -402,6 +412,10 @@ același folder sunt mult mai rapide datorită memoriei cache de căutare.
 
 **Am înlocuit ceva din greșeală.** Apăsați **Ctrl+Z** înainte de a închide programul sau luați fișierele din folderul
 de copii de rezervă.
+
+**A apărut o versiune nouă, dar programul nu o anunță.** Verificați dacă *{{Check for updates at startup}}* este
+activat (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*) sau folosiți *{{&Help}} → {{Check for updates…}}*.
+Verificarea are nevoie de acces la internet către github.com.
 
 **Raportarea unei probleme sau a unei idei:** deschideți un
 [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) pe GitHub.

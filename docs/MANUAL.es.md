@@ -51,6 +51,8 @@ El idioma del programa se puede cambiar en cualquier momento en *Ver → Idioma*
 *Menú del Explorador*. Después podrás hacer clic derecho en cualquier carpeta y elegir
 *Buscar aquí con RegexReplace Pro*.
 
+**Actualizaciones.** El programa le avisa cuando sale una versión nueva: vea el [capítulo 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. La ventana principal
@@ -327,7 +329,7 @@ El informe contiene siempre todas las coincidencias, incluso las que superan las
 *Herramientas → Configuración* (**Ctrl+,**). Cada cambio se aplica al momento.
 
 - **General**: *Editor externo*, *Carpeta de copia de seguridad*, *Tema*, *Idioma*, *Caché de búsqueda*,
-  *Procesos de búsqueda*, *Menú del Explorador*.
+  *Procesos de búsqueda*, *Menú del Explorador*, *Actualizaciones*.
 - **Codificación**: los archivos se leen primero como UTF-8; si falla, la codificación se detecta automáticamente,
   o el programa prueba en orden las codificaciones preferidas. Cámbialas solo si algunos archivos muestran
   caracteres erróneos.
@@ -335,6 +337,14 @@ El informe contiene siempre todas las coincidencias, incluso las que superan las
 
 **Temas e idiomas.** *Ver → Tema* ofrece más de 70 temas claros y oscuros (al pasar por encima se ve la
 vista previa); *Ver → Idioma* ofrece 47 idiomas. Ambos pueden seguir a Windows (*Igual que Windows*).
+
+**Actualizaciones.** Al iniciarse, como mucho una vez al día, el programa pregunta a GitHub cuál es la última
+Release; solo envía el nombre y la versión del programa, ningún dato personal. Si la Release es más reciente, un
+mensaje ofrece *Descargar* (abre la página de la Release en el navegador: nada se descarga ni se instala solo),
+*Omitir esta versión* (no más avisos automáticos para esa versión) y *Más tarde*.
+*Ayuda → Buscar actualizaciones* comprueba al momento y siempre indica el resultado. En
+*Herramientas → Configuración → General → Actualizaciones*, *Buscar actualizaciones al iniciar* activa o desactiva la
+comprobación automática, y *Buscar ahora* comprueba al momento.
 
 **Pasar a otro PC.** *Herramientas → Exportar configuración* guarda todo (historial, búsquedas guardadas, opciones) en
 un archivo; *Herramientas → Importar configuración* lo carga en el otro PC.
@@ -405,6 +415,10 @@ siguientes en la misma carpeta son mucho más rápidas gracias a la caché de b�
 
 **He reemplazado algo por error.** Pulsa **Ctrl+Z** antes de cerrar el programa, o recupera los archivos de la
 carpeta de copias de seguridad.
+
+**Ha salido una versión nueva pero el programa no lo indica.** Compruebe que *Buscar actualizaciones al iniciar*
+esté activado (*Herramientas → Configuración → General → Actualizaciones*), o use *Ayuda → Buscar actualizaciones*.
+La comprobación necesita acceso a internet hacia github.com.
 
 **Informar de un problema o una idea:** abre un [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 en GitHub.

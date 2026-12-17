@@ -43,6 +43,8 @@ Olulimi lwa puloguramu osobola okulukyusa essaawa yonna mu *{{&View}} → {{Lang
 
 **Okunoonya okuva mu File Explorer (Windows).** Mu *{{&Tools}} → {{Settings…}} → {{General}}* teekako akabonero ku *{{Explorer menu}}*. Oluvannyuma osobola okunyiga ku ludda olwa ddyo ku folda yonna n'olonda *{{Search here with RegexReplace Pro}}*.
 
+**Okulongoosebwa.** Puloguramu ekutegeeza enkyusa empya bw'efuluma: laba [essuula 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Ddirisa enkulu
@@ -279,11 +281,19 @@ Lipoota bulijjo erimu ebikwatagana byonna, ne ebyo ebisukka ennyiriri 300 ku bul
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Buli nkyukakyuka ekola mangu ddala.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*.
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: fayiro zisooka kusomebwa nga UTF-8; bwe kiremererwa, encoding ezuulibwa yokka, oba puloguramu egezesa encodings z'osinga okwagala mu nsengeka. Zikyuse kyokka singa fayiro ezimu ziraga ennukuta enkyamu.
 - **{{History}}**: enkalala z'ebyawandiikibwa edda mu buli kifo.
 
 **Themes n'ennimi.** *{{&View}} → {{Theme}}* erina themes ezisoba mu 70 ez'ekitangaala n'ez'ekizikiza (okuteeka mouse ku yo kiraga okulaba); *{{&View}} → {{Language}}* erina ennimi 47. Byombi bisobola okugoberera Windows (*{{Same as Windows}}*).
+
+**Okulongoosebwa.** Ng'etandika, omulundi gumu gwokka buli lunaku, puloguramu ebuuza GitHub Release esembayo kye
+ki; esindika linnya lya puloguramu n'enkyusa yaayo byokka, tewali bikukwatako. Release bw'eba empya, obubaka buwa
+*{{Download}}* (eggulawo olupapula lwa Release mu browser: tewali kiwanulwa wadde okuteekebwako kyokka),
+*{{Skip this version}}* (tewakyali bubaka obwa otomatiki ku nkyusa eyo) ne *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* ekebera amangu ddala era bulijjo egamba ekivuddemu. Mu
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*, *{{Check for updates at startup}}* eggulawo oba eggyako
+okukebera okwa otomatiki, ate *{{Check now}}* ekebera amangu ddala.
 
 **Okusenguka ku kompyuta endala.** *{{&Tools}} → {{Export settings…}}* etereka buli kimu (ebyafaayo, okunoonya okwaterekebwa, eby'okulondako) mu fayiro emu; *{{&Tools}} → {{Import settings…}}* egiteeka ku kompyuta endala.
 
@@ -343,6 +353,10 @@ Lipoota bulijjo erimu ebikwatagana byonna, ne ebyo ebisukka ennyiriri 300 ku bul
 **Okunoonya okusooka kugenda mpola.** Emirundi mingi antivirus ekebera buli fayiro ng'eggulwa. Okunoonya okuddako mu folda y'emu kwa mangu nnyo olw'ekyuma ekitereka eby'okunoonya (search cache).
 
 **Nkyusizza ekintu mu nsobi.** Nyiga **Ctrl+Z** nga tonnaggalawo puloguramu, oba ggya fayiro mu folda y'ebikoppi eby'okwerinda.
+
+**Enkyusa empya efulumye naye puloguramu tegamba.** Kebera nti *{{Check for updates at startup}}* ekola
+(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), oba kozesa *{{&Help}} → {{Check for updates…}}*.
+Okukebera kwetaaga intaneeti etuuka ku github.com.
 
 **Okulaga ekizibu oba ekirowoozo:** ggulawo [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) ku GitHub.
 

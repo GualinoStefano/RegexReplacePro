@@ -50,6 +50,8 @@ La lingua del programma si cambia quando vuoi da *{{&View}} → {{Language}}*.
 **Cercare da Esplora file (Windows).** In *{{&Tools}} → {{Settings…}} → {{General}}* spunta *{{Explorer menu}}*.
 Poi puoi fare clic destro su qualsiasi cartella e scegliere *{{Search here with RegexReplace Pro}}*.
 
+**Aggiornamenti.** Il programma ti avvisa quando esce una nuova versione: vedi il [capitolo 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. La finestra principale
@@ -325,7 +327,7 @@ Il report contiene sempre tutti i risultati, anche quelli oltre le 300 righe per
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Ogni modifica vale subito.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: i file vengono letti prima come UTF-8; se non va, la codifica viene riconosciuta in
   automatico, oppure il programma prova in ordine le codifiche preferite. Cambiale solo se alcuni file mostrano
   caratteri sbagliati.
@@ -333,6 +335,14 @@ Il report contiene sempre tutti i risultati, anche quelli oltre le 300 righe per
 
 **Temi e lingue.** *{{&View}} → {{Theme}}* offre più di 70 temi chiari e scuri (passandoci sopra si vede
 l'anteprima); *{{&View}} → {{Language}}* offre 47 lingue. Entrambi possono seguire Windows (*{{Same as Windows}}*).
+
+**Aggiornamenti.** All'avvio, al massimo una volta al giorno, il programma chiede a GitHub qual è l'ultima Release;
+invia solo il nome e la versione del programma, nessun dato personale. Se la Release è più recente, un messaggio
+propone *{{Download}}* (apre la pagina della Release nel browser: niente viene scaricato o installato da solo),
+*{{Skip this version}}* (niente più avvisi automatici per quella versione) e *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* controlla subito e dice sempre il risultato. In
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*, *{{Check for updates at startup}}* attiva o disattiva il
+controllo automatico, e *{{Check now}}* controlla subito.
 
 **Passare a un altro PC.** *{{&Tools}} → {{Export settings…}}* salva tutto (cronologia, ricerche salvate,
 opzioni) in un file; *{{&Tools}} → {{Import settings…}}* lo carica sull'altro PC.
@@ -403,6 +413,10 @@ successive nella stessa cartella sono molto più veloci, grazie alla cache di ri
 
 **Ho sostituito qualcosa per errore.** Premi **Ctrl+Z** prima di chiudere il programma, o riprendi i file dalla
 cartella di backup.
+
+**È uscita una nuova versione ma il programma non lo dice.** Controlla che *{{Check for updates at startup}}* sia
+attivo (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), oppure usa *{{&Help}} → {{Check for updates…}}*. Il
+controllo ha bisogno dell'accesso a internet verso github.com.
 
 **Segnalare un problema o un'idea:** apri una [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 su GitHub.

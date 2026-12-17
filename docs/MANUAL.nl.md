@@ -51,6 +51,8 @@ De taal van het programma kun je altijd wijzigen via *Beeld → Taal*.
 *Verkenner-menu* aan. Daarna kun je met de rechtermuisknop op elke map klikken en
 *Hier zoeken met RegexReplace Pro* kiezen.
 
+**Updates.** Het programma meldt het wanneer er een nieuwe versie uit is: zie [hoofdstuk 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Het hoofdvenster
@@ -326,7 +328,7 @@ Het rapport bevat altijd alle overeenkomsten, ook die voorbij de 300 regels per 
 *Extra → Instellingen* (**Ctrl+,**). Elke wijziging geldt meteen.
 
 - **Algemeen**: *Externe editor*, *Back-upmap*, *Thema*, *Taal*, *Zoekcache*,
-  *Zoekprocessen*, *Verkenner-menu*.
+  *Zoekprocessen*, *Verkenner-menu*, *Updates*.
 - **Codering**: bestanden worden eerst als UTF-8 gelezen; lukt dat niet, dan wordt de codering automatisch
   herkend, of probeert het programma de voorkeurscoderingen op volgorde. Wijzig ze alleen als sommige bestanden
   verkeerde tekens tonen.
@@ -334,6 +336,14 @@ Het rapport bevat altijd alle overeenkomsten, ook die voorbij de 300 regels per 
 
 **Thema's en talen.** *Beeld → Thema* biedt meer dan 70 lichte en donkere thema's (eroverheen bewegen toont
 een voorbeeld); *Beeld → Taal* biedt 47 talen. Beide kunnen Windows volgen (*Zoals Windows*).
+
+**Updates.** Bij het starten vraagt het programma hoogstens één keer per dag aan GitHub welke Release de nieuwste
+is; het stuurt alleen de programmanaam en de versie, geen persoonlijke gegevens. Is de Release nieuwer, dan biedt een
+melding *Downloaden* (opent de Release-pagina in de browser: er wordt niets automatisch gedownload of
+geïnstalleerd), *Deze versie overslaan* (geen automatische meldingen meer voor die versie) en *Later*.
+*Help → Controleren op updates* controleert meteen en meldt altijd het resultaat. In
+*Extra → Instellingen → Algemeen → Updates* zet *Bij het starten controleren op updates* de automatische
+controle aan of uit, en *Nu controleren* controleert meteen.
 
 **Naar een andere pc.** *Extra → Instellingen exporteren* slaat alles (geschiedenis, opgeslagen zoekopdrachten,
 opties) op in een bestand; *Extra → Instellingen importeren* laadt het op de andere pc.
@@ -403,6 +413,10 @@ zoekopdrachten in dezelfde map zijn veel sneller dankzij de zoekcache.
 
 **Ik heb per ongeluk iets vervangen.** Druk op **Ctrl+Z** voordat je het programma sluit, of haal de bestanden uit
 de reservemap.
+
+**Er is een nieuwe versie uit, maar het programma meldt het niet.** Controleer of
+*Bij het starten controleren op updates* aan staat (*Extra → Instellingen → Algemeen → Updates*), of gebruik
+*Help → Controleren op updates*. De controle heeft internettoegang tot github.com nodig.
 
 **Een probleem of idee melden:** open een [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) op
 GitHub.

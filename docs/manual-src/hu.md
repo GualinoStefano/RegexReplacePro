@@ -52,6 +52,8 @@ A program nyelve bármikor módosítható: *{{&View}} → {{Language}}*.
 *{{Explorer menu}}* lehetőséget. Ezután bármelyik mappára jobb gombbal kattintva választhatja a
 *{{Search here with RegexReplace Pro}}* parancsot.
 
+**Frissítések.** A program szól, ha új verzió jelenik meg: lásd a [14. fejezetet](#s14).
+
 <a name="s2"></a>
 
 ## 2. A főablak
@@ -326,7 +328,7 @@ A jelentés mindig minden találatot tartalmaz, a listában fájlonként megjele
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Minden változtatás azonnal érvényes.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: a fájlokat először UTF-8-ként olvassa; ha ez nem sikerül, automatikusan felismeri a kódolást, vagy
   sorban kipróbálja az előnyben részesített kódolásokat. Csak akkor módosítsa ezeket, ha egyes fájlok hibás
   karaktereket mutatnak.
@@ -334,6 +336,14 @@ A jelentés mindig minden találatot tartalmaz, a listában fájlonként megjele
 
 **Témák és nyelvek.** A *{{&View}} → {{Theme}}* több mint 70 világos és sötét témát kínál (fölé víve előnézet
 jelenik meg); a *{{&View}} → {{Language}}* 47 nyelvet. Mindkettő követheti a Windowst (*{{Same as Windows}}*).
+
+**Frissítések.** Induláskor, legfeljebb naponta egyszer, a program megkérdezi a GitHubot, melyik a legújabb
+Release; csak a program nevét és verzióját küldi el, személyes adatot nem. Ha a Release újabb, egy üzenet felkínálja a
+*{{Download}}* (megnyitja a Release oldalát a böngészőben: semmi nem töltődik le és nem települ magától), a
+*{{Skip this version}}* (arról a verzióról nem lesz több automatikus értesítés) és a *{{Later}}* lehetőséget. A
+*{{&Help}} → {{Check for updates…}}* azonnal ellenőriz, és mindig közli az eredményt. A
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* alatt a *{{Check for updates at startup}}* be- vagy
+kikapcsolja az automatikus ellenőrzést, a *{{Check now}}* pedig azonnal ellenőriz.
 
 **Átköltözés másik gépre.** A *{{&Tools}} → {{Export settings…}}* mindent (előzmények, mentett keresések,
 beállítások) fájlba ment; a *{{&Tools}} → {{Import settings…}}* betölti azt a másik gépen.
@@ -405,6 +415,10 @@ későbbi keresések a keresési gyorsítótárnak köszönhetően sokkal gyorsa
 
 **Véletlenül lecseréltem valamit.** Nyomja meg a **Ctrl+Z** billentyűt a program bezárása előtt, vagy vegye vissza a
 fájlokat a biztonsági mappából.
+
+**Megjelent egy új verzió, de a program nem szól róla.** Ellenőrizze, hogy a *{{Check for updates at startup}}* be
+van-e kapcsolva (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), vagy használja a
+*{{&Help}} → {{Check for updates…}}* menüpontot. Az ellenőrzéshez internet-hozzáférés kell a github.com felé.
 
 **Probléma vagy ötlet bejelentése:** nyisson egy [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 bejegyzést a GitHubon.

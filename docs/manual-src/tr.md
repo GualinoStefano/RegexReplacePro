@@ -51,6 +51,8 @@ Programın dili istediğiniz zaman *{{&View}} → {{Language}}* menüsünden de�
 seçeneğini işaretleyin. Ardından herhangi bir klasöre sağ tıklayıp *{{Search here with RegexReplace Pro}}*
 seçeneğini seçebilirsiniz.
 
+**Güncellemeler.** Yeni bir sürüm çıktığında program size haber verir: bkz. [Bölüm 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Ana pencere
@@ -323,13 +325,21 @@ Rapor her zaman tüm eşleşmeleri içerir; listede dosya başına gösterilen 3
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Her değişiklik hemen uygulanır.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: dosyalar önce UTF-8 olarak okunur; bu başarısız olursa kodlama otomatik algılanır veya program
   tercih edilen kodlamaları sırayla dener. Bunları yalnızca bazı dosyalar yanlış karakterler gösteriyorsa değiştirin.
 - **{{History}}**: her alanın önceki değer listeleri.
 
 **Temalar ve diller.** *{{&View}} → {{Theme}}* 70'ten fazla açık ve koyu tema sunar (üzerine gelince önizleme
 gösterir); *{{&View}} → {{Language}}* 47 dil sunar. İkisi de Windows'u izleyebilir (*{{Same as Windows}}*).
+
+**Güncellemeler.** Program açılışta, günde en fazla bir kez, GitHub'a en yeni Release'in hangisi olduğunu sorar;
+yalnızca programın adını ve sürümünü gönderir, kişisel veri göndermez. Release daha yeniyse bir mesaj
+*{{Download}}* (Release sayfasını tarayıcıda açar: hiçbir şey otomatik olarak indirilmez veya kurulmaz),
+*{{Skip this version}}* (o sürüm için artık otomatik bildirim yok) ve *{{Later}}* seçeneklerini sunar.
+*{{&Help}} → {{Check for updates…}}* hemen denetler ve sonucu her zaman söyler.
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* içinde *{{Check for updates at startup}}* otomatik denetimi
+açar veya kapatır, *{{Check now}}* ise hemen denetler.
 
 **Başka bir bilgisayara taşıma.** *{{&Tools}} → {{Export settings…}}* her şeyi (geçmiş, kayıtlı aramalar, seçenekler)
 bir dosyaya kaydeder; *{{&Tools}} → {{Import settings…}}* onu diğer bilgisayara yükler.
@@ -400,6 +410,10 @@ aramalar, arama önbelleği sayesinde çok daha hızlıdır.
 
 **Yanlışlıkla bir şey değiştirdim.** Programı kapatmadan önce **Ctrl+Z** tuşlarına basın veya dosyaları yedek
 klasöründen geri alın.
+
+**Yeni bir sürüm çıktı ama program bunu söylemiyor.** *{{Check for updates at startup}}* seçeneğinin açık olduğunu
+denetleyin (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*) veya *{{&Help}} → {{Check for updates…}}*
+kullanın. Denetim için github.com'a internet erişimi gerekir.
 
 **Bir sorun veya fikir bildirmek:** GitHub'da bir [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 açın.

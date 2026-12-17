@@ -51,6 +51,8 @@ La llengua del programa es pot canviar en qualsevol moment a *Visualitza → Idi
 **Cercar des de l'Explorador de fitxers (Windows).** A *Eines → Configuració → General* marqueu
 *Menú de l'Explorador*. Després podreu fer clic dret a qualsevol carpeta i triar *Cerca aquí amb RegexReplace Pro*.
 
+**Actualitzacions.** El programa us avisa quan surt una versió nova: vegeu el [capítol 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. La finestra principal
@@ -327,7 +329,7 @@ L'informe conté sempre totes les coincidències, fins i tot les que passen de l
 *Eines → Configuració* (**Ctrl+,**). Cada canvi s'aplica de seguida.
 
 - **General**: *Editor extern*, *Carpeta de còpia de seguretat*, *Tema*, *Idioma*, *Memòria cau de cerca*,
-  *Processos de cerca*, *Menú de l'Explorador*.
+  *Processos de cerca*, *Menú de l'Explorador*, *Actualitzacions*.
 - **Codificació**: els fitxers es llegeixen primer com a UTF-8; si falla, la codificació es detecta automàticament,
   o el programa prova per ordre les codificacions preferides. Canvieu-les només si alguns fitxers mostren caràcters
   incorrectes.
@@ -336,6 +338,14 @@ L'informe conté sempre totes les coincidències, fins i tot les que passen de l
 **Temes i llengües.** *Visualitza → Tema* ofereix més de 70 temes clars i foscos (en passar-hi per sobre se'n veu
 la previsualització); *Visualitza → Idioma* ofereix 47 llengües. Tots dos poden seguir Windows
 (*Com Windows*).
+
+**Actualitzacions.** En iniciar-se, com a molt un cop al dia, el programa pregunta a GitHub quina és l'última
+Release; només envia el nom i la versió del programa, cap dada personal. Si la Release és més recent, un missatge
+ofereix *Baixa* (obre la pàgina de la Release al navegador: no es baixa ni s'instal·la res automàticament),
+*Omet aquesta versió* (cap més avís automàtic per a aquesta versió) i *Més tard*.
+*Ajuda → Cerca actualitzacions* comprova al moment i sempre n'indica el resultat. A
+*Eines → Configuració → General → Actualitzacions*, *Cerca actualitzacions en iniciar* activa o desactiva la
+comprovació automàtica, i *Cerca ara* comprova al moment.
 
 **Passar a un altre PC.** *Eines → Exporta la configuració* desa tot (historial, cerques desades, opcions) en un
 fitxer; *Eines → Importa la configuració* el carrega a l'altre PC.
@@ -405,6 +415,10 @@ mateixa carpeta són molt més ràpides gràcies a la memòria cau de cerca.
 
 **He substituït una cosa per error.** Premeu **Ctrl+Z** abans de tancar el programa, o recupereu els fitxers de la
 carpeta de còpies de seguretat.
+
+**Ha sortit una versió nova però el programa no ho diu.** Comproveu que *Cerca actualitzacions en iniciar* estigui
+activat (*Eines → Configuració → General → Actualitzacions*), o feu servir *Ajuda → Cerca actualitzacions*.
+La comprovació necessita accés a internet cap a github.com.
 
 **Informar d'un problema o una idea:** obriu un [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) a
 GitHub.

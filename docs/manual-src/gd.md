@@ -43,6 +43,8 @@ Air Windows, tha am prògram air a shoidhneadh le teisteanas pearsanta, mar sin 
 
 **Lorg on Explorer (Windows).** Ann an *{{&Tools}} → {{Settings…}} → {{General}}*, cuir cromag ri *{{Explorer menu}}*. An uairsin 's urrainn dhut briogadh deas air pasgan sam bith agus *{{Search here with RegexReplace Pro}}* a thaghadh.
 
+**Ùrachaidhean.** Innsidh am prògram dhut nuair a thig tionndadh ùr a-mach: faic [caibideil 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Am prìomh uinneag
@@ -282,11 +284,19 @@ Bidh a h-uile co-fhreagairt san aithisg an-còmhnaidh, fiù 's an fheadhainn sea
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Bidh gach atharrachadh an sàs sa bhad.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*.
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: thèid faidhlichean a leughadh mar UTF-8 an toiseach; mura h-obraich sin, thèid an còdachadh aithneachadh gu fèin-obrachail, no feuchaidh am prògram na còdachaidhean as fheàrr leat fear às dèidh fir. Na atharraich iad ach ma tha caractaran ceàrr ann am faidhlichean àraidh.
 - **{{History}}**: liostaichean nan luachan roimhe anns gach raon.
 
 **Ùrlaran is cànain.** Tha còrr is 70 ùrlar soilleir is dorcha ann an *{{&View}} → {{Theme}}* (chì thu ro-shealladh nuair a chuireas tu an luchag air); tha 47 cànan ann an *{{&View}} → {{Language}}*. Faodaidh an dà chuid Windows a leantainn (*{{Same as Windows}}*).
+
+**Ùrachaidhean.** Aig an toiseach, uair san latha air a' char as motha, faighnichidh am prògram de GitHub dè an
+Release as ùire; cha chuir e ach ainm is tionndadh a' phrògraim, gun dàta pearsanta. Ma tha an Release nas ùire,
+tairgidh teachdaireachd *{{Download}}* (fosglaidh e duilleag an Release sa bhrabhsair: cha tèid dad a luchdadh a-nuas
+no a stàladh leis fhèin), *{{Skip this version}}* (gun bhrathan fèin-obrachail tuilleadh airson an tionndaidh sin)
+agus *{{Later}}*. Nì *{{&Help}} → {{Check for updates…}}* sgrùdadh sa bhad agus innsidh e an toradh an-còmhnaidh.
+Ann an *{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*, cuiridh *{{Check for updates at startup}}* an
+sgrùdadh fèin-obrachail air no dheth, agus nì *{{Check now}}* sgrùdadh sa bhad.
 
 **Gluasad gu coimpiutair eile.** Sàbhailidh *{{&Tools}} → {{Export settings…}}* a h-uile càil (eachdraidh, luirg air an sàbhaladh, roghainnean) ann an aon fhaidhle; luchdaichidh *{{&Tools}} → {{Import settings…}}* e air a' choimpiutair eile.
 
@@ -346,6 +356,10 @@ Cleachdaidh `rdr` an aon einnsean ris an uinneag, airson sgriobtaichean is obrai
 **Tha a' chiad lorg slaodach.** Mar as trice, bidh am bathar-bog an aghaidh bhìorasan a' sgrùdadh gach faidhle nuair a thèid fhosgladh. Bidh luirg eile san aon phasgan fada nas luaithe air sgàth tasgadan an luirg.
 
 **Chuir mi rudeigin an àite le mearachd.** Brùth **Ctrl+Z** mus dùin thu am prògram, no faigh na faidhlichean air ais on phasgan ghlèidhidh.
+
+**Tha tionndadh ùr a-muigh ach chan eil am prògram ag innse sin.** Dèan cinnteach gu bheil
+*{{Check for updates at startup}}* air (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), no cleachd
+*{{&Help}} → {{Check for updates…}}*. Feumaidh an sgrùdadh ceangal ris an eadar-lìon gu github.com.
 
 **Aithris air duilgheadas no beachd:** fosgail [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) air GitHub.
 

@@ -51,6 +51,8 @@ Programmi keelt saab igal ajal muuta menüüs *{{&View}} → {{Language}}*.
 *{{Explorer menu}}*. Seejärel saate paremklõpsata mis tahes kaustal ja valida
 *{{Search here with RegexReplace Pro}}*.
 
+**Uuendused.** Programm annab teada, kui uus versioon ilmub: vt [peatükk 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Peaaken
@@ -321,13 +323,20 @@ Aruanne sisaldab alati kõiki vasteid, ka neid, mis ületavad loendis faili koht
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Iga muudatus kehtib kohe.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: faile loetakse kõigepealt UTF-8-na; kui see ebaõnnestub, tuvastatakse kodeering automaatselt või
   programm proovib eelistatud kodeeringuid järjest. Muutke neid ainult siis, kui mõnes failis on valed märgid.
 - **{{History}}**: iga välja varasemate väärtuste loendid.
 
 **Teemad ja keeled.** *{{&View}} → {{Theme}}* pakub üle 70 heleda ja tumeda teema (hiirega peale liikudes näete
 eelvaadet); *{{&View}} → {{Language}}* pakub 47 keelt. Mõlemad võivad järgida Windowsi (*{{Same as Windows}}*).
+
+**Uuendused.** Käivitamisel küsib programm kõige rohkem kord päevas GitHubilt, milline Release on uusim; see saadab
+ainult programmi nime ja versiooni, mitte isikuandmeid. Kui Release on uuem, pakub teade *{{Download}}* (avab
+Release'i lehe brauseris: midagi ei laadita alla ega paigaldata automaatselt), *{{Skip this version}}* (selle
+versiooni kohta rohkem automaatseid teateid ei tule) ja *{{Later}}*. *{{&Help}} → {{Check for updates…}}* kontrollib
+kohe ja ütleb alati tulemuse. Menüüs *{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* lülitab
+*{{Check for updates at startup}}* automaatse kontrolli sisse või välja ja *{{Check now}}* kontrollib kohe.
 
 **Teisele arvutile kolimine.** *{{&Tools}} → {{Export settings…}}* salvestab kõik (ajaloo, salvestatud otsingud,
 valikud) faili; *{{&Tools}} → {{Import settings…}}* laadib selle teises arvutis.
@@ -395,6 +404,10 @@ sõna-sõnaliseks otsimiseks pange nende ette `\` (`\.` leiab punkti) või lüli
 kaustas on otsingu vahemälu tõttu palju kiiremad.
 
 **Asendasin kogemata midagi.** Vajutage enne programmi sulgemist **Ctrl+Z** või võtke failid varukoopiate kaustast.
+
+**Uus versioon on ilmunud, aga programm sellest ei teata.** Kontrollige, et *{{Check for updates at startup}}* oleks
+sees (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), või kasutage *{{&Help}} → {{Check for updates…}}*.
+Kontroll vajab internetiühendust aadressiga github.com.
 
 **Probleemist või ideest teatamine:** avage GitHubis [issue](https://github.com/GualinoStefano/RegexReplacePro/issues).
 

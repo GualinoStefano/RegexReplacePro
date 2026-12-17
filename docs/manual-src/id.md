@@ -50,6 +50,8 @@ Bahasa program dapat diubah kapan saja di *{{&View}} → {{Language}}*.
 **Mencari dari File Explorer (Windows).** Di *{{&Tools}} → {{Settings…}} → {{General}}* centang *{{Explorer menu}}*.
 Setelah itu Anda dapat mengklik kanan folder mana pun dan memilih *{{Search here with RegexReplace Pro}}*.
 
+**Pembaruan.** Program memberi tahu Anda saat versi baru keluar: lihat [bab 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Jendela utama
@@ -325,7 +327,7 @@ Laporan selalu berisi semua kecocokan, termasuk yang melebihi 300 baris per berk
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Setiap perubahan langsung berlaku.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: berkas dibaca dulu sebagai UTF-8; jika gagal, pengodean dideteksi otomatis, atau program mencoba
   pengodean pilihan secara berurutan. Ubah hanya jika beberapa berkas menampilkan karakter yang salah.
 - **{{History}}**: daftar entri sebelumnya untuk setiap kolom.
@@ -333,6 +335,14 @@ Laporan selalu berisi semua kecocokan, termasuk yang melebihi 300 baris per berk
 **Tema dan bahasa.** *{{&View}} → {{Theme}}* menyediakan lebih dari 70 tema terang dan gelap (mengarahkan kursor
 menampilkan pratinjau); *{{&View}} → {{Language}}* menyediakan 47 bahasa. Keduanya dapat mengikuti Windows
 (*{{Same as Windows}}*).
+
+**Pembaruan.** Saat dimulai, paling banyak sekali sehari, program bertanya ke GitHub Release mana yang terbaru;
+program hanya mengirim nama dan versi program, tanpa data pribadi. Jika Release lebih baru, sebuah pesan menawarkan
+*{{Download}}* (membuka halaman Release di browser: tidak ada yang diunduh atau dipasang otomatis),
+*{{Skip this version}}* (tidak ada lagi pemberitahuan otomatis untuk versi itu), dan *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* langsung memeriksa dan selalu memberi tahu hasilnya. Di
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*, *{{Check for updates at startup}}* menyalakan atau mematikan
+pemeriksaan otomatis, dan *{{Check now}}* langsung memeriksa.
 
 **Pindah ke PC lain.** *{{&Tools}} → {{Export settings…}}* menyimpan semuanya (riwayat, pencarian tersimpan, opsi) ke
 satu berkas; *{{&Tools}} → {{Import settings…}}* memuatnya di PC lain.
@@ -401,6 +411,10 @@ yang sama jauh lebih cepat berkat cache pencarian.
 
 **Saya tidak sengaja mengganti sesuatu.** Tekan **Ctrl+Z** sebelum menutup program, atau ambil berkas dari folder
 cadangan.
+
+**Versi baru sudah keluar tetapi program tidak memberi tahu.** Pastikan *{{Check for updates at startup}}* menyala
+(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), atau gunakan *{{&Help}} → {{Check for updates…}}*.
+Pemeriksaan memerlukan akses internet ke github.com.
 
 **Melaporkan masalah atau ide:** buka [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) di GitHub.
 

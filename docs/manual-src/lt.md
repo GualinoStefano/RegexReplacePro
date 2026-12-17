@@ -52,6 +52,8 @@ Programos kalbą bet kada galima pakeisti meniu *{{&View}} → {{Language}}*.
 *{{Explorer menu}}*. Tada galėsite dešiniuoju mygtuku spustelėti bet kurį aplanką ir pasirinkti
 *{{Search here with RegexReplace Pro}}*.
 
+**Atnaujinimai.** Programa praneša, kai pasirodo nauja versija: žr. [14 skyrių](#s14).
+
 <a name="s2"></a>
 
 ## 2. Pagrindinis langas
@@ -323,13 +325,21 @@ Ataskaitoje visada yra visi atitikmenys, net ir viršijantys sąraše rodomas 30
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Kiekvienas pakeitimas įsigalioja iš karto.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: failai pirmiausia skaitomi kaip UTF-8; jei nepavyksta, koduotė nustatoma automatiškai arba programa
   iš eilės bando pageidaujamas koduotes. Keiskite jas tik tada, jei kai kuriuose failuose matomi neteisingi simboliai.
 - **{{History}}**: kiekvieno laukelio ankstesnių reikšmių sąrašai.
 
 **Temos ir kalbos.** *{{&View}} → {{Theme}}* siūlo daugiau nei 70 šviesių ir tamsių temų (užvedus pelę rodoma
 peržiūra); *{{&View}} → {{Language}}* siūlo 47 kalbas. Abi gali sekti „Windows“ (*{{Same as Windows}}*).
+
+**Atnaujinimai.** Paleidžiama programa ne dažniau kaip kartą per dieną paklausia GitHub, kuris Release yra
+naujausias; ji siunčia tik programos pavadinimą ir versiją, jokių asmens duomenų. Jei Release naujesnis, pranešimas
+siūlo *{{Download}}* (atidaro Release puslapį naršyklėje: niekas neatsisiunčiama ir neįdiegiama automatiškai),
+*{{Skip this version}}* (daugiau automatinių pranešimų apie tą versiją nebus) ir *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* patikrina iš karto ir visada praneša rezultatą. Skiltyje
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* *{{Check for updates at startup}}* įjungia arba išjungia
+automatinį tikrinimą, o *{{Check now}}* patikrina iš karto.
 
 **Perkėlimas į kitą kompiuterį.** *{{&Tools}} → {{Export settings…}}* įrašo viską (istoriją, įrašytas paieškas,
 parinktis) į failą; *{{&Tools}} → {{Import settings…}}* įkelia jį kitame kompiuteryje.
@@ -399,6 +409,10 @@ pačiame aplanke dėl paieškos podėlio yra daug greitesnės.
 
 **Per klaidą kažką pakeičiau.** Prieš uždarydami programą paspauskite **Ctrl+Z** arba paimkite failus iš atsarginių
 kopijų aplanko.
+
+**Pasirodė nauja versija, bet programa apie tai nepraneša.** Patikrinkite, ar *{{Check for updates at startup}}*
+įjungtas (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), arba naudokite
+*{{&Help}} → {{Check for updates…}}*. Tikrinimui reikia interneto ryšio su github.com.
 
 **Pranešti apie problemą ar idėją:** sukurkite [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 „GitHub“ svetainėje.

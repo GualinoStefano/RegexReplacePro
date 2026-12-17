@@ -51,6 +51,8 @@ Programmas valodu jebkurā laikā var mainīt izvēlnē *Skats → Valoda*.
 *Explorer izvēlne*. Pēc tam varat ar labo pogu noklikšķināt uz jebkuras mapes un izvēlēties
 *Meklēt šeit ar RegexReplace Pro*.
 
+**Atjauninājumi.** Programma paziņo, kad iznāk jauna versija: skatiet [14. nodaļu](#s14).
+
 <a name="s2"></a>
 
 ## 2. Galvenais logs
@@ -322,7 +324,7 @@ Atskaitē vienmēr ir visas atbilstības, arī tās, kas pārsniedz sarakstā r�
 *Rīki → Iestatījumi* (**Ctrl+,**). Katra izmaiņa stājas spēkā uzreiz.
 
 - **Vispārīgi**: *Ārējais redaktors*, *Dublējumu mape*, *Motīvs*, *Valoda*, *Meklēšanas kešatmiņa*,
-  *Meklēšanas procesi*, *Explorer izvēlne*.
+  *Meklēšanas procesi*, *Explorer izvēlne*, *Atjauninājumi*.
 - **Kodējums**: faili vispirms tiek lasīti kā UTF-8; ja tas neizdodas, kodējums tiek noteikts automātiski vai
   programma pēc kārtas izmēģina vēlamos kodējumus. Mainiet tos tikai tad, ja dažos failos redzamas nepareizas
   rakstzīmes.
@@ -330,6 +332,14 @@ Atskaitē vienmēr ir visas atbilstības, arī tās, kas pārsniedz sarakstā r�
 
 **Motīvi un valodas.** *Skats → Motīvs* piedāvā vairāk nekā 70 gaišus un tumšus motīvus (novietojot peli,
 redzams priekšskatījums); *Skats → Valoda* piedāvā 47 valodas. Abi var sekot Windows (*Kā sistēmā Windows*).
+
+**Atjauninājumi.** Startējot programma ne biežāk kā reizi dienā pajautā GitHub, kurš Release ir jaunākais; tā
+nosūta tikai programmas nosaukumu un versiju, nekādus personas datus. Ja Release ir jaunāks, paziņojums piedāvā
+*Lejupielādēt* (atver Release lapu pārlūkā: nekas netiek automātiski lejupielādēts vai instalēts),
+*Izlaist šo versiju* (vairs nekādu automātisku paziņojumu par šo versiju) un *Vēlāk*.
+*Palīdzība → Meklēt atjauninājumus* pārbauda uzreiz un vienmēr paziņo rezultātu. Sadaļā
+*Rīki → Iestatījumi → Vispārīgi → Atjauninājumi* *Meklēt atjauninājumus startējot* ieslēdz vai izslēdz
+automātisko pārbaudi, bet *Meklēt tagad* pārbauda uzreiz.
 
 **Pārcelšana uz citu datoru.** *Rīki → Eksportēt iestatījumus* saglabā visu (vēsturi, saglabātās meklēšanas,
 opcijas) failā; *Rīki → Importēt iestatījumus* to ielādē otrā datorā.
@@ -398,6 +408,10 @@ pašā mapē ir daudz ātrākas, pateicoties meklēšanas kešatmiņai.
 
 **Kļūdas pēc kaut ko aizstāju.** Pirms programmas aizvēršanas nospiediet **Ctrl+Z** vai paņemiet failus no rezerves
 kopiju mapes.
+
+**Ir iznākusi jauna versija, bet programma to nepaziņo.** Pārbaudiet, vai *Meklēt atjauninājumus startējot* ir
+ieslēgts (*Rīki → Iestatījumi → Vispārīgi → Atjauninājumi*), vai izmantojiet
+*Palīdzība → Meklēt atjauninājumus*. Pārbaudei vajadzīga interneta piekļuve github.com.
 
 **Ziņot par problēmu vai ideju:** atveriet [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) vietnē
 GitHub.

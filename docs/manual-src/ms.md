@@ -51,6 +51,8 @@ Bahasa program boleh ditukar pada bila-bila masa dalam *{{&View}} → {{Language
 *{{Explorer menu}}*. Selepas itu anda boleh klik kanan pada mana-mana folder dan memilih
 *{{Search here with RegexReplace Pro}}*.
 
+**Kemas kini.** Program memberitahu anda apabila versi baharu keluar: lihat [bab 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Tetingkap utama
@@ -326,13 +328,21 @@ Laporan sentiasa mengandungi semua padanan, termasuk yang melebihi 300 baris set
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Setiap perubahan berkuat kuasa serta-merta.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: fail dibaca dahulu sebagai UTF-8; jika gagal, pengekodan dikesan secara automatik, atau program
   mencuba pengekodan pilihan mengikut urutan. Ubahnya hanya jika sesetengah fail memaparkan aksara yang salah.
 - **{{History}}**: senarai entri terdahulu bagi setiap medan.
 
 **Tema dan bahasa.** *{{&View}} → {{Theme}}* menawarkan lebih 70 tema cerah dan gelap (menuding memaparkan pratonton);
 *{{&View}} → {{Language}}* menawarkan 47 bahasa. Kedua-duanya boleh mengikut Windows (*{{Same as Windows}}*).
+
+**Kemas kini.** Semasa bermula, paling banyak sekali sehari, program bertanya kepada GitHub Release mana yang
+terkini; ia hanya menghantar nama dan versi program, tiada data peribadi. Jika Release lebih baharu, satu mesej
+menawarkan *{{Download}}* (membuka halaman Release dalam pelayar: tiada apa-apa dimuat turun atau dipasang secara
+automatik), *{{Skip this version}}* (tiada lagi notis automatik untuk versi itu) dan *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* menyemak serta-merta dan sentiasa memberitahu keputusannya. Dalam
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*, *{{Check for updates at startup}}* menghidupkan atau
+mematikan semakan automatik, dan *{{Check now}}* menyemak serta-merta.
 
 **Berpindah ke PC lain.** *{{&Tools}} → {{Export settings…}}* menyimpan semuanya (sejarah, carian tersimpan, pilihan)
 ke dalam satu fail; *{{&Tools}} → {{Import settings…}}* memuatkannya pada PC lain.
@@ -402,6 +412,10 @@ yang sama jauh lebih pantas berkat cache carian.
 
 **Saya tersilap menggantikan sesuatu.** Tekan **Ctrl+Z** sebelum menutup program, atau ambil fail daripada folder
 sandaran.
+
+**Versi baharu sudah keluar tetapi program tidak memberitahu.** Pastikan *{{Check for updates at startup}}* hidup
+(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), atau gunakan *{{&Help}} → {{Check for updates…}}*. Semakan
+memerlukan akses internet ke github.com.
 
 **Melaporkan masalah atau idea:** buka [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) di GitHub.
 

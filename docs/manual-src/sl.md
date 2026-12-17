@@ -49,6 +49,8 @@ Jezik programa lahko kadarkoli spremenite v *{{&View}} → {{Language}}*.
 **Iskanje iz Raziskovalca (Windows).** V *{{&Tools}} → {{Settings…}} → {{General}}* označite *{{Explorer menu}}*.
 Nato lahko z desno tipko kliknete katerokoli mapo in izberete *{{Search here with RegexReplace Pro}}*.
 
+**Posodobitve.** Program vas obvesti, ko izide nova različica: glejte [poglavje 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Glavno okno
@@ -320,13 +322,20 @@ Poročilo vedno vsebuje vse zadetke, tudi tiste nad 300 vrsticami na datoteko, p
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Vsaka sprememba velja takoj.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: datoteke se najprej berejo kot UTF-8; če to ne uspe, se kodiranje prepozna samodejno ali pa
   program po vrsti preizkusi prednostna kodiranja. Spremenite jih samo, če nekatere datoteke kažejo napačne znake.
 - **{{History}}**: seznami prejšnjih vnosov vsakega polja.
 
 **Teme in jeziki.** *{{&View}} → {{Theme}}* ponuja več kot 70 svetlih in temnih tem (premik miške prikaže predogled);
 *{{&View}} → {{Language}}* ponuja 47 jezikov. Oboje lahko sledi sistemu Windows (*{{Same as Windows}}*).
+
+**Posodobitve.** Ob zagonu program največ enkrat na dan vpraša GitHub, katera izdaja (Release) je najnovejša;
+pošlje samo ime in različico programa, nobenih osebnih podatkov. Če je izdaja novejša, sporočilo ponudi
+*{{Download}}* (odpre stran izdaje v brskalniku: nič se ne prenese ali namesti samodejno), *{{Skip this version}}*
+(nič več samodejnih obvestil za to različico) in *{{Later}}*. *{{&Help}} → {{Check for updates…}}* takoj preveri in
+vedno pove rezultat. V *{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* *{{Check for updates at startup}}*
+vklopi ali izklopi samodejno preverjanje, *{{Check now}}* pa takoj preveri.
 
 **Prenos na drug računalnik.** *{{&Tools}} → {{Export settings…}}* shrani vse (zgodovino, shranjena iskanja,
 možnosti) v datoteko; *{{&Tools}} → {{Import settings…}}* jo naloži na drugem računalniku.
@@ -395,6 +404,10 @@ isti mapi so zaradi predpomnilnika iskanja veliko hitrejša.
 
 **Pomotoma sem nekaj zamenjal.** Pritisnite **Ctrl+Z**, preden zaprete program, ali vzemite datoteke iz mape za
 varnostne kopije.
+
+**Izšla je nova različica, a program tega ne pove.** Preverite, ali je *{{Check for updates at startup}}* vklopljeno
+(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), ali uporabite *{{&Help}} → {{Check for updates…}}*.
+Preverjanje potrebuje dostop do interneta in github.com.
 
 **Prijava težave ali zamisli:** odprite [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) na GitHubu.
 

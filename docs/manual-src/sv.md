@@ -49,6 +49,8 @@ Programmets språk kan ändras när som helst i *{{&View}} → {{Language}}*.
 **Sök från Utforskaren (Windows).** Markera *{{Explorer menu}}* i *{{&Tools}} → {{Settings…}} → {{General}}*. Sedan
 kan du högerklicka på vilken mapp som helst och välja *{{Search here with RegexReplace Pro}}*.
 
+**Uppdateringar.** Programmet säger till när en ny version finns: se [kapitel 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Huvudfönstret
@@ -317,13 +319,21 @@ Rapporten innehåller alltid alla träffar, även de utöver de 300 rader per fi
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Varje ändring gäller direkt.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: filer läses först som UTF-8; om det misslyckas identifieras teckenkodningen automatiskt, eller så
   provar programmet de föredragna kodningarna i tur och ordning. Ändra dem bara om vissa filer visar fel tecken.
 - **{{History}}**: listorna med tidigare inmatningar i varje fält.
 
 **Teman och språk.** *{{&View}} → {{Theme}}* erbjuder mer än 70 ljusa och mörka teman (hovring visar en
 förhandsvisning); *{{&View}} → {{Language}}* erbjuder 47 språk. Båda kan följa Windows (*{{Same as Windows}}*).
+
+**Uppdateringar.** Vid start frågar programmet högst en gång om dagen GitHub vilken Release som är den senaste; det
+skickar bara programmets namn och version, inga personuppgifter. Om Release är nyare erbjuder ett meddelande
+*{{Download}}* (öppnar Release-sidan i webbläsaren: ingenting laddas ner eller installeras automatiskt),
+*{{Skip this version}}* (inga fler automatiska meddelanden för den versionen) och *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* kontrollerar direkt och berättar alltid resultatet. I
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* slår *{{Check for updates at startup}}* på eller av den
+automatiska kontrollen, och *{{Check now}}* kontrollerar direkt.
 
 **Flytta till en annan dator.** *{{&Tools}} → {{Export settings…}}* sparar allt (historik, sparade sökningar,
 alternativ) i en fil; *{{&Tools}} → {{Import settings…}}* läser in den på den andra datorn.
@@ -393,6 +403,10 @@ samma mapp går mycket snabbare tack vare sökcachen.
 
 **Jag ersatte något av misstag.** Tryck på **Ctrl+Z** innan du stänger programmet, eller hämta filerna från
 säkerhetskopiemappen.
+
+**En ny version finns men programmet säger inget.** Kontrollera att *{{Check for updates at startup}}* är på
+(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), eller använd *{{&Help}} → {{Check for updates…}}*.
+Kontrollen behöver internetåtkomst till github.com.
 
 **Rapportera ett problem eller en idé:** öppna ett [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 på GitHub.

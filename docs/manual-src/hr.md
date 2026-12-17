@@ -51,6 +51,8 @@ Jezik programa možete promijeniti u bilo kojem trenutku u *{{&View}} → {{Lang
 *{{Explorer menu}}*. Zatim možete desnom tipkom kliknuti bilo koju mapu i odabrati
 *{{Search here with RegexReplace Pro}}*.
 
+**Ažuriranja.** Program vam javlja kad izađe nova verzija: pogledajte [poglavlje 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Glavni prozor
@@ -323,13 +325,20 @@ Izvješće uvijek sadrži sva podudaranja, čak i ona iznad 300 redaka po datote
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Svaka promjena vrijedi odmah.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: datoteke se najprije čitaju kao UTF-8; ako to ne uspije, kodiranje se prepoznaje automatski ili
   program redom isprobava željena kodiranja. Mijenjajte ih samo ako neke datoteke prikazuju pogrešne znakove.
 - **{{History}}**: popisi prijašnjih unosa svakog polja.
 
 **Teme i jezici.** *{{&View}} → {{Theme}}* nudi više od 70 svijetlih i tamnih tema (prelazak mišem prikazuje pregled);
 *{{&View}} → {{Language}}* nudi 47 jezika. Oboje može pratiti Windows (*{{Same as Windows}}*).
+
+**Ažuriranja.** Pri pokretanju program najviše jednom dnevno pita GitHub koje je izdanje (Release) najnovije; šalje
+samo naziv i verziju programa, nikakve osobne podatke. Ako je izdanje novije, poruka nudi *{{Download}}* (otvara
+stranicu izdanja u pregledniku: ništa se ne preuzima ni instalira automatski), *{{Skip this version}}* (nema više
+automatskih obavijesti za tu verziju) i *{{Later}}*. *{{&Help}} → {{Check for updates…}}* odmah provjerava i uvijek
+kaže rezultat. U *{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* *{{Check for updates at startup}}* uključuje
+ili isključuje automatsku provjeru, a *{{Check now}}* odmah provjerava.
 
 **Prelazak na drugo računalo.** *{{&Tools}} → {{Export settings…}}* sprema sve (povijest, spremljena pretraživanja,
 mogućnosti) u datoteku; *{{&Tools}} → {{Import settings…}}* je učitava na drugom računalu.
@@ -398,6 +407,10 @@ pretraživanja u istoj mapi mnogo su brža zahvaljujući priručnoj memoriji pre
 
 **Greškom sam nešto zamijenio.** Pritisnite **Ctrl+Z** prije zatvaranja programa ili uzmite datoteke iz mape za
 sigurnosne kopije.
+
+**Izašla je nova verzija, ali program to ne javlja.** Provjerite je li uključeno *{{Check for updates at startup}}*
+(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*) ili upotrijebite *{{&Help}} → {{Check for updates…}}*.
+Za provjeru je potreban pristup internetu prema github.com.
 
 **Prijava problema ili ideje:** otvorite [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) na GitHubu.
 

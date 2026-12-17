@@ -52,6 +52,8 @@ O idioma do programa pode ser trocado a qualquer momento em *Exibir → Idioma*.
 *Menu do Explorador*. Depois você pode clicar com o botão direito em qualquer pasta e escolher
 *Pesquisar aqui com o RegexReplace Pro*.
 
+**Atualizações.** O programa avisa quando sai uma nova versão: veja o [capítulo 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. A janela principal
@@ -328,7 +330,7 @@ O relatório sempre contém todas as ocorrências, mesmo as além das 300 linhas
 *Ferramentas → Configurações* (**Ctrl+,**). Cada mudança vale na hora.
 
 - **Geral**: *Editor externo*, *Pasta de backup*, *Tema*, *Idioma*, *Cache de busca*,
-  *Processos de busca*, *Menu do Explorador*.
+  *Processos de busca*, *Menu do Explorador*, *Atualizações*.
 - **Codificação**: os arquivos são lidos primeiro como UTF-8; se falhar, a codificação é detectada
   automaticamente, ou o programa tenta em ordem as codificações preferidas. Mude-as só se alguns arquivos
   mostrarem caracteres errados.
@@ -336,6 +338,14 @@ O relatório sempre contém todas as ocorrências, mesmo as além das 300 linhas
 
 **Temas e idiomas.** *Exibir → Tema* oferece mais de 70 temas claros e escuros (passar o mouse mostra uma
 prévia); *Exibir → Idioma* oferece 47 idiomas. Ambos podem seguir o Windows (*Igual ao Windows*).
+
+**Atualizações.** Ao iniciar, no máximo uma vez por dia, o programa pergunta ao GitHub qual é a Release mais
+recente; ele envia só o nome e a versão do programa, nenhum dado pessoal. Se a Release for mais nova, uma mensagem
+oferece *Baixar* (abre a página da Release no navegador: nada é baixado ou instalado automaticamente),
+*Pular esta versão* (sem mais avisos automáticos para essa versão) e *Mais tarde*.
+*Ajuda → Verificar atualizações* verifica na hora e sempre informa o resultado. Em
+*Ferramentas → Configurações → Geral → Atualizações*, *Verificar atualizações ao iniciar* liga ou desliga a
+verificação automática, e *Verificar agora* verifica na hora.
 
 **Passar para outro PC.** *Ferramentas → Exportar configurações* salva tudo (histórico, pesquisas salvas, opções) num
 arquivo; *Ferramentas → Importar configurações* o carrega no outro PC.
@@ -405,6 +415,10 @@ seguintes na mesma pasta são muito mais rápidas graças ao cache de pesquisa.
 
 **Substituí algo por engano.** Pressione **Ctrl+Z** antes de fechar o programa, ou recupere os arquivos da pasta de
 backup.
+
+**Saiu uma nova versão, mas o programa não avisa.** Confira se *Verificar atualizações ao iniciar* está ligado
+(*Ferramentas → Configurações → Geral → Atualizações*), ou use *Ajuda → Verificar atualizações*. A verificação
+precisa de acesso à internet para github.com.
 
 **Relatar um problema ou uma ideia:** abra uma [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 no GitHub.

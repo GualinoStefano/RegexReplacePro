@@ -51,6 +51,8 @@ Język programu można zmienić w dowolnej chwili w *{{&View}} → {{Language}}*
 *{{Explorer menu}}*. Potem możesz kliknąć prawym przyciskiem dowolny folder i wybrać
 *{{Search here with RegexReplace Pro}}*.
 
+**Aktualizacje.** Program informuje, gdy pojawi się nowa wersja: zobacz [rozdział 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. Okno główne
@@ -322,7 +324,7 @@ Raport zawsze zawiera wszystkie trafienia, także te ponad 300 wierszy na plik p
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Każda zmiana działa od razu.
 
 - **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
-  *{{Search processes}}*, *{{Explorer menu}}*.
+  *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: pliki są najpierw czytane jako UTF-8; jeśli to się nie uda, kodowanie jest wykrywane
   automatycznie albo program próbuje po kolei preferowanych kodowań. Zmieniaj je tylko wtedy, gdy niektóre pliki
   pokazują błędne znaki.
@@ -330,6 +332,14 @@ Raport zawsze zawiera wszystkie trafienia, także te ponad 300 wierszy na plik p
 
 **Motywy i języki.** *{{&View}} → {{Theme}}* oferuje ponad 70 jasnych i ciemnych motywów (najechanie pokazuje
 podgląd); *{{&View}} → {{Language}}* oferuje 47 języków. Oba mogą podążać za systemem Windows (*{{Same as Windows}}*).
+
+**Aktualizacje.** Przy uruchomieniu, najwyżej raz dziennie, program pyta GitHub, które wydanie (Release) jest
+najnowsze; wysyła tylko nazwę i wersję programu, żadnych danych osobowych. Jeśli Release jest nowszy, komunikat
+proponuje *{{Download}}* (otwiera stronę Release w przeglądarce: nic nie jest pobierane ani instalowane
+automatycznie), *{{Skip this version}}* (koniec automatycznych powiadomień o tej wersji) i *{{Later}}*.
+*{{&Help}} → {{Check for updates…}}* sprawdza od razu i zawsze podaje wynik. W
+*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}* opcja *{{Check for updates at startup}}* włącza lub wyłącza
+automatyczne sprawdzanie, a *{{Check now}}* sprawdza od razu.
 
 **Przeniesienie na inny komputer.** *{{&Tools}} → {{Export settings…}}* zapisuje wszystko (historię, zapisane
 wyszukiwania, opcje) w pliku; *{{&Tools}} → {{Import settings…}}* wczytuje go na drugim komputerze.
@@ -399,6 +409,10 @@ wyszukiwania w tym samym folderze są dużo szybsze dzięki pamięci podręcznej
 
 **Przez pomyłkę coś zamieniłem.** Naciśnij **Ctrl+Z** przed zamknięciem programu albo weź pliki z folderu kopii
 zapasowych.
+
+**Wyszła nowa wersja, ale program o tym nie mówi.** Sprawdź, czy *{{Check for updates at startup}}* jest włączone
+(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), albo użyj *{{&Help}} → {{Check for updates…}}*.
+Sprawdzanie wymaga dostępu do internetu i github.com.
 
 **Zgłoszenie problemu lub pomysłu:** otwórz [issue](https://github.com/GualinoStefano/RegexReplacePro/issues) na
 GitHubie.

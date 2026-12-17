@@ -50,6 +50,8 @@ La lingua del programma si cambia quando vuoi da *Visualizza → Lingua*.
 **Cercare da Esplora file (Windows).** In *Strumenti → Impostazioni → Generale* spunta *Menu di Esplora file*.
 Poi puoi fare clic destro su qualsiasi cartella e scegliere *Cerca qui con RegexReplace Pro*.
 
+**Aggiornamenti.** Il programma ti avvisa quando esce una nuova versione: vedi il [capitolo 14](#s14).
+
 <a name="s2"></a>
 
 ## 2. La finestra principale
@@ -325,7 +327,7 @@ Il report contiene sempre tutti i risultati, anche quelli oltre le 300 righe per
 *Strumenti → Impostazioni* (**Ctrl+,**). Ogni modifica vale subito.
 
 - **Generale**: *Editor esterno*, *Cartella di backup*, *Tema*, *Lingua*, *Cache di ricerca*,
-  *Processi di ricerca*, *Menu di Esplora file*.
+  *Processi di ricerca*, *Menu di Esplora file*, *Aggiornamenti*.
 - **Codifica**: i file vengono letti prima come UTF-8; se non va, la codifica viene riconosciuta in
   automatico, oppure il programma prova in ordine le codifiche preferite. Cambiale solo se alcuni file mostrano
   caratteri sbagliati.
@@ -333,6 +335,14 @@ Il report contiene sempre tutti i risultati, anche quelli oltre le 300 righe per
 
 **Temi e lingue.** *Visualizza → Tema* offre più di 70 temi chiari e scuri (passandoci sopra si vede
 l'anteprima); *Visualizza → Lingua* offre 47 lingue. Entrambi possono seguire Windows (*Come Windows*).
+
+**Aggiornamenti.** All'avvio, al massimo una volta al giorno, il programma chiede a GitHub qual è l'ultima Release;
+invia solo il nome e la versione del programma, nessun dato personale. Se la Release è più recente, un messaggio
+propone *Scarica* (apre la pagina della Release nel browser: niente viene scaricato o installato da solo),
+*Salta questa versione* (niente più avvisi automatici per quella versione) e *Più tardi*.
+*Aiuto → Controlla aggiornamenti* controlla subito e dice sempre il risultato. In
+*Strumenti → Impostazioni → Generale → Aggiornamenti*, *Controlla gli aggiornamenti all'avvio* attiva o disattiva il
+controllo automatico, e *Controlla ora* controlla subito.
 
 **Passare a un altro PC.** *Strumenti → Esporta impostazioni* salva tutto (cronologia, ricerche salvate,
 opzioni) in un file; *Strumenti → Importa impostazioni* lo carica sull'altro PC.
@@ -403,6 +413,10 @@ successive nella stessa cartella sono molto più veloci, grazie alla cache di ri
 
 **Ho sostituito qualcosa per errore.** Premi **Ctrl+Z** prima di chiudere il programma, o riprendi i file dalla
 cartella di backup.
+
+**È uscita una nuova versione ma il programma non lo dice.** Controlla che *Controlla gli aggiornamenti all'avvio* sia
+attivo (*Strumenti → Impostazioni → Generale → Aggiornamenti*), oppure usa *Aiuto → Controlla aggiornamenti*. Il
+controllo ha bisogno dell'accesso a internet verso github.com.
 
 **Segnalare un problema o un'idea:** apri una [issue](https://github.com/GualinoStefano/RegexReplacePro/issues)
 su GitHub.
