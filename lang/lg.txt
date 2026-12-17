@@ -328,3 +328,16 @@
 334=Enkyukakyuka %s mu fayiro eno
 335=Fayiro tesobola kusomebwa: %s
 336=Layini %s
+337=Kebera oba waliwo ebipya…
+338=Kikebera oba waliwo ebipya…
+339=Tekisobose kukebera bipya: %s
+340=Olina dda enkyusa esembyeyo (%s).
+341=Waliwo enkyusa empya
+342=RegexReplace Pro %s eriwo (gw’olina ye %s).
+343=Oggule omuko gw’okuwanula?
+344=Wanula
+345=Buuka enkyusa eno
+346=Oluvannyuma
+347=Kebera ebipya ng’otandika
+348=Kebera kati
+349=Ebipya

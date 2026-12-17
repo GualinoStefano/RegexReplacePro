@@ -328,3 +328,16 @@
 334=Nahrazení v tomto souboru: %s
 335=Soubor nelze přečíst: %s
 336=Řádek %s
+337=Zkontrolovat aktualizace…
+338=Kontrola aktualizací…
+339=Aktualizace nelze zkontrolovat: %s
+340=Máte už nejnovější verzi (%s).
+341=Je k dispozici aktualizace
+342=Je k dispozici RegexReplace Pro %s (máte %s).
+343=Otevřít stránku ke stažení?
+344=Stáhnout
+345=Přeskočit tuto verzi
+346=Později
+347=Kontrolovat aktualizace při spuštění
+348=Zkontrolovat nyní
+349=Aktualizace

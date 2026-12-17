@@ -328,3 +328,16 @@
 334=%s atharrachaidhean san fhaidhle seo
 335=Cha ghabh am faidhle a leughadh: %s
 336=Loidhne %s
+337=Thoir sùil airson ùrachaidhean…
+338=A’ toirt sùil airson ùrachaidhean…
+339=Cha b’ urrainn dhuinn sùil a thoirt airson ùrachaidhean: %s
+340=Tha an tionndadh as ùire agad mu thràth (%s).
+341=Tha ùrachadh ri fhaighinn
+342=Tha RegexReplace Pro %s ri fhaighinn (tha %s agad).
+343=A bheil thu airson duilleag na luchdaidh a-nuas fhosgladh?
+344=Luchdaich a-nuas
+345=Leum thairis air an tionndadh seo
+346=Às a dhèidh seo
+347=Thoir sùil airson ùrachaidhean aig an toiseach
+348=Thoir sùil an-dràsta
+349=Ùrachaidhean

@@ -64,6 +64,8 @@ class SettingsGui(QtWidgets.QDialog):
         bottom.addWidget(save)
         lay.addLayout(bottom)
 
+        # abbastanza alta per tutte le righe di General, anche con i testi lunghi di alcune lingue
+        self.resize(self.width(), max(self.height(), self.sizeHint().height()))
         self.tabs.setCurrentIndex(TAB_INDEX.get(tab, 0))
         self._tab_changed(self.tabs.currentIndex())
 
@@ -170,6 +172,14 @@ class SettingsGui(QtWidgets.QDialog):
         self.reviewCheck.setChecked(self.data.get('replace_review') not in (False, 0, '0', 'false', 'False'))
         f.addRow(tr('Replace preview'), self.reviewCheck)
 
+        self.updateCheck = QtWidgets.QCheckBox(tr('Check for updates at startup'))
+        self.updateCheck.setChecked(self.data.get('update_check') not in (False, 0, '0', 'false', 'False'))
+        now = QtWidgets.QPushButton(tr('Check now'))
+        now.clicked.connect(self._check_updates_now)
+        row = self._row(self.updateCheck, now)
+        row.setStretch(0, 1)                 # il pulsante resta della sua misura
+        f.addRow(tr('Updates'), row)
+
         self.explorerCheck = None
         if explorermenu.AVAILABLE:
             self.explorerCheck = QtWidgets.QCheckBox(tr('Right-click a folder to search in it'))
@@ -179,6 +189,11 @@ class SettingsGui(QtWidgets.QDialog):
         self._check_editor()
         self._check_backup()
         return w
+
+    def _check_updates_now(self):
+        main = self.parent()
+        if hasattr(main, 'check_updates'):
+            main.check_updates(manual=True)
 
     def _check_editor(self, *_):
         from SrWidgets.treewidget import resolve_editor
@@ -479,6 +494,7 @@ class SettingsGui(QtWidgets.QDialog):
         self.data['cache_mb'] = self.cacheSpin.value()
         self.data['processes'] = self.procSpin.value()
         self.data['replace_review'] = self.reviewCheck.isChecked()
+        self.data['update_check'] = self.updateCheck.isChecked()
         self.data['auto_encoding'] = '1' if self.autoEnc.isChecked() else '0'
         for i, cb in enumerate(self.encCombos, 1):
             self.data['encoding%d' % i] = cb.currentText().strip()
@@ -495,6 +511,7 @@ class SettingsGui(QtWidgets.QDialog):
         except (TypeError, ValueError):
             pass
         self.reviewCheck.setChecked(self.data.get('replace_review') not in (False, 0, '0', 'false', 'False'))
+        self.updateCheck.setChecked(self.data.get('update_check') not in (False, 0, '0', 'false', 'False'))
         self.autoEnc.setChecked(str(self.data.get('auto_encoding')) == '1')
         for i, cb in enumerate(self.encCombos, 1):
             cb.setCurrentText(self.data.get('encoding%d' % i) or '')

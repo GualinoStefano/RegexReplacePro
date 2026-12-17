@@ -29,6 +29,7 @@ from PySide6 import QtCore, QtGui, QtWidgets  # noqa: E402
 from PySide6.QtCore import Qt  # noqa: E402
 
 import version  # noqa: E402
+import updater  # noqa: E402
 import Modules  # noqa: E402
 import globals  # noqa: E402
 import theme  # noqa: E402
@@ -66,6 +67,11 @@ def scope_options():
         ('pdf', tr('PDF'), tr('Also search PDF files, even if not in the file mask.\n'
                        'Search only: PDF files are never modified by Replace.')),
     )
+
+
+class _UpdateResult(QtCore.QObject):
+    """Risultato del controllo degli aggiornamenti, dal thread alla finestra: (info, errore, a mano)."""
+    ready = QtCore.Signal(object, object, bool)
 
 
 class _TimerLabel(QtWidgets.QLabel):
@@ -576,6 +582,7 @@ class MainWindow(QtWidgets.QMainWindow):
         m.addSeparator()
         act(m, tr('Donate…'), self.donate)
         m.addSeparator()
+        act(m, tr('Check for updates…'), lambda: self.check_updates(manual=True))
         act(m, tr('About'), self.openAboutDialog)
 
         # pulsante "Donate" sempre visibile in alto a destra: apre la pagina Donate di PayPal
@@ -586,6 +593,71 @@ class MainWindow(QtWidgets.QMainWindow):
         self.donateBtn.setCursor(Qt.PointingHandCursor)
         self.donateBtn.clicked.connect(self.donate)
         mb.setCornerWidget(self.donateBtn, Qt.TopRightCorner)
+
+    # ---- aggiornamenti (updater.py)
+    def auto_check_updates(self):
+        """All'avvio: al massimo una volta al giorno, se attivo nelle impostazioni."""
+        if updater.due(Modules.Settings):
+            self.check_updates(manual=False)
+
+    def check_updates(self, manual=True):
+        if getattr(self, '_update_thread', None) is not None and self._update_thread.is_alive():
+            return
+        if not hasattr(self, '_update_result'):
+            self._update_result = _UpdateResult(self)
+            self._update_result.ready.connect(self._updates_checked)
+        if manual:
+            self.statusLabel.setText(tr('Checking for updates…'))
+        sig = self._update_result.ready
+
+        def work():
+            try:
+                sig.emit(updater.fetch_latest(), None, manual)
+            except updater.UpdateError as e:
+                sig.emit(None, str(e), manual)
+        self._update_thread = threading.Thread(target=work, name='update-check', daemon=True)
+        self._update_thread.start()
+
+    def _updates_checked(self, info, error, manual):
+        s = Modules.Settings
+        if info is None:
+            if manual:
+                self.statusLabel.setText('')
+                QtWidgets.QMessageBox.warning(self, tr('Check for updates…').rstrip('…'),
+                                              tr('Could not check for updates: %s') % error)
+            return
+        s['update_last_check'] = int(time.time())
+        newer = updater.is_newer(info['version'])
+        if manual:
+            self.statusLabel.setText('')
+        if not newer:
+            if manual:
+                QtWidgets.QMessageBox.information(self, tr('Check for updates…').rstrip('…'),
+                                                  tr('You have the latest version (%s).') % version.version)
+            return
+        if not manual and str(s['update_skip'] or '') == info['version']:
+            return
+        self._update_notice(info)
+
+    def _update_notice(self, info):
+        box = QtWidgets.QMessageBox(self)
+        box.setIcon(QtWidgets.QMessageBox.Information)
+        box.setWindowTitle(tr('Update available'))
+        box.setText(tr('RegexReplace Pro %s is available (you have %s).') % (info['version'], version.version))
+        box.setInformativeText(tr('Open the download page?'))
+        get = box.addButton(tr('Download'), QtWidgets.QMessageBox.AcceptRole)
+        skip = box.addButton(tr('Skip this version'), QtWidgets.QMessageBox.DestructiveRole)
+        box.addButton(tr('Later'), QtWidgets.QMessageBox.RejectRole)
+        box.setDefaultButton(get)
+        self._update_box = box                # per i test
+        box.exec()
+        self._update_box = None
+        if box.clickedButton() is get:
+            if not QtGui.QDesktopServices.openUrl(QtCore.QUrl(info['url'])):
+                QtWidgets.QMessageBox.information(self, tr('Update available'),
+                                                  tr('Open this address in your browser:\n%s') % info['url'])
+        elif box.clickedButton() is skip:
+            Modules.Settings['update_skip'] = info['version']
 
     def donate(self):
         """Apre nel browser la pagina Donate di PayPal (l'importo si sceglie li')."""
@@ -1561,6 +1633,7 @@ def main():
     window.show()
     # avvia i processi di ricerca in background: la prima ricerca non ne paga l'avvio
     QtCore.QTimer.singleShot(300, window.warm_up_workers)
+    QtCore.QTimer.singleShot(4000, window.auto_check_updates)   # dopo l'avvio, in background
     explorermenu.refresh(tr('Search here with RegexReplace Pro'))
     rc = app.exec()
     # finestra chiusa e impostazioni gia' salvate (closeEvent): si termina subito, senza

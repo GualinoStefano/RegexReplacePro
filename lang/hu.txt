@@ -328,3 +328,16 @@
 334=%s csere ebben a fájlban
 335=A fájl nem olvasható: %s
 336=%s. sor
+337=Frissítések keresése…
+338=Frissítések keresése folyamatban…
+339=Nem sikerült frissítéseket keresni: %s
+340=Már a legújabb verzió van telepítve (%s).
+341=Frissítés érhető el
+342=Elérhető a RegexReplace Pro %s (a tiéd: %s).
+343=Megnyitja a letöltési oldalt?
+344=Letöltés
+345=Verzió kihagyása
+346=Később
+347=Frissítések keresése indításkor
+348=Keresés most
+349=Frissítések

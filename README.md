@@ -66,6 +66,10 @@ can open in the Regex helper with one click.
   cancelling after confirming some files asks whether to replace in those. It works for *Replace all*,
   *Replace in checked* and *Multiple replace*, and can be turned off with its checkbox or in
   *Settings → General*.
+- **Update check**: at startup, at most once a day, the program asks GitHub for the latest Release and, if it is
+  newer, offers to open its download page (*Download*, *Skip this version*, *Later*). Nothing is downloaded or
+  installed automatically, and only the program name and version are sent. *Help → Check for updates…* checks at
+  once; *Settings → General → Updates* turns the automatic check off.
 - **Replace** in all files or only in the checked ones; **Undo** (Ctrl+Z) while the program stays open;
   optional backup copies that keep the folder structure.
 - **Pick individual replacements**: every result line has its own checkbox, and *Replace in checked* replaces only
@@ -259,6 +263,7 @@ python tests\test_features.py
 python tests\test_report.py
 python tests\test_preview.py
 python tests\test_review.py
+python tests\test_updater.py
 ```
 
 ## Project structure
@@ -271,6 +276,7 @@ python tests\test_review.py
 | `SrObjects/` | engine: folder scanning (`grabber`), search/replace (`srcore`), worker processes (`mpworker`) |
 | `SrWidgets/` | results list, fields with history, searchable lists, file filters |
 | `gui/` | preview, built-in editor, settings, saved searches, regex helper and tutorial, about box |
+| `updater.py` | update check (latest GitHub Release) |
 | `explorermenu.py` | File Explorer context menu entry |
 | `modules/settings.py` | reading and writing `settings.dat` (UTF-8) |
 | `textcodec.py` | encoding detection and conversion |
@@ -278,7 +284,7 @@ python tests\test_review.py
 | `lang/` | translations |
 | `installer/` | Inno Setup script, wizard artwork, signing certificate |
 | `tools/` | translation check, icon and artwork generators, signing script |
-| `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`, `test_preview.py`, `test_review.py`) and `make_samples.py` (sample files) |
+| `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`, `test_preview.py`, `test_review.py`, `test_updater.py`) and `make_samples.py` (sample files) |
 | `docs/` | user manual in 47 languages (`MANUAL*.md`, generated from `docs/manual-src` by `tools/make_manuals.py`) and screenshots |
 | `web/donation.html` | PayPal donation page (Italian/English, single file), published at `www.gualino.com/rsr_make_donation.php` (*Help → Donate* and the *Donate* button open PayPal directly) |
 

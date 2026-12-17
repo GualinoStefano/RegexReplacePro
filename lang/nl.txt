@@ -328,3 +328,16 @@
 334=%s vervangingen in dit bestand
 335=Kan het bestand niet lezen: %s
 336=Regel %s
+337=Controleren op updates…
+338=Controleren op updates…
+339=Kan niet controleren op updates: %s
+340=U hebt al de nieuwste versie (%s).
+341=Update beschikbaar
+342=RegexReplace Pro %s is beschikbaar (u hebt %s).
+343=Downloadpagina openen?
+344=Downloaden
+345=Deze versie overslaan
+346=Later
+347=Bij het starten controleren op updates
+348=Nu controleren
+349=Updates

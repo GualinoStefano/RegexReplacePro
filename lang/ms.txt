@@ -328,3 +328,16 @@
 334=%s penggantian dalam fail ini
 335=Tidak dapat membaca fail: %s
 336=Baris %s
+337=Semak kemas kini…
+338=Menyemak kemas kini…
+339=Tidak dapat menyemak kemas kini: %s
+340=Anda sudah mempunyai versi terkini (%s).
+341=Kemas kini tersedia
+342=RegexReplace Pro %s tersedia (anda mempunyai %s).
+343=Buka halaman muat turun?
+344=Muat turun
+345=Langkau versi ini
+346=Kemudian
+347=Semak kemas kini semasa permulaan
+348=Semak sekarang
+349=Kemas kini

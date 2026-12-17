@@ -328,3 +328,16 @@
 334=Pakeitimų šiame faile: %s
 335=Nepavyksta perskaityti failo: %s
 336=Eilutė %s
+337=Ieškoti naujinimų…
+338=Ieškoma naujinimų…
+339=Nepavyko patikrinti naujinimų: %s
+340=Jau turite naujausią versiją (%s).
+341=Yra naujinimas
+342=Yra RegexReplace Pro %s (jūs turite %s).
+343=Atverti atsisiuntimo puslapį?
+344=Atsisiųsti
+345=Praleisti šią versiją
+346=Vėliau
+347=Ieškoti naujinimų paleidžiant
+348=Ieškoti dabar
+349=Naujinimai

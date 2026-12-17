@@ -328,3 +328,16 @@
 334=%s korvausta tässä tiedostossa
 335=Tiedostoa ei voi lukea: %s
 336=Rivi %s
+337=Tarkista päivitykset…
+338=Tarkistetaan päivityksiä…
+339=Päivityksiä ei voitu tarkistaa: %s
+340=Sinulla on jo uusin versio (%s).
+341=Päivitys saatavilla
+342=RegexReplace Pro %s on saatavilla (sinulla on %s).
+343=Avataanko lataussivu?
+344=Lataa
+345=Ohita tämä versio
+346=Myöhemmin
+347=Tarkista päivitykset käynnistettäessä
+348=Tarkista nyt
+349=Päivitykset

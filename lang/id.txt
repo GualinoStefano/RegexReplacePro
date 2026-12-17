@@ -328,3 +328,16 @@
 334=%s penggantian di berkas ini
 335=Tidak dapat membaca berkas: %s
 336=Baris %s
+337=Periksa pembaruan…
+338=Memeriksa pembaruan…
+339=Tidak dapat memeriksa pembaruan: %s
+340=Anda sudah memiliki versi terbaru (%s).
+341=Pembaruan tersedia
+342=RegexReplace Pro %s tersedia (Anda memiliki %s).
+343=Buka halaman unduhan?
+344=Unduh
+345=Lewati versi ini
+346=Nanti
+347=Periksa pembaruan saat mulai
+348=Periksa sekarang
+349=Pembaruan

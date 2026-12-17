@@ -328,3 +328,16 @@
 334=%s erstatningar i denne fila
 335=Kan ikkje lese fila: %s
 336=Linje %s
+337=Sjå etter oppdateringar…
+338=Ser etter oppdateringar…
+339=Kunne ikkje sjå etter oppdateringar: %s
+340=Du har alt den nyaste versjonen (%s).
+341=Oppdatering tilgjengeleg
+342=RegexReplace Pro %s er tilgjengeleg (du har %s).
+343=Opne nedlastingssida?
+344=Last ned
+345=Hopp over denne versjonen
+346=Seinare
+347=Sjå etter oppdateringar ved oppstart
+348=Sjå etter no
+349=Oppdateringar

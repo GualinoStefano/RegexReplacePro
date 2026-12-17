@@ -328,3 +328,16 @@
 334=%s substituições neste arquivo
 335=Não foi possível ler o arquivo: %s
 336=Linha %s
+337=Verificar atualizações…
+338=Verificando atualizações…
+339=Não foi possível verificar atualizações: %s
+340=Você já tem a versão mais recente (%s).
+341=Atualização disponível
+342=RegexReplace Pro %s está disponível (você tem a %s).
+343=Abrir a página de download?
+344=Baixar
+345=Pular esta versão
+346=Mais tarde
+347=Verificar atualizações ao iniciar
+348=Verificar agora
+349=Atualizações

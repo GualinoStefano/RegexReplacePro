@@ -328,3 +328,16 @@
 334=%s thay thế trong tệp này
 335=Không thể đọc tệp: %s
 336=Dòng %s
+337=Kiểm tra cập nhật…
+338=Đang kiểm tra cập nhật…
+339=Không thể kiểm tra cập nhật: %s
+340=Bạn đã có phiên bản mới nhất (%s).
+341=Có bản cập nhật
+342=Đã có RegexReplace Pro %s (bạn đang dùng %s).
+343=Mở trang tải xuống?
+344=Tải xuống
+345=Bỏ qua phiên bản này
+346=Để sau
+347=Kiểm tra cập nhật khi khởi động
+348=Kiểm tra ngay
+349=Cập nhật

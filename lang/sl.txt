@@ -328,3 +328,16 @@
 334=Zamenjave v tej datoteki: %s
 335=Datoteke ni mogoče prebrati: %s
 336=Vrstica %s
+337=Preveri posodobitve…
+338=Preverjanje posodobitev…
+339=Posodobitev ni bilo mogoče preveriti: %s
+340=Že imate najnovejšo različico (%s).
+341=Na voljo je posodobitev
+342=Na voljo je RegexReplace Pro %s (imate %s).
+343=Odprem stran za prenos?
+344=Prenesi
+345=Preskoči to različico
+346=Pozneje
+347=Ob zagonu preveri posodobitve
+348=Preveri zdaj
+349=Posodobitve

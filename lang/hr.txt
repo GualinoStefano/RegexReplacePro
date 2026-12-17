@@ -328,3 +328,16 @@
 334=Zamjene u ovoj datoteci: %s
 335=Datoteku nije moguće pročitati: %s
 336=Redak %s
+337=Provjeri ažuriranja…
+338=Provjera ažuriranja…
+339=Nije moguće provjeriti ažuriranja: %s
+340=Već imate najnoviju verziju (%s).
+341=Dostupno ažuriranje
+342=Dostupan je RegexReplace Pro %s (imate %s).
+343=Otvoriti stranicu za preuzimanje?
+344=Preuzmi
+345=Preskoči ovu verziju
+346=Kasnije
+347=Provjeri ažuriranja pri pokretanju
+348=Provjeri sada
+349=Ažuriranja

@@ -328,3 +328,16 @@
 334=%s erstatninger i denne fil
 335=Filen kan ikke læses: %s
 336=Linje %s
+337=Søg efter opdateringer…
+338=Søger efter opdateringer…
+339=Kunne ikke søge efter opdateringer: %s
+340=Du har allerede den nyeste version (%s).
+341=Opdatering tilgængelig
+342=RegexReplace Pro %s er tilgængelig (du har %s).
+343=Åbn downloadsiden?
+344=Hent
+345=Spring denne version over
+346=Senere
+347=Søg efter opdateringer ved start
+348=Søg nu
+349=Opdateringer

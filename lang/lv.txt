@@ -328,3 +328,16 @@
 334=%s aizstāšanas šajā failā
 335=Nevar nolasīt failu: %s
 336=Rinda %s
+337=Meklēt atjauninājumus…
+338=Meklē atjauninājumus…
+339=Neizdevās meklēt atjauninājumus: %s
+340=Jums jau ir jaunākā versija (%s).
+341=Pieejams atjauninājums
+342=Pieejama RegexReplace Pro %s (jums ir %s).
+343=Atvērt lejupielādes lapu?
+344=Lejupielādēt
+345=Izlaist šo versiju
+346=Vēlāk
+347=Meklēt atjauninājumus startējot
+348=Meklēt tagad
+349=Atjauninājumi

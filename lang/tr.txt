@@ -328,3 +328,16 @@
 334=Bu dosyada %s değiştirme
 335=Dosya okunamıyor: %s
 336=Satır %s
+337=Güncellemeleri denetle…
+338=Güncellemeler denetleniyor…
+339=Güncellemeler denetlenemedi: %s
+340=Zaten en son sürüme sahipsiniz (%s).
+341=Güncelleme var
+342=RegexReplace Pro %s yayımlandı (sizdeki: %s).
+343=İndirme sayfası açılsın mı?
+344=İndir
+345=Bu sürümü atla
+346=Daha sonra
+347=Başlangıçta güncellemeleri denetle
+348=Şimdi denetle
+349=Güncellemeler

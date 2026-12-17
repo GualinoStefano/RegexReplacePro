@@ -326,3 +326,16 @@
 334	%s replacements in this file
 335	Cannot read the file: %s
 336	Line %s
+337	Check for updates…
+338	Checking for updates…
+339	Could not check for updates: %s
+340	You have the latest version (%s).
+341	Update available
+342	RegexReplace Pro %s is available (you have %s).
+343	Open the download page?
+344	Download
+345	Skip this version
+346	Later
+347	Check for updates at startup
+348	Check now
+349	Updates

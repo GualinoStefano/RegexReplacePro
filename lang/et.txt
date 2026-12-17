@@ -328,3 +328,16 @@
 334=%s asendust selles failis
 335=Faili ei saa lugeda: %s
 336=Rida %s
+337=Otsi uuendusi…
+338=Uuenduste otsimine…
+339=Uuendusi ei õnnestunud otsida: %s
+340=Sul on juba uusim versioon (%s).
+341=Uuendus saadaval
+342=RegexReplace Pro %s on saadaval (sul on %s).
+343=Kas avada allalaadimisleht?
+344=Laadi alla
+345=Jäta see versioon vahele
+346=Hiljem
+347=Otsi uuendusi käivitamisel
+348=Otsi kohe
+349=Uuendused

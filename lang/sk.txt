@@ -328,3 +328,16 @@
 334=Nahradenia v tomto súbore: %s
 335=Súbor sa nedá prečítať: %s
 336=Riadok %s
+337=Skontrolovať aktualizácie…
+338=Kontrolujú sa aktualizácie…
+339=Aktualizácie sa nedajú skontrolovať: %s
+340=Máte už najnovšiu verziu (%s).
+341=K dispozícii je aktualizácia
+342=K dispozícii je RegexReplace Pro %s (máte %s).
+343=Otvoriť stránku na stiahnutie?
+344=Stiahnuť
+345=Preskočiť túto verziu
+346=Neskôr
+347=Kontrolovať aktualizácie pri spustení
+348=Skontrolovať teraz
+349=Aktualizácie

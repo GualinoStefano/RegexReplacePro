@@ -328,3 +328,16 @@
 334=%s substitucions en aquest fitxer
 335=No es pot llegir el fitxer: %s
 336=Línia %s
+337=Cerca actualitzacions…
+338=S'estan cercant actualitzacions…
+339=No s'han pogut cercar actualitzacions: %s
+340=Ja teniu la versió més recent (%s).
+341=Actualització disponible
+342=RegexReplace Pro %s està disponible (teniu la %s).
+343=Voleu obrir la pàgina de baixada?
+344=Baixa
+345=Omet aquesta versió
+346=Més tard
+347=Cerca actualitzacions en iniciar
+348=Cerca ara
+349=Actualitzacions
