@@ -314,3 +314,17 @@
 320=Ne pas enregistrer
 321=Lignes %s–%s
 322=Tutoriel sur les expressions régulières
+323=Aperçu du remplacement
+324=Rien à remplacer.
+325=Afficher cet aperçu avant chaque remplacement
+326=Remplacer dans ce fichier
+327=Ignorer ce fichier
+328=Remplacer dans tous les fichiers restants
+329=Remplacer dans les %s fichiers déjà confirmés ?
+330=Ne rien remplacer
+331=Fichier %s sur %s
+332=Fichiers confirmés : %s
+333=1 remplacement dans ce fichier
+334=%s remplacements dans ce fichier
+335=Impossible de lire le fichier : %s
+336=Ligne %s

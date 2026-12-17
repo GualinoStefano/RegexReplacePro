@@ -314,3 +314,17 @@
 320=Non salvare
 321=Righe %s–%s
 322=Tutorial sulle regex
+323=Anteprima della sostituzione
+324=Niente da sostituire.
+325=Mostra questa anteprima prima di ogni sostituzione
+326=Sostituisci in questo file
+327=Salta questo file
+328=Sostituisci in tutti i file rimanenti
+329=Sostituire nei %s file già confermati?
+330=Non sostituire niente
+331=File %s di %s
+332=File confermati: %s
+333=1 sostituzione in questo file
+334=%s sostituzioni in questo file
+335=Impossibile leggere il file: %s
+336=Riga %s

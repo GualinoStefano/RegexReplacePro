@@ -314,3 +314,17 @@
 320=Nie zapisuj
 321=Wiersze %s–%s
 322=Samouczek wyrażeń regularnych
+323=Podgląd zamiany
+324=Nie ma nic do zamiany.
+325=Pokazuj ten podgląd przed każdą zamianą
+326=Zamień w tym pliku
+327=Pomiń ten plik
+328=Zamień we wszystkich pozostałych plikach
+329=Zamienić w już zatwierdzonych plikach (%s)?
+330=Nie zamieniaj niczego
+331=Plik %s z %s
+332=Zatwierdzone pliki: %s
+333=1 zamiana w tym pliku
+334=Zamiany w tym pliku: %s
+335=Nie można odczytać pliku: %s
+336=Wiersz %s

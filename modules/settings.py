@@ -78,6 +78,7 @@ class Module(module_interface.DatabaseModule):
             'report_format': "xlsx",    # ultimo formato scelto in "Export results"
             'saved_searches': [],       # ricerche salvate (gui/savedGui.py)
             'processes': 0,             # processi di ricerca: 0 = automatico, 1 = disattivato
+            'replace_review': True,     # anteprima file per file prima di sostituire (gui/reviewGui.py)
         }
         self.load()
         self._migrate()

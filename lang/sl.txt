@@ -314,3 +314,17 @@
 320=Ne shrani
 321=Vrstice %s–%s
 322=Vodnik po regularnih izrazih
+323=Predogled zamenjave
+324=Ničesar ni za zamenjati.
+325=Pokaži ta predogled pred vsako zamenjavo
+326=Zamenjaj v tej datoteki
+327=Preskoči to datoteko
+328=Zamenjaj v vseh preostalih datotekah
+329=Zamenjam v že potrjenih datotekah (%s)?
+330=Ne zamenjaj ničesar
+331=Datoteka %s od %s
+332=Potrjene datoteke: %s
+333=1 zamenjava v tej datoteki
+334=Zamenjave v tej datoteki: %s
+335=Datoteke ni mogoče prebrati: %s
+336=Vrstica %s

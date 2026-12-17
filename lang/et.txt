@@ -314,3 +314,17 @@
 320=Ära salvesta
 321=Read %s–%s
 322=Regulaaravaldiste õpetus
+323=Asenduse eelvaade
+324=Pole midagi asendada.
+325=Näita seda eelvaadet enne iga asendust
+326=Asenda selles failis
+327=Jäta see fail vahele
+328=Asenda kõigis ülejäänud failides
+329=Kas asendada %s juba kinnitatud failis?
+330=Ära asenda midagi
+331=Fail %s / %s
+332=Kinnitatud failid: %s
+333=1 asendus selles failis
+334=%s asendust selles failis
+335=Faili ei saa lugeda: %s
+336=Rida %s

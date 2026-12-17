@@ -314,3 +314,17 @@
 320=Na sàbhail
 321=Loidhnichean %s–%s
 322=Oideachadh air regex
+323=Ro-shealladh air a’ chur ’na àite
+324=Chan eil dad ri chur ’na àite.
+325=Seall an ro-shealladh seo ro gach cur ’na àite
+326=Cuir ’na àite san fhaidhle seo
+327=Leum thairis air an fhaidhle seo
+328=Cuir ’na àite anns gach faidhle a tha air fhàgail
+329=A bheil thu airson a chur ’na àite anns na %s faidhlichean a chaidh a dhearbhadh mu thràth?
+330=Na cuir dad ’na àite
+331=Faidhle %s à %s
+332=Faidhlichean dearbhte: %s
+333=1 atharrachadh san fhaidhle seo
+334=%s atharrachaidhean san fhaidhle seo
+335=Cha ghabh am faidhle a leughadh: %s
+336=Loidhne %s

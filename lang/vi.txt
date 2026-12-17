@@ -314,3 +314,17 @@
 320=Không lưu
 321=Dòng %s–%s
 322=Hướng dẫn biểu thức chính quy
+323=Xem trước thay thế
+324=Không có gì để thay thế.
+325=Hiện bản xem trước này trước mỗi lần thay thế
+326=Thay thế trong tệp này
+327=Bỏ qua tệp này
+328=Thay thế trong tất cả các tệp còn lại
+329=Thay thế trong %s tệp đã xác nhận?
+330=Không thay thế gì
+331=Tệp %s / %s
+332=Tệp đã xác nhận: %s
+333=1 thay thế trong tệp này
+334=%s thay thế trong tệp này
+335=Không thể đọc tệp: %s
+336=Dòng %s

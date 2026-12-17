@@ -35,7 +35,7 @@ import theme  # noqa: E402
 import explorermenu  # noqa: E402
 import i18n  # noqa: E402
 from i18n import tr  # noqa: E402
-from gui import settingsGui, aboutGui, preview, savedGui, batchGui, regexGui, tutorialGui  # noqa: E402
+from gui import settingsGui, aboutGui, preview, savedGui, batchGui, regexGui, tutorialGui, reviewGui  # noqa: E402
 from SrWidgets import treewidget, combobox, elidedlabel, filefilter, picker  # noqa: E402
 from SrObjects import report, grabber, srcore, mpworker  # noqa: E402
 
@@ -102,6 +102,7 @@ class MainWindow(QtWidgets.QMainWindow):
         self.treeWidget = None             # resta lo stesso anche cambiando lingua
         self._regex = None
         self._batch = None                 # MultiRegex dell'ultima ricerca, se fatta da "Multiple replace"
+        self._review = False               # a ricerca finita: anteprima della sostituzione (gui/reviewGui.py)
         self._searched_in = ''             # cartella dell'ultima ricerca
         self._new_core = None              # crea un motore con i dati dell'ultima ricerca
         self._searched = None              # testo e opzioni dell'ultima ricerca (vedi _search_key)
@@ -879,6 +880,9 @@ class MainWindow(QtWidgets.QMainWindow):
         self._update_timer(final=True)
         self._set_summary()
         self._update_actions()
+        review, self._review = self._review, False
+        if review and core is not None and not core.doReplace and not stopped:
+            QtCore.QTimer.singleShot(0, self._review_all)
 
     def _done_message(self):
         """Esito dell'ultima ricerca o sostituzione, nella lingua corrente."""
@@ -911,11 +915,13 @@ class MainWindow(QtWidgets.QMainWindow):
         opts = self._options()
         return (self.searchInput.currentText(),) + tuple(opts[k] for k, _, _ in search_options())
 
-    def search(self, do_replace=False, files=None, batch=None, selection=None):
+    def search(self, do_replace=False, files=None, batch=None, selection=None, review=False):
         """files: solo questi, senza guardare le cartelle. batch: MultiRegex al posto dei campi
-        Find e Replace. selection: solo i match spuntati (vedi SrCore.selection)."""
+        Find e Replace. selection: solo i match spuntati (vedi SrCore.selection).
+        review: si cerca soltanto, poi l'anteprima file per file decide dove sostituire."""
         if self.srworking:
             return
+        self._review = False
         p_search = self.searchInput.currentText()
         p_path = self.pathInput.currentText().strip()
         if not p_search and batch is None:
@@ -935,7 +941,7 @@ class MainWindow(QtWidgets.QMainWindow):
             if err:
                 QtWidgets.QMessageBox.critical(self, tr('Regular expression'), tr('Invalid expression:\n%s') % err)
                 return
-            err = globals.templateError(rx.getRegex(), rx.getReplace()) if do_replace else ''
+            err = globals.templateError(rx.getRegex(), rx.getReplace()) if do_replace or review else ''
             if err:
                 QtWidgets.QMessageBox.critical(self, tr('Regular expression'), tr('Replace error: %s') % err)
                 return
@@ -948,6 +954,7 @@ class MainWindow(QtWidgets.QMainWindow):
         self._done = None
         self._searched = self._search_key()
         self._searched_in = p_path
+        self._review = review
 
         self.srworking = True
         self._next_flush = 0.0
@@ -998,17 +1005,27 @@ class MainWindow(QtWidgets.QMainWindow):
         if self._streaming:
             self.srcore.start()
 
-    def _confirm_replace(self, what, batch=None, everything=False):
+    def _backup_ok(self):
         bdir = Modules.Settings['backup_dir']
         if bdir and not os.path.isdir(bdir):
             QtWidgets.QMessageBox.critical(self, tr('Backup folder'),
                                            tr('The backup folder in Settings does not exist:\n%s') % bdir)
             return False
-        rep = self.replaceInput.currentText()
+        return True
+
+    def _safety_text(self):
+        bdir = Modules.Settings['backup_dir']
         safety = (tr('A copy of every modified file goes to:\n%s') % bdir) if bdir else \
             tr('No backup folder is set, but you can undo with Ctrl+Z until you close the program.')
         if self.opt['msoffice'].isChecked() or self.opt['pdf'].isChecked():
             safety += tr('\n\nOffice and PDF documents are only searched: they will not be modified.')
+        return safety
+
+    def _confirm_replace(self, what, batch=None, everything=False):
+        if not self._backup_ok():
+            return False
+        rep = self.replaceInput.currentText()
+        safety = self._safety_text()
         if everything and self.treeWidget.hasUnchecked():
             safety += '\n\n' + tr('The unchecked matches will be replaced too. To leave them out use “%s”.') \
                 % tr('Replace in checked')
@@ -1025,8 +1042,41 @@ class MainWindow(QtWidgets.QMainWindow):
         box.exec()
         return box.clickedButton() is ok
 
+    def _run_review(self, entries):
+        """Anteprima file per file: (confermati, tutti senza salti) oppure None se annullata."""
+        if not entries:
+            QtWidgets.QMessageBox.information(self, tr('Replace preview'), tr('Nothing to replace.'))
+            return None
+        dlg = reviewGui.ReplaceReview(self, entries, self._regex, self._preview_replace(), self._safety_text())
+        self._review_dialog = dlg            # per i test
+        ok = dlg.exec() == QtWidgets.QDialog.Accepted and dlg.approved
+        self._review_dialog = None
+        return (dlg.approved, dlg.everything()) if ok else None
+
+    def _review_all(self):
+        """Ricerca di "Replace all" (o di "Multiple replace") finita: anteprima di tutti i file trovati."""
+        entries = [(r, frozenset()) for r in self.treeWidget.source.files if reviewGui.replaceable(r)]
+        res = self._run_review(entries)
+        if res is None:
+            return
+        approved, everything = res
+        if everything:                       # come prima: comprende anche i file oltre la lista
+            self.search(do_replace=True, batch=self._batch)
+        else:
+            self._replace_approved(approved)
+
+    def _replace_approved(self, approved):
+        plan = {(r['path'], r['sub']): (skip, r) for r, skip in approved}
+        files = list(dict.fromkeys(r['path'] for r, _ in approved))
+        self.search(do_replace=True, files=files, batch=self._batch, selection=plan)
+
     def search_replace(self):
-        if self.preview.closeEditor() and self._confirm_replace(tr('in all matching files'), everything=True):
+        if not self.preview.closeEditor():
+            return
+        if reviewGui.enabled():
+            if self._backup_ok():
+                self.search(review=True)     # prima si cerca, poi l'anteprima (_review_all)
+        elif self._confirm_replace(tr('in all matching files'), everything=True):
             self.search(do_replace=True)
 
     def replace_checked(self):
@@ -1041,6 +1091,12 @@ class MainWindow(QtWidgets.QMainWindow):
             # le spunte riguardano i match della ricerca fatta, non quelli del testo nuovo
             QtWidgets.QMessageBox.information(
                 self, tr('Replace'), tr('The search has changed: search again, then choose the matches to replace.'))
+            return
+        if same and reviewGui.enabled():
+            if self._backup_ok():
+                res = self._run_review([(r, skip) for skip, r in plan.values() if reviewGui.replaceable(r)])
+                if res is not None:
+                    self._replace_approved(res[0])
             return
         what = tr('in %s matches of %s files') % (self._n(matches), self._n(len(files))) if same \
             else tr('in the checked files (%s)') % len(files)
@@ -1058,6 +1114,10 @@ class MainWindow(QtWidgets.QMainWindow):
         return dlg
 
     def _run_batch(self, multi, replace):
+        if replace and reviewGui.enabled():
+            if self.preview.closeEditor() and self._backup_ok():
+                self.search(batch=multi, review=True)
+            return
         if not replace or (self.preview.closeEditor()
                            and self._confirm_replace(tr('in all matching files'), multi, True)):
             self.search(do_replace=replace, batch=multi)

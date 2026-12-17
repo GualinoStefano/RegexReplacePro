@@ -314,3 +314,17 @@
 320=Não guardar
 321=Linhas %s–%s
 322=Tutorial de expressões regulares
+323=Pré-visualização da substituição
+324=Nada para substituir.
+325=Mostrar esta pré-visualização antes de cada substituição
+326=Substituir neste ficheiro
+327=Ignorar este ficheiro
+328=Substituir em todos os ficheiros restantes
+329=Substituir nos %s ficheiros já confirmados?
+330=Não substituir nada
+331=Ficheiro %s de %s
+332=Ficheiros confirmados: %s
+333=1 substituição neste ficheiro
+334=%s substituições neste ficheiro
+335=Não é possível ler o ficheiro: %s
+336=Linha %s

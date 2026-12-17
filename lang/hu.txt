@@ -314,3 +314,17 @@
 320=Ne mentse
 321=Sorok: %s–%s
 322=Reguláris kifejezések oktatóanyag
+323=A csere előnézete
+324=Nincs mit cserélni.
+325=Az előnézet megjelenítése minden csere előtt
+326=Csere ebben a fájlban
+327=Fájl kihagyása
+328=Csere az összes hátralévő fájlban
+329=Csere a már jóváhagyott %s fájlban?
+330=Semmit se cseréljen
+331=%s. fájl / %s
+332=Jóváhagyott fájlok: %s
+333=1 csere ebben a fájlban
+334=%s csere ebben a fájlban
+335=A fájl nem olvasható: %s
+336=%s. sor

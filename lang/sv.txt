@@ -314,3 +314,17 @@
 320=Spara inte
 321=Rader %s–%s
 322=Guide till reguljära uttryck
+323=Förhandsvisning av ersättning
+324=Inget att ersätta.
+325=Visa den här förhandsvisningen före varje ersättning
+326=Ersätt i den här filen
+327=Hoppa över den här filen
+328=Ersätt i alla återstående filer
+329=Ersätt i de %s filer som redan bekräftats?
+330=Ersätt ingenting
+331=Fil %s av %s
+332=Bekräftade filer: %s
+333=1 ersättning i den här filen
+334=%s ersättningar i den här filen
+335=Det går inte att läsa filen: %s
+336=Rad %s

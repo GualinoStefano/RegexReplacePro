@@ -166,6 +166,10 @@ class SettingsGui(QtWidgets.QDialog):
         pinfo.setWordWrap(True)
         f.addRow('', pinfo)
 
+        self.reviewCheck = QtWidgets.QCheckBox(tr('Show this preview before every replace'))
+        self.reviewCheck.setChecked(self.data.get('replace_review') not in (False, 0, '0', 'false', 'False'))
+        f.addRow(tr('Replace preview'), self.reviewCheck)
+
         self.explorerCheck = None
         if explorermenu.AVAILABLE:
             self.explorerCheck = QtWidgets.QCheckBox(tr('Right-click a folder to search in it'))
@@ -474,6 +478,7 @@ class SettingsGui(QtWidgets.QDialog):
         self.data['language'] = self.langCombo.currentData() or i18n.DEFAULT_LANGUAGE
         self.data['cache_mb'] = self.cacheSpin.value()
         self.data['processes'] = self.procSpin.value()
+        self.data['replace_review'] = self.reviewCheck.isChecked()
         self.data['auto_encoding'] = '1' if self.autoEnc.isChecked() else '0'
         for i, cb in enumerate(self.encCombos, 1):
             self.data['encoding%d' % i] = cb.currentText().strip()
@@ -489,6 +494,7 @@ class SettingsGui(QtWidgets.QDialog):
             self.procSpin.setValue(int(self.data.get('processes') or 0))
         except (TypeError, ValueError):
             pass
+        self.reviewCheck.setChecked(self.data.get('replace_review') not in (False, 0, '0', 'false', 'False'))
         self.autoEnc.setChecked(str(self.data.get('auto_encoding')) == '1')
         for i, cb in enumerate(self.encCombos, 1):
             cb.setCurrentText(self.data.get('encoding%d' % i) or '')

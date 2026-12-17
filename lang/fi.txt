@@ -314,3 +314,17 @@
 320=Älä tallenna
 321=Rivit %s–%s
 322=Säännöllisten lausekkeiden opas
+323=Korvauksen esikatselu
+324=Ei mitään korvattavaa.
+325=Näytä tämä esikatselu ennen jokaista korvausta
+326=Korvaa tässä tiedostossa
+327=Ohita tämä tiedosto
+328=Korvaa kaikissa jäljellä olevissa tiedostoissa
+329=Korvataanko jo vahvistetuissa %s tiedostossa?
+330=Älä korvaa mitään
+331=Tiedosto %s / %s
+332=Vahvistetut tiedostot: %s
+333=1 korvaus tässä tiedostossa
+334=%s korvausta tässä tiedostossa
+335=Tiedostoa ei voi lukea: %s
+336=Rivi %s

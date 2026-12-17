@@ -73,9 +73,6 @@
 73	About
 74	♥  Donate
 75	Support the development with a PayPal donation
-76	Donate with PayPal
-77	Other amount…
-78	Donation page…
 79	Donate
 80	Open this address in your browser:\n%s
 81	Thank you! PayPal opened in your browser.
@@ -315,3 +312,17 @@
 320	Don't save
 321	Lines %s–%s
 322	Regex tutorial
+323	Replace preview
+324	Nothing to replace.
+325	Show this preview before every replace
+326	Replace in this file
+327	Skip this file
+328	Replace in all remaining files
+329	Replace in the %s files already confirmed?
+330	Replace nothing
+331	File %s of %s
+332	Files confirmed: %s
+333	1 replacement in this file
+334	%s replacements in this file
+335	Cannot read the file: %s
+336	Line %s

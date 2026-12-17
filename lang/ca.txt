@@ -314,3 +314,17 @@
 320=No ho desis
 321=Línies %s–%s
 322=Tutorial d'expressions regulars
+323=Previsualització de la substitució
+324=No hi ha res a substituir.
+325=Mostra aquesta previsualització abans de cada substitució
+326=Substitueix en aquest fitxer
+327=Omet aquest fitxer
+328=Substitueix en tots els fitxers restants
+329=Voleu substituir en els %s fitxers ja confirmats?
+330=No substitueixis res
+331=Fitxer %s de %s
+332=Fitxers confirmats: %s
+333=1 substitució en aquest fitxer
+334=%s substitucions en aquest fitxer
+335=No es pot llegir el fitxer: %s
+336=Línia %s

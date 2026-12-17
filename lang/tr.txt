@@ -314,3 +314,17 @@
 320=Kaydetmeden kapat
 321=Satırlar %s–%s
 322=Düzenli ifadeler eğitimi
+323=Değiştirme önizlemesi
+324=Değiştirilecek bir şey yok.
+325=Her değiştirmeden önce bu önizlemeyi göster
+326=Bu dosyada değiştir
+327=Bu dosyayı atla
+328=Kalan tüm dosyalarda değiştir
+329=Onaylanmış %s dosyada değiştirilsin mi?
+330=Hiçbir şeyi değiştirme
+331=Dosya %s / %s
+332=Onaylanan dosyalar: %s
+333=Bu dosyada 1 değiştirme
+334=Bu dosyada %s değiştirme
+335=Dosya okunamıyor: %s
+336=Satır %s

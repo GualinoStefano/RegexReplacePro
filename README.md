@@ -60,6 +60,12 @@ can open in the Regex helper with one click.
   sheet and cell, slide or page. **Search only**: these files are never modified. The old `.doc .xls .ppt`
   formats and password-protected PDFs are not supported.
 - **Preview** of the file with line numbers and every match, plus a before/after preview of the replacement.
+- **Replace preview**: before anything is written, a window goes through the files one at a time and shows
+  every line as it is (−) and as it will become (+). For each file choose *Replace in this file*,
+  *Skip this file*, *Replace in all remaining files* or *Cancel*; nothing is modified until the end, and
+  cancelling after confirming some files asks whether to replace in those. It works for *Replace all*,
+  *Replace in checked* and *Multiple replace*, and can be turned off with its checkbox or in
+  *Settings → General*.
 - **Replace** in all files or only in the checked ones; **Undo** (Ctrl+Z) while the program stays open;
   optional backup copies that keep the folder structure.
 - **Pick individual replacements**: every result line has its own checkbox, and *Replace in checked* replaces only
@@ -252,6 +258,7 @@ python tests\test_engine.py
 python tests\test_features.py
 python tests\test_report.py
 python tests\test_preview.py
+python tests\test_review.py
 ```
 
 ## Project structure
@@ -271,7 +278,7 @@ python tests\test_preview.py
 | `lang/` | translations |
 | `installer/` | Inno Setup script, wizard artwork, signing certificate |
 | `tools/` | translation check, icon and artwork generators, signing script |
-| `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`, `test_preview.py`) and `make_samples.py` (sample files) |
+| `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`, `test_preview.py`, `test_review.py`) and `make_samples.py` (sample files) |
 | `docs/` | user manual (`MANUAL.md`) and screenshots |
 | `web/donation.html` | PayPal donation page (Italian/English, single file), published at `www.gualino.com/rsr_make_donation.php` (*Help → Donate* and the *Donate* button open PayPal directly) |
 

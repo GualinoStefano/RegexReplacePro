@@ -314,3 +314,17 @@
 320=No guardar
 321=Líneas %s–%s
 322=Tutorial de expresiones regulares
+323=Vista previa del reemplazo
+324=No hay nada que reemplazar.
+325=Mostrar esta vista previa antes de cada reemplazo
+326=Reemplazar en este archivo
+327=Saltar este archivo
+328=Reemplazar en todos los archivos restantes
+329=¿Reemplazar en los %s archivos ya confirmados?
+330=No reemplazar nada
+331=Archivo %s de %s
+332=Archivos confirmados: %s
+333=1 reemplazo en este archivo
+334=%s reemplazos en este archivo
+335=No se puede leer el archivo: %s
+336=Línea %s

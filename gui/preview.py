@@ -206,17 +206,7 @@ class PreviewPane(QtWidgets.QWidget):
 
     # ------------------------------------------------------------ caricamento
     def _read(self, path, sub):
-        if sub:
-            if globals.ZIP_RE.match(path):
-                with zipfile.ZipFile(path) as z:
-                    return z.read(sub)
-            with tarfile.open(path, 'r:*') as t:
-                return t.extractfile(sub).read()
-        if os.path.getsize(path) > MAX_PREVIEW_BYTES:
-            raise OSError('file too large for preview')
-        opener = gzip.open if globals.GZ_RE.match(path) else open
-        with opener(path, 'rb') as f:
-            return f.read()
+        return read_bytes(path, sub)
 
     def _load(self, path, sub):
         key = (path, sub, os.path.getmtime(path) if os.path.exists(path) else 0)
@@ -527,6 +517,42 @@ class PreviewPane(QtWidgets.QWidget):
             '<span style="color:%s">+</span> %s</div>'
             % (mono, c['muted'], escape(tr('Replace preview — line %s') % m[0]), c['error'], before, c['accent'], after))
         self.replaceBox.setVisible(True)
+
+
+READ_ERRORS = (OSError, KeyError, zipfile.BadZipFile, tarfile.TarError, EOFError)
+
+
+def read_bytes(path, sub):
+    """Contenuto di un file, o di un membro (sub) di un archivio zip/tar."""
+    if sub:
+        if globals.ZIP_RE.match(path):
+            with zipfile.ZipFile(path) as z:
+                return z.read(sub)
+        with tarfile.open(path, 'r:*') as t:
+            return t.extractfile(sub).read()
+    if os.path.getsize(path) > MAX_PREVIEW_BYTES:
+        raise OSError('file too large for preview')
+    opener = gzip.open if globals.GZ_RE.match(path) else open
+    with opener(path, 'rb') as f:
+        return f.read()
+
+
+def read_text(path, sub):
+    """Testo decodificato come lo legge il motore (gli offset dei match valgono qui).
+    Errori: READ_ERRORS."""
+    s = Modules.Settings
+    raw, _enc = textcodec.decode_bytes(read_bytes(path, sub), str(s['auto_encoding']) == '1',
+                                       [s['encoding%d' % i] for i in range(1, 5)])
+    return raw
+
+
+def replacement_text(regex, replace, raw, m):
+    """Testo che prende il posto del match m (tupla del motore) in raw; None se il match non c'e' piu'.
+    Errori della sostituzione: re_error_types()."""
+    mo = regex.search(raw, m[5])
+    if not mo or mo.start() != m[5]:
+        return None
+    return replace(mo) if callable(replace) else mo.expand(replace)
 
 
 def re_error_types():

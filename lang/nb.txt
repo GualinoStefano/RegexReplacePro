@@ -314,3 +314,17 @@
 320=Ikke lagre
 321=Linjer %s–%s
 322=Veiledning i regulære uttrykk
+323=Forhåndsvisning av erstatning
+324=Ingenting å erstatte.
+325=Vis denne forhåndsvisningen før hver erstatning
+326=Erstatt i denne filen
+327=Hopp over denne filen
+328=Erstatt i alle gjenværende filer
+329=Erstatte i de %s filene som allerede er bekreftet?
+330=Ikke erstatt noe
+331=Fil %s av %s
+332=Bekreftede filer: %s
+333=1 erstatning i denne filen
+334=%s erstatninger i denne filen
+335=Kan ikke lese filen: %s
+336=Linje %s

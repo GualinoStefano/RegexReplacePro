@@ -314,3 +314,17 @@
 320=Jangan simpan
 321=Baris %s–%s
 322=Tutorial ekspresi reguler
+323=Pratinjau penggantian
+324=Tidak ada yang perlu diganti.
+325=Tampilkan pratinjau ini sebelum setiap penggantian
+326=Ganti di berkas ini
+327=Lewati berkas ini
+328=Ganti di semua berkas yang tersisa
+329=Ganti di %s berkas yang sudah dikonfirmasi?
+330=Jangan ganti apa pun
+331=Berkas %s dari %s
+332=Berkas dikonfirmasi: %s
+333=1 penggantian di berkas ini
+334=%s penggantian di berkas ini
+335=Tidak dapat membaca berkas: %s
+336=Baris %s

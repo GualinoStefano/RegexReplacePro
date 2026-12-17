@@ -15,7 +15,7 @@ sys.path.insert(0, APP)
 LANG_DIR = os.path.join(APP, 'lang')
 SOURCES = ['sr.py', 'theme.py', 'modules/settings.py', 'gui/settingsGui.py', 'gui/preview.py',
            'gui/aboutGui.py', 'gui/notepadGui.py', 'gui/savedGui.py', 'gui/batchGui.py', 'gui/regexGui.py', 'gui/regexhelp.py', 'SrWidgets/filefilter.py', 'SrWidgets/combobox.py', 'SrWidgets/picker.py', 'SrWidgets/treewidget.py',
-           'SrObjects/srcore.py', 'SrObjects/report.py', 'gui/inlineedit.py', 'gui/tutorialGui.py']
+           'SrObjects/srcore.py', 'SrObjects/report.py', 'gui/inlineedit.py', 'gui/tutorialGui.py', 'gui/reviewGui.py']
 PLACEHOLDER = re.compile(r'%(?:\(\w+\))?[-+ #0]*\d*(?:\.\d+)?[sdifr%]')
 
 

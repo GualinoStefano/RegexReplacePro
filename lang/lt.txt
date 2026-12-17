@@ -314,3 +314,17 @@
 320=Neįrašyti
 321=Eilutės %s–%s
 322=Reguliariųjų reiškinių pamoka
+323=Pakeitimo peržiūra
+324=Nėra ką pakeisti.
+325=Rodyti šią peržiūrą prieš kiekvieną pakeitimą
+326=Pakeisti šiame faile
+327=Praleisti šį failą
+328=Pakeisti visuose likusiuose failuose
+329=Pakeisti jau patvirtintuose failuose (%s)?
+330=Nieko nekeisti
+331=Failas %s iš %s
+332=Patvirtinti failai: %s
+333=1 pakeitimas šiame faile
+334=Pakeitimų šiame faile: %s
+335=Nepavyksta perskaityti failo: %s
+336=Eilutė %s

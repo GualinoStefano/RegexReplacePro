@@ -314,3 +314,17 @@
 320=Ne spremaj
 321=Redci %s–%s
 322=Vodič za regularne izraze
+323=Pregled zamjene
+324=Nema ničega za zamjenu.
+325=Prikaži ovaj pregled prije svake zamjene
+326=Zamijeni u ovoj datoteci
+327=Preskoči ovu datoteku
+328=Zamijeni u svim preostalim datotekama
+329=Zamijeniti u već potvrđenim datotekama (%s)?
+330=Ne zamjenjuj ništa
+331=Datoteka %s od %s
+332=Potvrđene datoteke: %s
+333=1 zamjena u ovoj datoteci
+334=Zamjene u ovoj datoteci: %s
+335=Datoteku nije moguće pročitati: %s
+336=Redak %s

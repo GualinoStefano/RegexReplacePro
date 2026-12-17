@@ -314,3 +314,17 @@
 320=Nesaglabāt
 321=Rindas %s–%s
 322=Regulāro izteiksmju pamācība
+323=Aizstāšanas priekšskatījums
+324=Nav ko aizstāt.
+325=Rādīt šo priekšskatījumu pirms katras aizstāšanas
+326=Aizstāt šajā failā
+327=Izlaist šo failu
+328=Aizstāt visos atlikušajos failos
+329=Aizstāt %s jau apstiprinātajos failos?
+330=Neko neaizstāt
+331=Fails %s no %s
+332=Apstiprinātie faili: %s
+333=1 aizstāšana šajā failā
+334=%s aizstāšanas šajā failā
+335=Nevar nolasīt failu: %s
+336=Rinda %s

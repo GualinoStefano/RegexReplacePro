@@ -314,3 +314,17 @@
 320=Gem ikke
 321=Linjer %s–%s
 322=Vejledning i regulære udtryk
+323=Forhåndsvisning af erstatning
+324=Intet at erstatte.
+325=Vis denne forhåndsvisning før hver erstatning
+326=Erstat i denne fil
+327=Spring denne fil over
+328=Erstat i alle resterende filer
+329=Erstat i de %s filer, der allerede er bekræftet?
+330=Erstat intet
+331=Fil %s af %s
+332=Bekræftede filer: %s
+333=1 erstatning i denne fil
+334=%s erstatninger i denne fil
+335=Filen kan ikke læses: %s
+336=Linje %s

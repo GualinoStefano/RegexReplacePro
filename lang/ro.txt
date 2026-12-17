@@ -314,3 +314,17 @@
 320=Nu salva
 321=Liniile %s–%s
 322=Tutorial despre expresii regulate
+323=Previzualizarea înlocuirii
+324=Nimic de înlocuit.
+325=Afișează această previzualizare înainte de fiecare înlocuire
+326=Înlocuiește în acest fișier
+327=Sari peste acest fișier
+328=Înlocuiește în toate fișierele rămase
+329=Înlocuiești în cele %s fișiere deja confirmate?
+330=Nu înlocui nimic
+331=Fișierul %s din %s
+332=Fișiere confirmate: %s
+333=1 înlocuire în acest fișier
+334=%s înlocuiri în acest fișier
+335=Fișierul nu poate fi citit: %s
+336=Linia %s

@@ -314,3 +314,17 @@
 320=Jangan simpan
 321=Baris %s–%s
 322=Tutorial ungkapan nalar
+323=Pratonton penggantian
+324=Tiada apa-apa untuk diganti.
+325=Tunjukkan pratonton ini sebelum setiap penggantian
+326=Ganti dalam fail ini
+327=Langkau fail ini
+328=Ganti dalam semua fail yang tinggal
+329=Ganti dalam %s fail yang sudah disahkan?
+330=Jangan ganti apa-apa
+331=Fail %s daripada %s
+332=Fail disahkan: %s
+333=1 penggantian dalam fail ini
+334=%s penggantian dalam fail ini
+335=Tidak dapat membaca fail: %s
+336=Baris %s

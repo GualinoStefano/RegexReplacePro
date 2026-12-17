@@ -314,3 +314,17 @@
 320=Totereka
 321=Ennyiriri %s–%s
 322=Okuyiga regex
+323=Okulaba nga bw’okyusa
+324=Tewali kya kukyusa.
+325=Laga okulaba kuno nga tonnakyusa buli mulundi
+326=Kyusa mu fayiro eno
+327=Buuka fayiro eno
+328=Kyusa mu fayiro zonna ezisigaddewo
+329=Kyusa mu fayiro %s ezikakasiddwa edda?
+330=Tokyusa kintu kyonna
+331=Fayiro %s ku %s
+332=Fayiro ezikakasiddwa: %s
+333=Enkyukakyuka 1 mu fayiro eno
+334=Enkyukakyuka %s mu fayiro eno
+335=Fayiro tesobola kusomebwa: %s
+336=Layini %s

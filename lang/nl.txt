@@ -314,3 +314,17 @@
 320=Niet opslaan
 321=Regels %s–%s
 322=Handleiding reguliere expressies
+323=Voorbeeld van vervanging
+324=Niets te vervangen.
+325=Dit voorbeeld vóór elke vervanging tonen
+326=Vervangen in dit bestand
+327=Dit bestand overslaan
+328=Vervangen in alle overige bestanden
+329=Vervangen in de %s al bevestigde bestanden?
+330=Niets vervangen
+331=Bestand %s van %s
+332=Bevestigde bestanden: %s
+333=1 vervanging in dit bestand
+334=%s vervangingen in dit bestand
+335=Kan het bestand niet lezen: %s
+336=Regel %s

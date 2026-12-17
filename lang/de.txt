@@ -314,3 +314,17 @@
 320=Nicht speichern
 321=Zeilen %s–%s
 322=Regex-Tutorial
+323=Ersetzungsvorschau
+324=Nichts zu ersetzen.
+325=Diese Vorschau vor jedem Ersetzen anzeigen
+326=In dieser Datei ersetzen
+327=Diese Datei überspringen
+328=In allen übrigen Dateien ersetzen
+329=In den %s bereits bestätigten Dateien ersetzen?
+330=Nichts ersetzen
+331=Datei %s von %s
+332=Bestätigte Dateien: %s
+333=1 Ersetzung in dieser Datei
+334=%s Ersetzungen in dieser Datei
+335=Die Datei kann nicht gelesen werden: %s
+336=Zeile %s

@@ -314,3 +314,17 @@
 320=Neuložiť
 321=Riadky %s–%s
 322=Návod na regulárne výrazy
+323=Ukážka nahradenia
+324=Nie je čo nahradiť.
+325=Zobraziť túto ukážku pred každým nahradením
+326=Nahradiť v tomto súbore
+327=Preskočiť tento súbor
+328=Nahradiť vo všetkých zostávajúcich súboroch
+329=Nahradiť v už potvrdených súboroch (%s)?
+330=Nič nenahrádzať
+331=Súbor %s z %s
+332=Potvrdené súbory: %s
+333=1 nahradenie v tomto súbore
+334=Nahradenia v tomto súbore: %s
+335=Súbor sa nedá prečítať: %s
+336=Riadok %s
