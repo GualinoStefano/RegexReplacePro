@@ -1,4 +1,4 @@
-# RegexReplace Pro 19.12.72
+# RegexReplace Pro 19.12.73
 
 Fast search and replace, with plain text or regular expressions, across folders of text files, inside
 zip/tar archives and in Office and PDF documents (search only), with a live preview and undo.
