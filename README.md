@@ -20,6 +20,9 @@ Ready-made builds are on the [Releases](https://github.com/GualinoStefano/RegexR
 - **Linux**: `.AppImage` (one file: `chmod +x`, then double-click) or `.tar.gz`
 - **macOS**: `.dmg` for Apple Silicon or Intel
 
+New to the program? The **[user manual](docs/MANUAL.md)** explains everything step by step, from the first
+search to regular expressions, multiple replace and undo.
+
 ## Screenshots
 
 **Rename a function in a whole project with a regex.** `getUser(\w+)\(` finds `getUserName(`,
@@ -62,6 +65,12 @@ can open in the Regex helper with one click.
 - **Pick individual replacements**: every result line has its own checkbox, and *Replace in checked* replaces only
   the checked lines. Space and the context menu work on several selected lines. A file that changed after the
   search is left untouched.
+- **Filter results** (box above the results list, Ctrl+Shift+F): while you type, only the files and lines
+  containing that text stay visible. It looks at file paths and at the text of the result lines, ignores case
+  and treats the text literally (no regex); when a file name matches, all its lines stay visible. The filter
+  only changes **what you see**, never what gets replaced: *Replace all* replaces in every matching file, and
+  *Replace in checked* in every checked one, including those the filter is hiding. To leave a file out, untick
+  it and use *Replace in checked*.
 - **Multiple replace** (*A→B* button, Ctrl+M): a find → replace list applied in a single pass to the original
   text, so A→B and B→A swap two words. Regex, match case and whole word are set per row; rows can be pasted
   from Excel or imported and exported as CSV. When two rows overlap, the one that starts first wins, then the
@@ -263,6 +272,7 @@ python tests\test_preview.py
 | `installer/` | Inno Setup script, wizard artwork, signing certificate |
 | `tools/` | translation check, icon and artwork generators, signing script |
 | `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`, `test_preview.py`) and `make_samples.py` (sample files) |
+| `docs/` | user manual (`MANUAL.md`) and screenshots |
 | `web/donation.html` | PayPal donation page (Italian/English, single file), published at `www.gualino.com/rsr_make_donation.php` (*Help → Donate* and the *Donate* button open PayPal directly) |
 
 ## License
