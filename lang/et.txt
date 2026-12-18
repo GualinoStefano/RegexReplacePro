@@ -352,3 +352,15 @@
 360=Siin hoitakse viimaste asendustega muudetud failide originaale: neid saab taastada ka pärast programmi sulgemist.
 361=hiljem muudetud
 362=Failid jäävad nii, nagu on, kuid tagasi võtta enam ei saa.
+363=Lisa
+364=kogu leitud tekst
+365=siit kuni \\E: suurtähed
+366=siit kuni \\E: väiketähed
+367=\\U või \\L lõpp
+368=järgmine täht suureks
+369=järgmine täht väikeseks
+370=loendur: 1, 2, 3… (algab igas failis uuesti)
+371=loendur algusnullidega: 001, 002…
+372=loendur alates 10, sammuga 5
+373=Fail sisaldab ka
+374=Fail ei sisalda

@@ -74,6 +74,10 @@ class Module(module_interface.DatabaseModule):
             'filter_min_mb': 0,         # dimensione minima e massima dei file in MB (0 = nessun limite)
             'filter_max_mb': 0,
             'filter_gitignore': False,  # salta cio' che i file .gitignore escludono
+            'filter_has': "",           # solo file che contengono anche questo testo (SrObjects/condition.py)
+            'filter_lacks': "",         # ... e che non contengono questo
+            'filter_text_icase': False, # i due testi: ignora maiuscole, espressioni regolari
+            'filter_text_regex': False,
             'batch_rules': [],          # elenco di "Multiple replace" (gui/batchGui.py)
             'report_format': "xlsx",    # ultimo formato scelto in "Export results"
             'saved_searches': [],       # ricerche salvate (gui/savedGui.py)

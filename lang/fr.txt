@@ -352,3 +352,15 @@
 360=Les originaux des fichiers modifiés par les derniers remplacements sont conservés ici : vous pouvez les restaurer même après la fermeture du programme.
 361=modifié après
 362=Les fichiers restent tels quels, mais il ne sera plus possible d’annuler.
+363=Insérer
+364=tout le texte trouvé
+365=d’ici à \\E : majuscules
+366=d’ici à \\E : minuscules
+367=fin de \\U ou \\L
+368=lettre suivante en majuscule
+369=lettre suivante en minuscule
+370=compteur : 1, 2, 3… (recommence dans chaque fichier)
+371=compteur avec des zéros devant : 001, 002…
+372=compteur à partir de 10, de 5 en 5
+373=Le fichier contient aussi
+374=Le fichier ne contient pas

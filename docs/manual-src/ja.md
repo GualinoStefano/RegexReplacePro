@@ -129,6 +129,7 @@ Windows ではプログラムは個人の証明書で署名されているため
 - **{{Modified in the last (days)}}**: 最近のファイルだけ;
 - **{{Size at least}} / {{Size at most}}**: 特定のサイズのファイルだけ;
 - **{{Skip what .gitignore excludes}}**: プログラマー向け。プロジェクトの `.gitignore` ファイルに従います。
+- **{{File also contains}} / {{File does not contain}}**: 別の文字列も含むファイル、または含まないファイルだけを検索します。アーカイブでは中の各ファイルに適用されます。
 
 フィルターはクリアするまで (*{{Reset}}*) 有効なままです。ファイルを除外している間は *{{Filters}}* ボタンが強調表示されるので、オンになっていることが常にわかります。
 
@@ -223,6 +224,19 @@ Windows ではプログラムは個人の証明書で署名されているため
 - {{Replace}}: `\4-\3-\2`
 
 置換文字列の `\n` は改行です。*{{Regex}}* がオフのときは、置換文字列は書いたとおりにそのまま使われます。
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** または *.\*?* ボタン)。式を部分ごとに説明し、自分のテキストで試すことができ、ファイルに手を付ける前に置換結果を表示します。左側には、メールアドレス、URL、日付、数値などの既製パターンがあります。
 

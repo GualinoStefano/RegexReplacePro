@@ -142,6 +142,7 @@ Bouton **{{Filters}}** :
 - **{{Modified in the last (days)}}** : seulement les fichiers récents ;
 - **{{Size at least}} / {{Size at most}}** : seulement les fichiers d'une certaine taille ;
 - **{{Skip what .gitignore excludes}}** : pour les programmeurs, suit les fichiers `.gitignore` du projet.
+- **{{File also contains}} / {{File does not contain}}** : cherche seulement dans les fichiers qui contiennent aussi, ou ne contiennent pas, un autre texte ; dans les archives, cela vaut pour chaque fichier contenu.
 
 Les filtres restent actifs jusqu'à ce que vous les effaciez (*{{Reset}}*). Tant qu'ils excluent des fichiers, le
 bouton *{{Filters}}* est mis en évidence : vous savez toujours qu'ils sont actifs.
@@ -259,6 +260,19 @@ groupes entre parenthèses de votre expression, dans l'ordre. Exemple : pour tra
 - {{Replace}} : `\4-\3-\2`
 
 `\n` dans le remplacement est un saut de ligne. Sans *{{Regex}}*, le remplacement est utilisé tel qu'il a été tapé.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** ou le bouton *.\*?*). Explique votre expression morceau par morceau, permet de
 l'essayer sur votre propre texte et montre le résultat du remplacement avant de toucher le moindre fichier. À

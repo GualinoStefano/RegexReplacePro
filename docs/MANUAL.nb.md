@@ -139,6 +139,7 @@ Knappen **Filtre**:
 - **Endret de siste (dagene)**: bare nye filer;
 - **Minste størrelse / Største størrelse**: bare filer av en bestemt størrelse;
 - **Hopp over det .gitignore utelater**: for programmerere, følger prosjektets `.gitignore`-filer.
+- **Filen inneholder også / Filen inneholder ikke**: søker bare i filer som også inneholder, eller ikke inneholder, en annen tekst; i arkiver gjelder det hver fil i arkivet.
 
 Filtrene er aktive til du fjerner dem (*Tilbakestill*). Mens de utelukker filer, er knappen *Filtre* uthevet, så du
 alltid vet at de er på.
@@ -248,6 +249,19 @@ uttrykket ditt, i rekkefølge. Eksempel: for å gjøre `31/12/2026` om til `2026
 - Erstatt: `\4-\3-\2`
 
 `\n` i erstatningen er et linjeskift. Uten *Regex* brukes erstatningen nøyaktig slik den er skrevet.
+
+| Erstatt | |
+|---|---|
+| `\U` | herfra til \E: store bokstaver |
+| `\L` | herfra til \E: små bokstaver |
+| `\E` | slutt på \U eller \L |
+| `\u` | neste bokstav stor |
+| `\l` | neste bokstav liten |
+| `\i` | teller: 1, 2, 3… (starter på nytt i hver fil) |
+| `\i{001}` | teller med nuller foran: 001, 002 |
+| `\i{10,5}` | teller fra 10, 5 om gangen |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Regex-hjelp** (**F2** eller knappen *.\*?*). Forklarer uttrykket ditt bit for bit, lar deg prøve det på din
 egen tekst og viser resultatet av erstatningen før noen fil blir rørt. Til venstre finnes ferdige mønstre for

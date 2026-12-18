@@ -128,6 +128,7 @@ Akatambi **{{Filters}}**:
 - **{{Modified in the last (days)}}**: fayiro empya zokka;
 - **{{Size at least}} / {{Size at most}}**: fayiro ez'obunene obumu zokka;
 - **{{Skip what .gitignore excludes}}**: ku bapulogulaamu, kigoberera fayiro `.gitignore` eza pulojekiti.
+- **{{File also contains}} / {{File does not contain}}**: enoonya mu fayiro zokka ezirimu n'ebigambo ebirala, oba ezitabirimu; mu tterekero kikwata ku buli fayiro erimu.
 
 Filters zisigala nga zikola okutuusa lw'oziggyawo (*{{Reset}}*). Bwe ziba nga ziggyamu fayiro, akatambi *{{Filters}}* kalabika bulungi, n'omanya bulijjo nti zikola.
 
@@ -222,6 +223,19 @@ Ggulawo **{{Regex}}** okukozesa regular expressions (enkola ya `re` eya Python).
 - {{Replace}}: `\4-\3-\2`
 
 `\n` mu kiwandiiko ekiggya ye nkomerero y'olunyiriri. Awatali *{{Regex}}*, ekiwandiiko ekiggya kikozesebwa nga bwe kyawandiikiddwa ddala.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** oba akatambi *.\*?*). Kinnyonnyola expression yo kitundu ku kitundu, kikusobozesa okugigezesa ku kiwandiiko kyo, era kiraga ekivudde mu kukyusa nga fayiro yonna tennakwatibwako. Ku kkono waliwo enkola ezitegekeddwa ez'email, URL, ennaku, ennamba n'ebirala.
 

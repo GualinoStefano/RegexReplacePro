@@ -141,6 +141,7 @@ Butang **Penapis**:
 - **Diubah dalam (hari) terakhir**: hanya fail terkini;
 - **Saiz minimum / Saiz maksimum**: hanya fail dengan saiz tertentu;
 - **Langkau yang dikecualikan .gitignore**: untuk pengatur cara, mengikut fail `.gitignore` projek.
+- **Fail juga mengandungi / Fail tidak mengandungi**: hanya mencari dalam fail yang juga mengandungi, atau tidak mengandungi, teks lain; dalam arkib ini terpakai pada setiap fail di dalamnya.
 
 Penapis kekal aktif sehingga anda mengosongkannya (*Tetapkan semula*). Selagi penapis mengecualikan fail, butang
 *Penapis* diserlahkan, jadi anda sentiasa tahu ia sedang aktif.
@@ -254,6 +255,19 @@ kumpulan dalam kurungan dalam ungkapan anda, mengikut urutan. Contoh: untuk menu
 - Ganti: `\4-\3-\2`
 
 `\n` dalam penggantian ialah hujung baris. Tanpa *Regex*, penggantian digunakan tepat seperti yang ditulis.
+
+| Ganti | |
+|---|---|
+| `\U` | dari sini hingga \E: huruf besar |
+| `\L` | dari sini hingga \E: huruf kecil |
+| `\E` | akhir \U atau \L |
+| `\u` | huruf seterusnya huruf besar |
+| `\l` | huruf seterusnya huruf kecil |
+| `\i` | pembilang: 1, 2, 3… (bermula semula dalam setiap fail) |
+| `\i{001}` | pembilang dengan sifar di hadapan: 001, 002 |
+| `\i{10,5}` | pembilang dari 10, bertambah 5 setiap kali |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Bantuan regex** (**F2** atau butang *.\*?*). Menerangkan ungkapan anda sedikit demi sedikit, membolehkan anda
 mencubanya pada teks anda sendiri, dan memaparkan hasil penggantian sebelum mana-mana fail disentuh. Di sebelah kiri

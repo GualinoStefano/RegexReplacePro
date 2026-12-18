@@ -1,4 +1,4 @@
-# RegexReplace Pro 19.12.75
+# RegexReplace Pro 19.12.76
 
 Fast search and replace, with plain text or regular expressions, across folders of text files, inside
 zip/tar archives and in Office and PDF documents (search only), with a live preview and undo.
@@ -53,6 +53,10 @@ can open in the Regex helper with one click.
 
 - **Search** for plain text, whole words or regular expressions (Python `re`). In the replacement,
   `\1` is the whole match and `\2`, `\3`… are the groups of the expression.
+- **Case and counters in the replacement** (*Regex* on): `\U…\E` uppercase, `\L…\E` lowercase, `\u` and `\l` only the
+  next letter, `\i` a counter (`\i{001}` with leading zeros, `\i{10,5}` from 10 in steps of 5). For example
+  `\w+` → `\u\L\1` turns `anna ROSSI` into `Anna Rossi`. The counter restarts in each file and, in *Multiple
+  replace*, each row has its own. The *Insert* button of the Regex helper lists them all.
 - **File masks** (`*.py;*.php`) and **Exclude** for folders to skip (`.git`, `node_modules`, …).
 - **Archives**: search and replace inside `.zip`, `.tar`, `.tar.gz`, `.tgz` and `.tar.bz2`.
 - **Documents** (*Office* and *PDF* options): search inside Word, Excel and PowerPoint (`.docx .xlsx .pptx`,
@@ -96,6 +100,8 @@ can open in the Regex helper with one click.
   their original encoding and with their original line endings.
 - **Filters** by file date and size (*Filters* button). They stay active until cleared, and the button is
   highlighted while they are excluding files.
+- **Conditions on the content** (in *Filters*): search only files that also contain another text, or that do not
+  contain it, as plain text or regex. Inside archives the condition applies to each file. *Replace all* follows it too.
 - **`.gitignore`** support (in *Filters*): skips whatever `.gitignore` files exclude, including those in the
   repository's parent folders and `.git/info/exclude`, but not the user's global ignore file.
 - **Saved searches** (star button, *Search → Saved searches*, Ctrl+S / Ctrl+O): text, replacement, folder,
@@ -152,6 +158,7 @@ as the window. `rdr --help` lists every option.
     rdr -E "\bv\d+\.\d+" . -o versions.xlsx -o versions.html  regex, with two reports
     rdr "old" . -r "new"                                     preview only
     rdr "old" . -r "new" --apply --backup D:\copies          replace, keeping copies of the originals
+    rdr "foo" . --contains "import x" --not-contains "skip"  only files with one text and without the other
     rdr --rules words.csv C:\texts --apply                   list exported from "Multiple replace"
     rdr --saved "Name" -o report.csv                         a search saved in the program
 
@@ -272,6 +279,7 @@ python tests\test_report.py
 python tests\test_preview.py
 python tests\test_review.py
 python tests\test_replacelog.py
+python tests\test_replace_syntax.py
 python tests\test_updater.py
 ```
 
@@ -293,7 +301,7 @@ python tests\test_updater.py
 | `lang/` | translations |
 | `installer/` | Inno Setup script, wizard artwork, signing certificate |
 | `tools/` | translation check, icon and artwork generators, signing script |
-| `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`, `test_preview.py`, `test_review.py`, `test_replacelog.py`, `test_updater.py`) and `make_samples.py` (sample files) |
+| `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`, `test_preview.py`, `test_review.py`, `test_replacelog.py`, `test_replace_syntax.py`, `test_updater.py`) and `make_samples.py` (sample files) |
 | `docs/` | user manual in 47 languages (`MANUAL*.md`, generated from `docs/manual-src` by `tools/make_manuals.py`) and screenshots |
 | `web/donation.html` | PayPal donation page (Italian/English, single file), published at `www.gualino.com/rsr_make_donation.php` (*Help → Donate* and the *Donate* button open PayPal directly) |
 

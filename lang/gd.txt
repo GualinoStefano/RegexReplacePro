@@ -352,3 +352,15 @@
 360=Thèid na faidhlichean tùsail a dh’atharraich na cuir an àite mu dheireadh a ghleidheadh an-seo: faodaidh tu an aiseag fiù ’s às dèidh am prògram a dhùnadh.
 361=air atharrachadh às dèidh sin
 362=Fanaidh na faidhlichean mar a tha iad, ach cha ghabh a neo-dhèanamh tuilleadh.
+363=Cuir a-steach
+364=an teacsa gu lèir a chaidh a lorg
+365=bho seo gu \\E: litrichean mòra
+366=bho seo gu \\E: litrichean beaga
+367=deireadh \\U no \\L
+368=an ath litir mòr
+369=an ath litir beag
+370=cunntair: 1, 2, 3… (tòisichidh e às ùr anns gach faidhle)
+371=cunntair le neoinean air thoiseach: 001, 002…
+372=cunntair bho 10, 5 aig an aon àm
+373=Tha seo san fhaidhle cuideachd
+374=Chan eil seo san fhaidhle

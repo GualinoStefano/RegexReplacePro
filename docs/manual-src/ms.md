@@ -141,6 +141,7 @@ Butang **{{Filters}}**:
 - **{{Modified in the last (days)}}**: hanya fail terkini;
 - **{{Size at least}} / {{Size at most}}**: hanya fail dengan saiz tertentu;
 - **{{Skip what .gitignore excludes}}**: untuk pengatur cara, mengikut fail `.gitignore` projek.
+- **{{File also contains}} / {{File does not contain}}**: hanya mencari dalam fail yang juga mengandungi, atau tidak mengandungi, teks lain; dalam arkib ini terpakai pada setiap fail di dalamnya.
 
 Penapis kekal aktif sehingga anda mengosongkannya (*{{Reset}}*). Selagi penapis mengecualikan fail, butang
 *{{Filters}}* diserlahkan, jadi anda sentiasa tahu ia sedang aktif.
@@ -254,6 +255,19 @@ kumpulan dalam kurungan dalam ungkapan anda, mengikut urutan. Contoh: untuk menu
 - {{Replace}}: `\4-\3-\2`
 
 `\n` dalam penggantian ialah hujung baris. Tanpa *{{Regex}}*, penggantian digunakan tepat seperti yang ditulis.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** atau butang *.\*?*). Menerangkan ungkapan anda sedikit demi sedikit, membolehkan anda
 mencubanya pada teks anda sendiri, dan memaparkan hasil penggantian sebelum mana-mana fail disentuh. Di sebelah kiri

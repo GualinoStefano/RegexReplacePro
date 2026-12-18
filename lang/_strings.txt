@@ -350,3 +350,15 @@
 360	The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.
 361	changed afterwards
 362	The files stay as they are, but you can no longer undo.
+363	Insert
+364	the whole match
+365	from here to \\E: uppercase
+366	from here to \\E: lowercase
+367	end of \\U or \\L
+368	next letter uppercase
+369	next letter lowercase
+370	counter: 1, 2, 3… (restarts in each file)
+371	counter with leading zeros: 001, 002…
+372	counter from 10, adding 5 each time
+373	File also contains
+374	File does not contain

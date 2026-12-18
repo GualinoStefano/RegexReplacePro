@@ -140,6 +140,7 @@ Przycisk **{{Filters}}**:
 - **{{Modified in the last (days)}}**: tylko nowsze pliki;
 - **{{Size at least}} / {{Size at most}}**: tylko pliki o określonym rozmiarze;
 - **{{Skip what .gitignore excludes}}**: dla programistów, uwzględnia pliki `.gitignore` projektu.
+- **{{File also contains}} / {{File does not contain}}**: szuka tylko w plikach, które zawierają także inny tekst albo go nie zawierają; w archiwach dotyczy to każdego pliku w środku.
 
 Filtry pozostają aktywne, dopóki ich nie wyczyścisz (*{{Reset}}*). Gdy wykluczają pliki, przycisk *{{Filters}}* jest
 wyróżniony, więc zawsze wiesz, że są włączone.
@@ -250,6 +251,19 @@ Twojego wyrażenia, po kolei. Przykład: aby zmienić `31/12/2026` na `2026-12-3
 - {{Replace}}: `\4-\3-\2`
 
 `\n` w zamianie to nowy wiersz. Bez *{{Regex}}* tekst zamiany jest używany dokładnie tak, jak go wpisano.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** lub przycisk *.\*?*). Objaśnia wyrażenie kawałek po kawałku, pozwala wypróbować je na
 własnym tekście i pokazuje wynik zamiany, zanim jakikolwiek plik zostanie zmieniony. Po lewej są gotowe wzorce dla

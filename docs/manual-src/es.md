@@ -141,6 +141,7 @@ Botón **{{Filters}}**:
 - **{{Modified in the last (days)}}**: solo archivos recientes;
 - **{{Size at least}} / {{Size at most}}**: solo archivos de cierto tamaño;
 - **{{Skip what .gitignore excludes}}**: para programadores, sigue los archivos `.gitignore` del proyecto.
+- **{{File also contains}} / {{File does not contain}}**: busca solo en los archivos que también contienen, o que no contienen, otro texto; en los comprimidos se aplica a cada archivo contenido.
 
 Los filtros siguen activos hasta que los borres (*{{Reset}}*). Mientras excluyen archivos, el botón *{{Filters}}*
 aparece resaltado, así siempre sabes que están activos.
@@ -256,6 +257,19 @@ paréntesis de tu expresión, en orden. Ejemplo: para convertir `31/12/2026` en 
 - {{Replace}}: `\4-\3-\2`
 
 `\n` en el reemplazo es un salto de línea. Sin *{{Regex}}*, el reemplazo se usa exactamente como se escribió.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** o el botón *.\*?*). Explica tu expresión parte por parte, te deja probarla con tu
 propio texto y muestra el resultado del reemplazo antes de tocar ningún archivo. A la izquierda hay patrones

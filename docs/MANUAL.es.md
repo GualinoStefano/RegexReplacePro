@@ -141,6 +141,7 @@ Botón **Filtros**:
 - **Modificados en los últimos (días)**: solo archivos recientes;
 - **Tamaño mínimo / Tamaño máximo**: solo archivos de cierto tamaño;
 - **Omitir lo que excluye .gitignore**: para programadores, sigue los archivos `.gitignore` del proyecto.
+- **El archivo también contiene / El archivo no contiene**: busca solo en los archivos que también contienen, o que no contienen, otro texto; en los comprimidos se aplica a cada archivo contenido.
 
 Los filtros siguen activos hasta que los borres (*Restablecer*). Mientras excluyen archivos, el botón *Filtros*
 aparece resaltado, así siempre sabes que están activos.
@@ -256,6 +257,19 @@ paréntesis de tu expresión, en orden. Ejemplo: para convertir `31/12/2026` en 
 - Reemplazar: `\4-\3-\2`
 
 `\n` en el reemplazo es un salto de línea. Sin *Regex*, el reemplazo se usa exactamente como se escribió.
+
+| Reemplazar | |
+|---|---|
+| `\U` | desde aquí hasta \E: mayúsculas |
+| `\L` | desde aquí hasta \E: minúsculas |
+| `\E` | fin de \U o \L |
+| `\u` | letra siguiente en mayúscula |
+| `\l` | letra siguiente en minúscula |
+| `\i` | contador: 1, 2, 3… (vuelve a empezar en cada archivo) |
+| `\i{001}` | contador con ceros a la izquierda: 001, 002 |
+| `\i{10,5}` | contador desde 10, de 5 en 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Ayuda para regex** (**F2** o el botón *.\*?*). Explica tu expresión parte por parte, te deja probarla con tu
 propio texto y muestra el resultado del reemplazo antes de tocar ningún archivo. A la izquierda hay patrones

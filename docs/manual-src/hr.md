@@ -140,6 +140,7 @@ Gumb **{{Filters}}**:
 - **{{Modified in the last (days)}}**: samo novije datoteke;
 - **{{Size at least}} / {{Size at most}}**: samo datoteke određene veličine;
 - **{{Skip what .gitignore excludes}}**: za programere, prati datoteke `.gitignore` projekta.
+- **{{File also contains}} / {{File does not contain}}**: traži samo u datotekama koje sadrže i drugi tekst ili ga ne sadrže; u arhivama to vrijedi za svaku datoteku u njima.
 
 Filtri ostaju aktivni dok ih ne poništite (*{{Reset}}*). Dok isključuju datoteke, gumb *{{Filters}}* je istaknut,
 pa uvijek znate da su uključeni.
@@ -252,6 +253,19 @@ izraza, redom. Primjer: da biste `31/12/2026` pretvorili u `2026-12-31`:
 - {{Replace}}: `\4-\3-\2`
 
 `\n` u zamjeni je prijelom retka. Bez *{{Regex}}* zamjena se koristi točno onako kako je upisana.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** ili gumb *.\*?*). Objašnjava vaš izraz dio po dio, omogućuje da ga isprobate na svom
 tekstu i prikazuje rezultat zamjene prije nego što se dira ijedna datoteka. Lijevo su gotovi uzorci za adrese

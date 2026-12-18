@@ -80,6 +80,7 @@ class SrCore(QtCore.QThread):
         # sostituzione solo dei match spuntati: {(percorso, membro dell'archivio): (esclusi, risultato)}
         # esclusi = indici dei match da lasciare come sono; -1 = quelli oltre la lista mostrata
         self.selection = None
+        self.condition = None       # condition.Condition: solo i file che contengono (o no) un altro testo
         s = Modules.Settings
         self.backup_dir = (s['backup_dir'] or '').strip()
         self.auto_encoding = str(s['auto_encoding']) == '1'
@@ -187,6 +188,9 @@ class SrCore(QtCore.QThread):
         """Cerca nel testo e accoda il risultato. Ritorna il numero di match."""
         count, matches = mpworker.search_text(self.regex, text, self._check_stop, self._store())
         self._found = None
+        # (con una selezione i file sono gia' stati scelti: le condizioni non contano piu')
+        if count and self.condition is not None and self.selection is None and not self.condition.ok(text):
+            return 0
         if count:
             self._found = self._account(mpworker.make_result(fname, sub_name, count, encoding, matches))
         return count
@@ -194,12 +198,12 @@ class SrCore(QtCore.QThread):
     def _substitute(self, text, skipped=None, track=0):
         """Sostituisce i match (tranne quelli con skipped(i) vero).
         -> (testo nuovo, sostituzioni, inizio e fine nel testo nuovo dei primi `track` sostituiti)"""
-        replace = self.replace
+        replace = globals.begin(self.replace)     # i contatori ripartono in ogni file
         out, last, n, pos, spans = [], 0, 0, 0, array('q')
         for i, m in enumerate(self.regex.finditer(text)):
             if skipped is not None and skipped(i):
                 continue
-            rep = replace(m) if callable(replace) else m.expand(replace)
+            rep = replace(m)
             pos += m.start() - last
             if n < track:
                 spans.extend((pos, pos + len(rep)))
@@ -324,7 +328,7 @@ class SrCore(QtCore.QThread):
         """Documento Office/PDF: testo estratto e cercato (mai modificato)."""
         try:
             r = mpworker.search_document(path, self.stats.get(path), self.regex, CACHE, self._check_stop,
-                                         self._store())
+                                         self._store(), self.condition)
         except docreader.DocumentError as e:
             self._error(path, e)
             return
@@ -485,7 +489,7 @@ class SrCore(QtCore.QThread):
         import queue as _q
         self.used_pool = True
         job = pool.new_job({
-            'regex': self.regex, 'auto': self.auto_encoding, 'candidates': self.candidates,
+            'regex': self.regex, 'condition': self.condition, 'auto': self.auto_encoding, 'candidates': self.candidates,
             'office': self.office, 'pdf': self.pdf, 'per_file': self.max_per_file,
             'cache_bytes': self.cache_bytes // pool.n, 'sig': (self.auto_encoding, tuple(self.candidates)),
         })

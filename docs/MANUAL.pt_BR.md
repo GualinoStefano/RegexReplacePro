@@ -142,6 +142,7 @@ Botão **Filtros**:
 - **Modificados nos últimos (dias)**: só arquivos recentes;
 - **Tamanho mínimo / Tamanho máximo**: só arquivos de certo tamanho;
 - **Ignorar o que o .gitignore exclui**: para programadores, segue os arquivos `.gitignore` do projeto.
+- **O arquivo também contém / O arquivo não contém**: pesquisa somente nos arquivos que também contêm, ou que não contêm, outro texto; em arquivos compactados vale para cada arquivo contido.
 
 Os filtros continuam ativos até você limpá-los (*Restaurar*). Enquanto excluem arquivos, o botão *Filtros*
 fica destacado, para você saber sempre que estão ativos.
@@ -257,6 +258,19 @@ parênteses da sua expressão, em ordem. Exemplo: para transformar `31/12/2026` 
 - Substituir: `\4-\3-\2`
 
 `\n` na substituição é uma quebra de linha. Sem *Regex*, a substituição é usada exatamente como foi digitada.
+
+| Substituir | |
+|---|---|
+| `\U` | daqui até \E: maiúsculas |
+| `\L` | daqui até \E: minúsculas |
+| `\E` | fim de \U ou \L |
+| `\u` | próxima letra maiúscula |
+| `\l` | próxima letra minúscula |
+| `\i` | contador: 1, 2, 3… (recomeça em cada arquivo) |
+| `\i{001}` | contador com zeros à esquerda: 001, 002 |
+| `\i{10,5}` | contador a partir de 10, de 5 em 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Ajuda para regex** (**F2** ou o botão *.\*?*). Explica sua expressão parte por parte, deixa você testá-la no seu
 próprio texto e mostra o resultado da substituição antes de mexer em qualquer arquivo. À esquerda há padrões

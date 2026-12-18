@@ -352,3 +352,15 @@
 360=Šeit tiek glabāti pēdējo aizstāšanu mainīto failu oriģināli: tos var atjaunot arī pēc programmas aizvēršanas.
 361=mainīts vēlāk
 362=Faili paliek tādi, kādi ir, bet atsaukt vairs nevarēs.
+363=Ievietot
+364=viss atrastais teksts
+365=no šejienes līdz \\E: lielie burti
+366=no šejienes līdz \\E: mazie burti
+367=\\U vai \\L beigas
+368=nākamais burts lielais
+369=nākamais burts mazais
+370=skaitītājs: 1, 2, 3… (katrā failā sākas no jauna)
+371=skaitītājs ar nullēm priekšā: 001, 002…
+372=skaitītājs no 10, ik pa 5
+373=Failā ir arī
+374=Failā nav

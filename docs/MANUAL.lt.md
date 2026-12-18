@@ -141,6 +141,7 @@ Mygtukas **Filtrai**:
 - **Pakeisti per paskutines (dienas)**: tik nauji failai;
 - **Mažiausias dydis / Didžiausias dydis**: tik tam tikro dydžio failai;
 - **Praleisti tai, ką atmeta .gitignore**: programuotojams, laikosi projekto `.gitignore` failų.
+- **Faile taip pat yra / Faile nėra**: ieško tik failuose, kuriuose taip pat yra arba nėra kito teksto; archyvuose tai taikoma kiekvienam juose esančiam failui.
 
 Filtrai lieka galioti, kol juos išvalysite (*Atstatyti*). Kol jie atmeta failus, mygtukas *Filtrai* paryškintas,
 todėl visada žinote, kad jie įjungti.
@@ -251,6 +252,19 @@ skliaustuose esančios grupės iš eilės. Pavyzdys: norėdami `31/12/2026` pave
 - Pakeisti: `\4-\3-\2`
 
 Pakeitime `\n` reiškia eilutės pabaigą. Be *Regex* pakeitimas naudojamas tiksliai taip, kaip parašytas.
+
+| Pakeisti | |
+|---|---|
+| `\U` | nuo čia iki \E: didžiosios raidės |
+| `\L` | nuo čia iki \E: mažosios raidės |
+| `\E` | \U arba \L pabaiga |
+| `\u` | kita raidė didžioji |
+| `\l` | kita raidė mažoji |
+| `\i` | skaitiklis: 1, 2, 3… (kiekviename faile iš naujo) |
+| `\i{001}` | skaitiklis su nuliais priekyje: 001, 002 |
+| `\i{10,5}` | skaitiklis nuo 10, kas 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Regex pagalba** (**F2** arba mygtukas *.\*?*). Paaiškina reiškinį dalimis, leidžia jį išbandyti su savo tekstu ir
 parodo keitimo rezultatą prieš paliečiant bet kurį failą. Kairėje yra paruošti šablonai el. pašto adresams, URL,

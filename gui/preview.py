@@ -497,7 +497,7 @@ class PreviewPane(QtWidgets.QWidget):
             self.replaceBox.setVisible(False)
             return
         try:
-            new = replace(mo) if callable(replace) else mo.expand(replace)
+            new = _nth_text(regex, replace, self._raw, mo)
         except (re_error_types()) as e:
             self.replaceBox.setText('<span style="color:%s">%s</span>'
                                     % (theme.C['error'], escape(tr('Replace error: %s') % e)))
@@ -546,13 +546,25 @@ def read_text(path, sub):
     return raw
 
 
+def _nth_text(regex, replace, raw, mo):
+    """Sostituzione del match mo; con un contatore prima si contano i match che lo precedono."""
+    fn = globals.begin(replace)
+    if getattr(fn, 'counts', False):
+        for other in regex.finditer(raw):
+            if other.start() >= mo.start():
+                break
+            fn(other)
+    return fn(mo)
+
+
 def replacement_text(regex, replace, raw, m):
     """Testo che prende il posto del match m (tupla del motore) in raw; None se il match non c'e' piu'.
+    replace: funzione di globals.begin, la stessa per tutti i match del file, chiamata in ordine.
     Errori della sostituzione: re_error_types()."""
     mo = regex.search(raw, m[5])
     if not mo or mo.start() != m[5]:
         return None
-    return replace(mo) if callable(replace) else mo.expand(replace)
+    return replace(mo)
 
 
 def re_error_types():

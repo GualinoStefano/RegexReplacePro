@@ -141,6 +141,7 @@ Schaltfläche **Filter**:
 - **Geändert in den letzten (Tagen)**: nur neuere Dateien;
 - **Größe mindestens / Größe höchstens**: nur Dateien einer bestimmten Größe;
 - **Überspringen, was .gitignore ausschließt**: für Programmierer, folgt den `.gitignore`-Dateien des Projekts.
+- **Datei enthält auch / Datei enthält nicht**: durchsucht nur Dateien, die auch einen anderen Text enthalten oder ihn nicht enthalten; in Archiven gilt das für jede enthaltene Datei.
 
 Die Filter bleiben aktiv, bis du sie zurücksetzt (*Zurücksetzen*). Solange sie Dateien ausschließen, ist die
 Schaltfläche *Filter* hervorgehoben, damit du immer weißt, dass sie aktiv sind.
@@ -258,6 +259,19 @@ Klammern deines Ausdrucks, der Reihe nach. Beispiel: um `31/12/2026` in `2026-12
 
 `\n` in der Ersetzung ist ein Zeilenumbruch. Ohne *Regex* wird die Ersetzung genau so verwendet, wie sie
 eingegeben wurde.
+
+| Ersetzen | |
+|---|---|
+| `\U` | von hier bis \E: Großbuchstaben |
+| `\L` | von hier bis \E: Kleinbuchstaben |
+| `\E` | Ende von \U oder \L |
+| `\u` | nächster Buchstabe groß |
+| `\l` | nächster Buchstabe klein |
+| `\i` | Zähler: 1, 2, 3… (beginnt in jeder Datei neu) |
+| `\i{001}` | Zähler mit führenden Nullen: 001, 002 |
+| `\i{10,5}` | Zähler ab 10, in Fünferschritten |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Regex-Hilfe** (**F2** oder die Schaltfläche *.\*?*). Erklärt deinen Ausdruck Stück für Stück, lässt ihn an
 deinem eigenen Text ausprobieren und zeigt das Ergebnis der Ersetzung, bevor eine Datei angefasst wird. Links gibt

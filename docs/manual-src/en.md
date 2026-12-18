@@ -140,6 +140,7 @@ modified**: replacements skip them, and the program says so.
 - **{{Modified in the last (days)}}**: only recent files;
 - **{{Size at least}} / {{Size at most}}**: only files of a certain size;
 - **{{Skip what .gitignore excludes}}**: for programmers, follows the `.gitignore` files of the project.
+- **{{File also contains}} / {{File does not contain}}**: searches only files that also contain, or do not contain, another text; inside archives it applies to each file they contain.
 
 Filters stay active until you clear them (*{{Reset}}*). While they are excluding files the *{{Filters}}* button
 is highlighted, so you always know they are on.
@@ -252,6 +253,19 @@ brackets of your expression, in order. Example: to turn `31/12/2026` into `2026-
 - {{Replace}}: `\4-\3-\2`
 
 `\n` in the replacement is a line break. Without *{{Regex}}*, the replacement is used exactly as typed.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** or the *.\*?* button). Explains your expression part by part, lets you try it on
 your own text and shows the result of the replacement before you touch any file. On the left there are

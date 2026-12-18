@@ -352,3 +352,15 @@
 360=Bản gốc của các tệp bị những lần thay thế gần đây thay đổi được giữ ở đây: bạn có thể khôi phục chúng kể cả sau khi đóng chương trình.
 361=đã sửa sau đó
 362=Các tệp vẫn giữ nguyên, nhưng không thể hoàn tác nữa.
+363=Chèn
+364=toàn bộ văn bản tìm thấy
+365=từ đây đến \\E: chữ hoa
+366=từ đây đến \\E: chữ thường
+367=kết thúc \\U hoặc \\L
+368=chữ cái tiếp theo viết hoa
+369=chữ cái tiếp theo viết thường
+370=bộ đếm: 1, 2, 3… (bắt đầu lại trong mỗi tệp)
+371=bộ đếm có số 0 ở đầu: 001, 002…
+372=bộ đếm từ 10, mỗi lần thêm 5
+373=Tệp cũng chứa
+374=Tệp không chứa

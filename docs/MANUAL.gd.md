@@ -128,6 +128,7 @@ Am putan **Criathragan**:
 - **Air atharrachadh sna (làithean) mu dheireadh**: dìreach faidhlichean ùra;
 - **Meud as lugha / Meud as motha**: dìreach faidhlichean de mheud sònraichte;
 - **Leum thairis air na dh'fhàgas .gitignore a-mach**: do phrògramaichean, a' leantainn faidhlichean `.gitignore` a' phròiseict.
+- **Tha seo san fhaidhle cuideachd / Chan eil seo san fhaidhle**: lorgaidh e a-mhàin sna faidhlichean anns a bheil teacsa eile cuideachd, no anns nach eil e; ann an tasglannan, tha seo a’ buntainn ri gach faidhle nam broinn.
 
 Mairidh na criathragan an gnìomh gus am falamhaich thu iad (*Ath-shuidhich*). Fhad 's a tha iad a' fàgail fhaidhlichean a-mach, bidh am putan *Criathragan* soilleir, gus am bi fios agad an-còmhnaidh gu bheil iad air.
 
@@ -225,6 +226,19 @@ Cuir **Regex** air gus eas-preisean riaghailteach a chleachdadh (co-chàradh `re
 - Cuir 'na àite: `\4-\3-\2`
 
 'S e crìoch loidhne a th' ann an `\n` san teacsa ùr. Às aonais *Regex*, thèid an teacsa ùr a chleachdadh dìreach mar a chaidh a sgrìobhadh.
+
+| Cuir 'na àite | |
+|---|---|
+| `\U` | bho seo gu \E: litrichean mòra |
+| `\L` | bho seo gu \E: litrichean beaga |
+| `\E` | deireadh \U no \L |
+| `\u` | an ath litir mòr |
+| `\l` | an ath litir beag |
+| `\i` | cunntair: 1, 2, 3… (tòisichidh e às ùr anns gach faidhle) |
+| `\i{001}` | cunntair le neoinean air thoiseach: 001, 002 |
+| `\i{10,5}` | cunntair bho 10, 5 aig an aon àm |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Cuidiche Regex** (**F2** no am putan *.\*?*). Mìnichidh e an eas-preis agad pìos air phìos, leigidh e leat feuchainn oirre leis an teacsa agad fhèin, agus seallaidh e toradh a' chur an àite mus tèid suathadh ann am faidhle sam bith. Air an taobh chlì tha pàtranan deiseil airson puist-d, URLan, cinn-latha, àireamhan is eile.
 

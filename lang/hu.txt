@@ -352,3 +352,15 @@
 360=Itt őrzi a program a legutóbbi cserék által módosított fájlok eredetijét: a program bezárása után is visszaállíthatók.
 361=később módosítva
 362=A fájlok változatlanul maradnak, de a csere többé nem vonható vissza.
+363=Beszúrás
+364=a teljes találat
+365=innen \\E-ig: nagybetűk
+366=innen \\E-ig: kisbetűk
+367=\\U vagy \\L vége
+368=a következő betű nagy
+369=a következő betű kicsi
+370=számláló: 1, 2, 3… (minden fájlban újraindul)
+371=számláló vezető nullákkal: 001, 002…
+372=számláló 10-től, ötösével
+373=A fájl ezt is tartalmazza
+374=A fájl ezt nem tartalmazza

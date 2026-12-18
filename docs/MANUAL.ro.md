@@ -141,6 +141,7 @@ Butonul **Filtre**:
 - **Modificate în ultimele (zile)**: doar fișiere recente;
 - **Dimensiune minimă / Dimensiune maximă**: doar fișiere de o anumită dimensiune;
 - **Omite ce exclude .gitignore**: pentru programatori, urmează fișierele `.gitignore` ale proiectului.
+- **Fișierul conține și / Fișierul nu conține**: caută doar în fișierele care conțin și, sau care nu conțin, un alt text; în arhive se aplică fiecărui fișier conținut.
 
 Filtrele rămân active până le ștergeți (*Resetare*). Cât timp exclud fișiere, butonul *Filtre* este evidențiat,
 ca să știți mereu că sunt active.
@@ -253,6 +254,19 @@ paranteze ale expresiei dvs., în ordine. Exemplu: pentru a transforma `31/12/20
 - Înlocuiește: `\4-\3-\2`
 
 `\n` în înlocuire este un sfârșit de linie. Fără *Regex*, înlocuirea este folosită exact cum a fost scrisă.
+
+| Înlocuiește | |
+|---|---|
+| `\U` | de aici până la \E: majuscule |
+| `\L` | de aici până la \E: minuscule |
+| `\E` | sfârșitul lui \U sau \L |
+| `\u` | litera următoare majusculă |
+| `\l` | litera următoare minusculă |
+| `\i` | contor: 1, 2, 3… (reîncepe în fiecare fișier) |
+| `\i{001}` | contor cu zerouri în față: 001, 002 |
+| `\i{10,5}` | contor de la 10, din 5 în 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Ajutor pentru regex** (**F2** sau butonul *.\*?*). Explică expresia bucată cu bucată, vă lasă să o încercați pe propriul
 text și arată rezultatul înlocuirii înainte de a atinge vreun fișier. În stânga sunt modele gata făcute pentru adrese

@@ -139,6 +139,7 @@ Tlačidlo **Filtre**:
 - **Zmenené za posledných (dní)**: len nedávne súbory;
 - **Najmenšia veľkosť / Najväčšia veľkosť**: len súbory určitej veľkosti;
 - **Preskočiť, čo vylučuje .gitignore**: pre programátorov, riadi sa súbormi `.gitignore` projektu.
+- **Súbor obsahuje aj / Súbor neobsahuje**: hľadá len v súboroch, ktoré obsahujú aj iný text, alebo ho neobsahujú; v archívoch to platí pre každý súbor vnútri.
 
 Filtre zostávajú aktívne, kým ich nevymažete (*Obnoviť*). Keď vylučujú súbory, tlačidlo *Filtre* je
 zvýraznené, takže vždy viete, že sú zapnuté.
@@ -248,6 +249,19 @@ vášho výrazu, v poradí. Príklad: ak chcete zmeniť `31/12/2026` na `2026-12
 - Nahradiť: `\4-\3-\2`
 
 `\n` v nahradení je nový riadok. Bez *Regex* sa náhradný text použije presne tak, ako bol napísaný.
+
+| Nahradiť | |
+|---|---|
+| `\U` | odtiaľto po \E: veľké písmená |
+| `\L` | odtiaľto po \E: malé písmená |
+| `\E` | koniec \U alebo \L |
+| `\u` | ďalšie písmeno veľké |
+| `\l` | ďalšie písmeno malé |
+| `\i` | počítadlo: 1, 2, 3… (v každom súbore od začiatku) |
+| `\i{001}` | počítadlo s nulami na začiatku: 001, 002 |
+| `\i{10,5}` | počítadlo od 10, po 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Pomocník pre regex** (**F2** alebo tlačidlo *.\*?*). Vysvetlí váš výraz po častiach, nechá vás ho vyskúšať na vlastnom
 texte a ukáže výsledok nahradenia skôr, než sa zmení akýkoľvek súbor. Vľavo sú hotové vzory pre e-mailové adresy,

@@ -142,6 +142,7 @@ Botão **{{Filters}}**:
 - **{{Modified in the last (days)}}**: só ficheiros recentes;
 - **{{Size at least}} / {{Size at most}}**: só ficheiros de certo tamanho;
 - **{{Skip what .gitignore excludes}}**: para programadores, segue os ficheiros `.gitignore` do projeto.
+- **{{File also contains}} / {{File does not contain}}**: pesquisa apenas nos ficheiros que também contêm, ou que não contêm, outro texto; nos arquivos comprimidos aplica-se a cada ficheiro contido.
 
 Os filtros continuam ativos até os limpar (*{{Reset}}*). Enquanto excluem ficheiros, o botão *{{Filters}}*
 fica destacado, para saber sempre que estão ativos.
@@ -257,6 +258,19 @@ parênteses da sua expressão, por ordem. Exemplo: para transformar `31/12/2026`
 - {{Replace}}: `\4-\3-\2`
 
 `\n` na substituição é uma quebra de linha. Sem *{{Regex}}*, a substituição é usada exatamente como foi escrita.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** ou o botão *.\*?*). Explica a sua expressão parte por parte, permite testá-la no seu
 próprio texto e mostra o resultado da substituição antes de alterar qualquer ficheiro. À esquerda há padrões

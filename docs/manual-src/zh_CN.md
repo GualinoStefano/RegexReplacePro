@@ -128,6 +128,7 @@
 - **{{Modified in the last (days)}}**：只搜索最近的文件；
 - **{{Size at least}} / {{Size at most}}**：只搜索特定大小的文件；
 - **{{Skip what .gitignore excludes}}**：面向程序员，遵循项目中的 `.gitignore` 文件。
+- **{{File also contains}} / {{File does not contain}}**：只在同时包含或不包含另一段文本的文件中搜索；对于压缩包，该条件适用于其中的每个文件。
 
 过滤器会一直生效，直到您清除它们（*{{Reset}}*）。当它们排除了文件时，*{{Filters}}* 按钮会高亮显示，让您始终知道过滤器处于开启状态。
 
@@ -220,6 +221,19 @@
 - {{Replace}}：`\4-\3-\2`
 
 替换文本中的 `\n` 表示换行。未启用 *{{Regex}}* 时，替换文本会按原样使用。
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}**（**F2** 或 *.\*?* 按钮）。逐部分解释您的表达式，让您在自己的文本上试用，并在改动任何文件之前显示替换结果。左侧提供电子邮件地址、URL、日期、数字等现成模式。
 

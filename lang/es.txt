@@ -352,3 +352,15 @@
 360=Aquí se guardan los originales de los archivos modificados por los últimos reemplazos: puedes restaurarlos incluso después de cerrar el programa.
 361=modificado después
 362=Los archivos se quedan como están, pero ya no se podrá deshacer.
+363=Insertar
+364=todo el texto encontrado
+365=desde aquí hasta \\E: mayúsculas
+366=desde aquí hasta \\E: minúsculas
+367=fin de \\U o \\L
+368=letra siguiente en mayúscula
+369=letra siguiente en minúscula
+370=contador: 1, 2, 3… (vuelve a empezar en cada archivo)
+371=contador con ceros a la izquierda: 001, 002…
+372=contador desde 10, de 5 en 5
+373=El archivo también contiene
+374=El archivo no contiene

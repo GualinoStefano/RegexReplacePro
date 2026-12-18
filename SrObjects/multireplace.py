@@ -51,6 +51,28 @@ class RuleError(Exception):
     """Riga non valida: args = (numero della riga, messaggio, vero se il problema e' la sostituzione)."""
 
 
+class _Replacement:
+    """Sostituzione della riga che ha trovato il match. I contatori sono uno per riga e ripartono in
+    ogni file: vedi globals.begin."""
+
+    def __init__(self, by_rx):
+        self.by_rx = by_rx              # regex -> testo letterale (str) o (sostituzione,)
+        self.ready = {}
+        self.counts = any(getattr(r[0], 'counts', False) for r in by_rx.values() if not isinstance(r, str))
+
+    def fresh(self):
+        return _Replacement(self.by_rx)
+
+    def __call__(self, m):
+        rep = self.by_rx[m.re]
+        if isinstance(rep, str):
+            return rep
+        fn = self.ready.get(m.re)
+        if fn is None:
+            fn = self.ready[m.re] = globals.begin(rep[0])
+        return fn(m)
+
+
 class MultiRegex:
     flags = 0
 
@@ -71,9 +93,10 @@ class MultiRegex:
                     raise RuleError(i, err, True)
             self.rules.append((rx, r.get('replace') or '', not is_rx))
         self.pattern = repr([(rx.pattern, rx.flags) for rx, _, _ in self.rules])     # chiave per le cache
-        self._by_rx = {}
+        by_rx = {}
         for rx, rep, literal in self.rules:
-            self._by_rx.setdefault(rx, (rep, literal))
+            by_rx.setdefault(rx, rep if literal else (globals.Template.parse(rep),))
+        self.replacement = _Replacement(by_rx)
 
     def finditer(self, text):
         heap = []
@@ -101,11 +124,8 @@ class MultiRegex:
         found = [m for m in (rx.search(text, pos) for rx, _, _ in self.rules) if m]
         return min(found, key=lambda m: (m.start(), -m.end())) if found else None
 
-    def replacement(self, m):
-        rep, literal = self._by_rx[m.re]
-        return rep if literal else m.expand(rep)
-
     def subn(self, replace, text):
+        replace = globals.begin(replace)
         out, last, n = [], 0, 0
         for n, m in enumerate(self.finditer(text), 1):
             out += (text[last:m.start()], replace(m))

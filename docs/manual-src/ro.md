@@ -141,6 +141,7 @@ Butonul **{{Filters}}**:
 - **{{Modified in the last (days)}}**: doar fișiere recente;
 - **{{Size at least}} / {{Size at most}}**: doar fișiere de o anumită dimensiune;
 - **{{Skip what .gitignore excludes}}**: pentru programatori, urmează fișierele `.gitignore` ale proiectului.
+- **{{File also contains}} / {{File does not contain}}**: caută doar în fișierele care conțin și, sau care nu conțin, un alt text; în arhive se aplică fiecărui fișier conținut.
 
 Filtrele rămân active până le ștergeți (*{{Reset}}*). Cât timp exclud fișiere, butonul *{{Filters}}* este evidențiat,
 ca să știți mereu că sunt active.
@@ -253,6 +254,19 @@ paranteze ale expresiei dvs., în ordine. Exemplu: pentru a transforma `31/12/20
 - {{Replace}}: `\4-\3-\2`
 
 `\n` în înlocuire este un sfârșit de linie. Fără *{{Regex}}*, înlocuirea este folosită exact cum a fost scrisă.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** sau butonul *.\*?*). Explică expresia bucată cu bucată, vă lasă să o încercați pe propriul
 text și arată rezultatul înlocuirii înainte de a atinge vreun fișier. În stânga sunt modele gata făcute pentru adrese

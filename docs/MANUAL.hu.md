@@ -141,6 +141,7 @@ A **Szűrők** gomb:
 - **Módosítva az utóbbi (napokban)**: csak az újabb fájlok;
 - **Legkisebb méret / Legnagyobb méret**: csak adott méretű fájlok;
 - **A .gitignore által kizártak kihagyása**: programozóknak, követi a projekt `.gitignore` fájljait.
+- **A fájl ezt is tartalmazza / A fájl ezt nem tartalmazza**: csak azokban a fájlokban keres, amelyek egy másik szöveget is tartalmaznak, vagy nem tartalmazzák azt; archívumokban ez minden benne lévő fájlra érvényes.
 
 A szűrők addig aktívak, amíg nem törli őket (*Visszaállítás*). Amíg fájlokat zárnak ki, a *Szűrők* gomb ki van emelve,
 így mindig tudja, hogy be vannak kapcsolva.
@@ -254,6 +255,19 @@ zárójeles csoportjai sorrendben. Példa: a `31/12/2026` átalakítása `2026-1
 - Csere erre: `\4-\3-\2`
 
 A cserében a `\n` sortörést jelent. *Regex* nélkül a csereszöveget pontosan úgy használja, ahogy beírta.
+
+| Csere erre | |
+|---|---|
+| `\U` | innen \E-ig: nagybetűk |
+| `\L` | innen \E-ig: kisbetűk |
+| `\E` | \U vagy \L vége |
+| `\u` | a következő betű nagy |
+| `\l` | a következő betű kicsi |
+| `\i` | számláló: 1, 2, 3… (minden fájlban újraindul) |
+| `\i{001}` | számláló vezető nullákkal: 001, 002 |
+| `\i{10,5}` | számláló 10-től, ötösével |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Regex-segéd** (**F2** vagy a *.\*?* gomb). Részenként elmagyarázza a kifejezést, kipróbálhatja a saját
 szövegén, és megmutatja a csere eredményét, mielőtt bármelyik fájlhoz hozzányúlna. Bal oldalt kész minták vannak

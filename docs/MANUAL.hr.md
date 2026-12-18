@@ -140,6 +140,7 @@ Gumb **Filtri**:
 - **Promijenjene u zadnjih (dana)**: samo novije datoteke;
 - **Najmanja veličina / Najveća veličina**: samo datoteke određene veličine;
 - **Preskoči ono što .gitignore isključuje**: za programere, prati datoteke `.gitignore` projekta.
+- **Datoteka sadrži i / Datoteka ne sadrži**: traži samo u datotekama koje sadrže i drugi tekst ili ga ne sadrže; u arhivama to vrijedi za svaku datoteku u njima.
 
 Filtri ostaju aktivni dok ih ne poništite (*Vrati*). Dok isključuju datoteke, gumb *Filtri* je istaknut,
 pa uvijek znate da su uključeni.
@@ -252,6 +253,19 @@ izraza, redom. Primjer: da biste `31/12/2026` pretvorili u `2026-12-31`:
 - Zamijeni: `\4-\3-\2`
 
 `\n` u zamjeni je prijelom retka. Bez *Regex* zamjena se koristi točno onako kako je upisana.
+
+| Zamijeni | |
+|---|---|
+| `\U` | odavde do \E: velika slova |
+| `\L` | odavde do \E: mala slova |
+| `\E` | kraj \U ili \L |
+| `\u` | sljedeće slovo veliko |
+| `\l` | sljedeće slovo malo |
+| `\i` | brojač: 1, 2, 3… (u svakoj datoteci ispočetka) |
+| `\i{001}` | brojač s nulama ispred: 001, 002 |
+| `\i{10,5}` | brojač od 10, po 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Pomoć za regex** (**F2** ili gumb *.\*?*). Objašnjava vaš izraz dio po dio, omogućuje da ga isprobate na svom
 tekstu i prikazuje rezultat zamjene prije nego što se dira ijedna datoteka. Lijevo su gotovi uzorci za adrese

@@ -141,6 +141,7 @@ Botó **{{Filters}}**:
 - **{{Modified in the last (days)}}**: només fitxers recents;
 - **{{Size at least}} / {{Size at most}}**: només fitxers d'una mida determinada;
 - **{{Skip what .gitignore excludes}}**: per a programadors, segueix els fitxers `.gitignore` del projecte.
+- **{{File also contains}} / {{File does not contain}}**: cerca només als fitxers que també contenen, o que no contenen, un altre text; als arxius comprimits s'aplica a cada fitxer contingut.
 
 Els filtres continuen actius fins que els esborreu (*{{Reset}}*). Mentre exclouen fitxers, el botó *{{Filters}}* apareix
 ressaltat, així sempre sabeu que estan actius.
@@ -256,6 +257,19 @@ parèntesis de la vostra expressió, per ordre. Exemple: per convertir `31/12/20
 
 `\n` a la substitució és un salt de línia. Sense *{{Regex}}*, la substitució es fa servir exactament tal com s'ha
 escrit.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** o el botó *.\*?*). Explica la vostra expressió part per part, us deixa provar-la amb el
 vostre propi text i mostra el resultat de la substitució abans de tocar cap fitxer. A l'esquerra hi ha patrons

@@ -352,3 +352,15 @@
 360=Här sparas originalen till filerna som ändrades av de senaste ersättningarna: de kan återställas även efter att programmet har stängts.
 361=ändrad efteråt
 362=Filerna förblir som de är, men det går inte längre att ångra.
+363=Infoga
+364=hela den hittade texten
+365=härifrån till \\E: versaler
+366=härifrån till \\E: gemener
+367=slut på \\U eller \\L
+368=nästa bokstav versal
+369=nästa bokstav gemen
+370=räknare: 1, 2, 3… (börjar om i varje fil)
+371=räknare med inledande nollor: 001, 002…
+372=räknare från 10, 5 i taget
+373=Filen innehåller även
+374=Filen innehåller inte

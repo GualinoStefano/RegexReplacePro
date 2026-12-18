@@ -140,6 +140,7 @@ Tombol **Filter**:
 - **Diubah dalam (hari) terakhir**: hanya berkas terbaru;
 - **Ukuran minimal / Ukuran maksimal**: hanya berkas dengan ukuran tertentu;
 - **Lewati yang dikecualikan .gitignore**: untuk pemrogram, mengikuti berkas `.gitignore` proyek.
+- **Berkas juga memuat / Berkas tidak memuat**: hanya mencari di berkas yang juga memuat, atau tidak memuat, teks lain; di dalam arsip ini berlaku untuk setiap berkas di dalamnya.
 
 Filter tetap aktif sampai Anda menghapusnya (*Atur ulang*). Selama filter mengecualikan berkas, tombol *Filter*
 disorot, sehingga Anda selalu tahu bahwa filter sedang aktif.
@@ -253,6 +254,19 @@ tanda kurung di ekspresi Anda, berurutan. Contoh: untuk mengubah `31/12/2026` me
 - Ganti: `\4-\3-\2`
 
 `\n` di penggantian adalah akhir baris. Tanpa *Regex*, penggantian digunakan persis seperti yang ditulis.
+
+| Ganti | |
+|---|---|
+| `\U` | dari sini sampai \E: huruf besar |
+| `\L` | dari sini sampai \E: huruf kecil |
+| `\E` | akhir \U atau \L |
+| `\u` | huruf berikutnya huruf besar |
+| `\l` | huruf berikutnya huruf kecil |
+| `\i` | penghitung: 1, 2, 3… (mulai lagi di setiap berkas) |
+| `\i{001}` | penghitung dengan nol di depan: 001, 002 |
+| `\i{10,5}` | penghitung dari 10, bertambah 5 setiap kali |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Bantuan regex** (**F2** atau tombol *.\*?*). Menjelaskan ekspresi Anda bagian demi bagian, memungkinkan Anda
 mencobanya pada teks Anda sendiri, dan menampilkan hasil penggantian sebelum berkas apa pun disentuh. Di kiri ada pola

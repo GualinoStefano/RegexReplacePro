@@ -142,6 +142,7 @@ Bouton **Filtres** :
 - **Modifiés dans les derniers (jours)** : seulement les fichiers récents ;
 - **Taille minimale / Taille maximale** : seulement les fichiers d'une certaine taille ;
 - **Ignorer ce que .gitignore exclut** : pour les programmeurs, suit les fichiers `.gitignore` du projet.
+- **Le fichier contient aussi / Le fichier ne contient pas** : cherche seulement dans les fichiers qui contiennent aussi, ou ne contiennent pas, un autre texte ; dans les archives, cela vaut pour chaque fichier contenu.
 
 Les filtres restent actifs jusqu'à ce que vous les effaciez (*Rétablir*). Tant qu'ils excluent des fichiers, le
 bouton *Filtres* est mis en évidence : vous savez toujours qu'ils sont actifs.
@@ -259,6 +260,19 @@ groupes entre parenthèses de votre expression, dans l'ordre. Exemple : pour tra
 - Remplacer : `\4-\3-\2`
 
 `\n` dans le remplacement est un saut de ligne. Sans *Regex*, le remplacement est utilisé tel qu'il a été tapé.
+
+| Remplacer | |
+|---|---|
+| `\U` | d’ici à \E : majuscules |
+| `\L` | d’ici à \E : minuscules |
+| `\E` | fin de \U ou \L |
+| `\u` | lettre suivante en majuscule |
+| `\l` | lettre suivante en minuscule |
+| `\i` | compteur : 1, 2, 3… (recommence dans chaque fichier) |
+| `\i{001}` | compteur avec des zéros devant : 001, 002 |
+| `\i{10,5}` | compteur à partir de 10, de 5 en 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Aide aux regex** (**F2** ou le bouton *.\*?*). Explique votre expression morceau par morceau, permet de
 l'essayer sur votre propre texte et montre le résultat du remplacement avant de toucher le moindre fichier. À

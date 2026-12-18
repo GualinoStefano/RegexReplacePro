@@ -138,6 +138,7 @@ Knappen **{{Filters}}**:
 - **{{Modified in the last (days)}}**: berre nye filer;
 - **{{Size at least}} / {{Size at most}}**: berre filer av ein viss storleik;
 - **{{Skip what .gitignore excludes}}**: for programmerarar, følgjer `.gitignore`-filene i prosjektet.
+- **{{File also contains}} / {{File does not contain}}**: søkjer berre i filer som også inneheld, eller ikkje inneheld, ein annan tekst; i arkiv gjeld det kvar fil i arkivet.
 
 Filtera er aktive til du fjernar dei (*{{Reset}}*). Medan dei utelukkar filer, er knappen *{{Filters}}* utheva, så du
 alltid veit at dei er på.
@@ -248,6 +249,19 @@ uttrykket ditt, i rekkjefølgje. Døme: for å gjere `31/12/2026` om til `2026-1
 - {{Replace}}: `\4-\3-\2`
 
 `\n` i erstatninga er eit linjeskift. Utan *{{Regex}}* vert erstatninga brukt nøyaktig slik ho er skriven.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** eller knappen *.\*?*). Forklarer uttrykket ditt bit for bit, lèt deg prøve det på din
 eigen tekst og viser resultatet av erstatninga før nokon fil vert rørt. Til venstre finst ferdige mønster for

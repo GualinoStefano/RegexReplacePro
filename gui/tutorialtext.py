@@ -95,11 +95,15 @@ LESSONS = {'en': [
     ], [
         ('\\1', 'the whole text found'), ('\\2, \\3 …', 'your first, second … group'),
         ('\\g<2>', 'group 2, also when a digit follows'), ('\\g<name>', 'the group called name'),
+        ('\\U … \\E', 'uppercase (`\\L` = lowercase)'), ('\\u', 'only the next letter uppercase (`\\l` = lowercase)'),
+        ('\\i', 'a counter that restarts in each file: 1, 2, 3 …'), ('\\i{001}, \\i{10,5}', '001, 002 … and 10, 15 …'),
     ], [
         (r'(\d{2})/(\d{2})/(\d{4})', r'\4-\3-\2', 'Due 31/12/2026, paid 05/01/2027', 'Day/month/year becomes year-month-day.'),
         (r'(\w+), (\w+)', r'\3 \2', 'Rossi, Anna\nVerdi, Luca', 'Swaps surname and name.'),
         (r'\d+', r'[\1]', 'Items 3 and 12', '\\1 wraps the whole match.'),
         (r'(?P<y>\d{4})-(?P<m>\d\d)', r'\g<m>/\g<y>', 'Since 2026-12', 'Named groups.'),
+        (r'\w+', r'\u\L\1', 'anna ROSSI', 'First letter uppercase, the rest lowercase.'),
+        (r'(?m)^- ', r'\i. ', '- bread\n- milk\n- eggs', 'A numbered list.'),
     ]),
     ('8. Looking around', [
         '**Lookarounds** check what comes before or after, without including it in the result: '
@@ -224,11 +228,15 @@ LESSONS = {'en': [
     ], [
         ('\\1', 'tutto il testo trovato'), ('\\2, \\3 …', 'il tuo primo, secondo … gruppo'),
         ('\\g<2>', 'il gruppo 2, anche se segue una cifra'), ('\\g<nome>', 'il gruppo chiamato nome'),
+        ('\\U … \\E', 'maiuscolo (`\\L` = minuscolo)'), ('\\u', 'maiuscola solo la lettera dopo (`\\l` = minuscola)'),
+        ('\\i', 'un contatore che riparte in ogni file: 1, 2, 3 …'), ('\\i{001}, \\i{10,5}', '001, 002 … e 10, 15 …'),
     ], [
         (r'(\d{2})/(\d{2})/(\d{4})', r'\4-\3-\2', 'Scade il 31/12/2026, pagato il 05/01/2027', 'Giorno/mese/anno diventa anno-mese-giorno.'),
         (r'(\w+), (\w+)', r'\3 \2', 'Rossi, Anna\nVerdi, Luca', 'Scambia cognome e nome.'),
         (r'\d+', r'[\1]', 'Pezzi 3 e 12', '\\1 racchiude tutto il risultato.'),
         (r'(?P<a>\d{4})-(?P<m>\d\d)', r'\g<m>/\g<a>', 'Dal 2026-12', 'Gruppi con nome.'),
+        (r'\w+', r'\u\L\1', 'anna ROSSI', 'Iniziale maiuscola, il resto minuscolo.'),
+        (r'(?m)^- ', r'\i. ', '- pane\n- latte\n- uova', 'Un elenco numerato.'),
     ]),
     ('8. Guardarsi intorno', [
         'I **lookaround** controllano cosa c\'è prima o dopo, senza includerlo nel risultato: si trova (e si '

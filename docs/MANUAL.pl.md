@@ -140,6 +140,7 @@ Przycisk **Filtry**:
 - **Zmienione w ciągu ostatnich (dni)**: tylko nowsze pliki;
 - **Rozmiar minimalny / Rozmiar maksymalny**: tylko pliki o określonym rozmiarze;
 - **Pomiń to, co wyklucza .gitignore**: dla programistów, uwzględnia pliki `.gitignore` projektu.
+- **Plik zawiera też / Plik nie zawiera**: szuka tylko w plikach, które zawierają także inny tekst albo go nie zawierają; w archiwach dotyczy to każdego pliku w środku.
 
 Filtry pozostają aktywne, dopóki ich nie wyczyścisz (*Resetuj*). Gdy wykluczają pliki, przycisk *Filtry* jest
 wyróżniony, więc zawsze wiesz, że są włączone.
@@ -250,6 +251,19 @@ Twojego wyrażenia, po kolei. Przykład: aby zmienić `31/12/2026` na `2026-12-3
 - Zamień: `\4-\3-\2`
 
 `\n` w zamianie to nowy wiersz. Bez *Regex* tekst zamiany jest używany dokładnie tak, jak go wpisano.
+
+| Zamień | |
+|---|---|
+| `\U` | odtąd do \E: wielkie litery |
+| `\L` | odtąd do \E: małe litery |
+| `\E` | koniec \U lub \L |
+| `\u` | następna litera wielka |
+| `\l` | następna litera mała |
+| `\i` | licznik: 1, 2, 3… (w każdym pliku od nowa) |
+| `\i{001}` | licznik z zerami na początku: 001, 002 |
+| `\i{10,5}` | licznik od 10, co 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Pomoc dla regex** (**F2** lub przycisk *.\*?*). Objaśnia wyrażenie kawałek po kawałku, pozwala wypróbować je na
 własnym tekście i pokazuje wynik zamiany, zanim jakikolwiek plik zostanie zmieniony. Po lewej są gotowe wzorce dla

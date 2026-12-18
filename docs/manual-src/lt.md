@@ -141,6 +141,7 @@ Mygtukas **{{Filters}}**:
 - **{{Modified in the last (days)}}**: tik nauji failai;
 - **{{Size at least}} / {{Size at most}}**: tik tam tikro dydžio failai;
 - **{{Skip what .gitignore excludes}}**: programuotojams, laikosi projekto `.gitignore` failų.
+- **{{File also contains}} / {{File does not contain}}**: ieško tik failuose, kuriuose taip pat yra arba nėra kito teksto; archyvuose tai taikoma kiekvienam juose esančiam failui.
 
 Filtrai lieka galioti, kol juos išvalysite (*{{Reset}}*). Kol jie atmeta failus, mygtukas *{{Filters}}* paryškintas,
 todėl visada žinote, kad jie įjungti.
@@ -251,6 +252,19 @@ skliaustuose esančios grupės iš eilės. Pavyzdys: norėdami `31/12/2026` pave
 - {{Replace}}: `\4-\3-\2`
 
 Pakeitime `\n` reiškia eilutės pabaigą. Be *{{Regex}}* pakeitimas naudojamas tiksliai taip, kaip parašytas.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** arba mygtukas *.\*?*). Paaiškina reiškinį dalimis, leidžia jį išbandyti su savo tekstu ir
 parodo keitimo rezultatą prieš paliečiant bet kurį failą. Kairėje yra paruošti šablonai el. pašto adresams, URL,

@@ -140,6 +140,7 @@ Nupp **Filtrid**:
 - **Muudetud viimase (päeva) jooksul**: ainult hiljutised failid;
 - **Vähim suurus / Suurim suurus**: ainult kindla suurusega failid;
 - **Jäta vahele, mida .gitignore välistab**: programmeerijatele, järgib projekti `.gitignore` faile.
+- **Fail sisaldab ka / Fail ei sisalda**: otsib ainult failidest, mis sisaldavad ka teist teksti või ei sisalda seda; arhiivides kehtib see iga sisalduva faili kohta.
 
 Filtrid jäävad kehtima, kuni need tühjendate (*Lähtesta*). Kui need jätavad faile välja, on nupp *Filtrid* esile
 tõstetud, nii et teate alati, et need on sees.
@@ -249,6 +250,19 @@ olevad rühmad järjekorras. Näide: `31/12/2026` muutmiseks kujule `2026-12-31`
 - Asenda: `\4-\3-\2`
 
 `\n` asenduses on reavahetus. Ilma valikuta *Regex* kasutatakse asendust täpselt nii, nagu see on kirjutatud.
+
+| Asenda | |
+|---|---|
+| `\U` | siit kuni \E: suurtähed |
+| `\L` | siit kuni \E: väiketähed |
+| `\E` | \U või \L lõpp |
+| `\u` | järgmine täht suureks |
+| `\l` | järgmine täht väikeseks |
+| `\i` | loendur: 1, 2, 3… (algab igas failis uuesti) |
+| `\i{001}` | loendur algusnullidega: 001, 002 |
+| `\i{10,5}` | loendur alates 10, sammuga 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Regexi abi** (**F2** või nupp *.\*?*). Selgitab avaldist tükk-tükilt, laseb seda proovida oma tekstil ja
 näitab asenduse tulemust enne, kui ühtegi faili puudutatakse. Vasakul on valmis mustrid e-posti aadresside, URL-ide,

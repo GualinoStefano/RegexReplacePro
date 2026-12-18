@@ -140,6 +140,7 @@ Poga **{{Filters}}**:
 - **{{Modified in the last (days)}}**: tikai jauni faili;
 - **{{Size at least}} / {{Size at most}}**: tikai noteikta izmēra faili;
 - **{{Skip what .gitignore excludes}}**: programmētājiem, ievēro projekta `.gitignore` failus.
+- **{{File also contains}} / {{File does not contain}}**: meklē tikai failos, kuros ir arī cits teksts vai kuros tā nav; arhīvos tas attiecas uz katru tajos esošo failu.
 
 Filtri paliek spēkā, līdz tos notīrāt (*{{Reset}}*). Kamēr tie izslēdz failus, poga *{{Filters}}* ir izcelta, tāpēc
 jūs vienmēr zināt, ka tie ir ieslēgti.
@@ -250,6 +251,19 @@ iekavās esošās grupas secībā. Piemērs: lai `31/12/2026` pārvērstu par `2
 - {{Replace}}: `\4-\3-\2`
 
 Aizstājējā `\n` ir rindas beigas. Bez *{{Regex}}* aizstājējteksts tiek izmantots tieši tā, kā uzrakstīts.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** vai poga *.\*?*). Izskaidro izteiksmi pa daļām, ļauj to izmēģināt ar savu tekstu un parāda
 aizstāšanas rezultātu, pirms tiek aizskarts kāds fails. Pa kreisi ir gatavi šabloni e-pasta adresēm, URL, datumiem,

@@ -128,6 +128,7 @@
 - **{{Modified in the last (days)}}**：只搜尋最近的檔案；
 - **{{Size at least}} / {{Size at most}}**：只搜尋特定大小的檔案；
 - **{{Skip what .gitignore excludes}}**：給程式設計師使用，遵循專案中的 `.gitignore` 檔案。
+- **{{File also contains}} / {{File does not contain}}**：只在同時包含或不包含另一段文字的檔案中搜尋；對於壓縮檔，此條件適用於其中的每個檔案。
 
 篩選條件會一直有效，直到您清除它們（*{{Reset}}*）。當它們排除檔案時，*{{Filters}}* 按鈕會醒目顯示，讓您隨時知道篩選已開啟。
 
@@ -220,6 +221,19 @@
 - {{Replace}}：`\4-\3-\2`
 
 取代文字中的 `\n` 代表換行。未啟用 *{{Regex}}* 時，取代文字會照原樣使用。
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}**（**F2** 或 *.\*?* 按鈕）。逐段解釋您的運算式，讓您在自己的文字上試用，並在變更任何檔案之前顯示取代結果。左側提供電子郵件地址、URL、日期、數字等現成模式。
 

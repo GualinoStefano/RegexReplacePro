@@ -128,6 +128,7 @@ Am putan **{{Filters}}**:
 - **{{Modified in the last (days)}}**: dìreach faidhlichean ùra;
 - **{{Size at least}} / {{Size at most}}**: dìreach faidhlichean de mheud sònraichte;
 - **{{Skip what .gitignore excludes}}**: do phrògramaichean, a' leantainn faidhlichean `.gitignore` a' phròiseict.
+- **{{File also contains}} / {{File does not contain}}**: lorgaidh e a-mhàin sna faidhlichean anns a bheil teacsa eile cuideachd, no anns nach eil e; ann an tasglannan, tha seo a’ buntainn ri gach faidhle nam broinn.
 
 Mairidh na criathragan an gnìomh gus am falamhaich thu iad (*{{Reset}}*). Fhad 's a tha iad a' fàgail fhaidhlichean a-mach, bidh am putan *{{Filters}}* soilleir, gus am bi fios agad an-còmhnaidh gu bheil iad air.
 
@@ -225,6 +226,19 @@ Cuir **{{Regex}}** air gus eas-preisean riaghailteach a chleachdadh (co-chàradh
 - {{Replace}}: `\4-\3-\2`
 
 'S e crìoch loidhne a th' ann an `\n` san teacsa ùr. Às aonais *{{Regex}}*, thèid an teacsa ùr a chleachdadh dìreach mar a chaidh a sgrìobhadh.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** no am putan *.\*?*). Mìnichidh e an eas-preis agad pìos air phìos, leigidh e leat feuchainn oirre leis an teacsa agad fhèin, agus seallaidh e toradh a' chur an àite mus tèid suathadh ann am faidhle sam bith. Air an taobh chlì tha pàtranan deiseil airson puist-d, URLan, cinn-latha, àireamhan is eile.
 

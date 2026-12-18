@@ -141,6 +141,7 @@ Botó **Filtres**:
 - **Modificats en els últims (dies)**: només fitxers recents;
 - **Mida mínima / Mida màxima**: només fitxers d'una mida determinada;
 - **Omet el que exclou .gitignore**: per a programadors, segueix els fitxers `.gitignore` del projecte.
+- **El fitxer també conté / El fitxer no conté**: cerca només als fitxers que també contenen, o que no contenen, un altre text; als arxius comprimits s'aplica a cada fitxer contingut.
 
 Els filtres continuen actius fins que els esborreu (*Restableix*). Mentre exclouen fitxers, el botó *Filtres* apareix
 ressaltat, així sempre sabeu que estan actius.
@@ -256,6 +257,19 @@ parèntesis de la vostra expressió, per ordre. Exemple: per convertir `31/12/20
 
 `\n` a la substitució és un salt de línia. Sense *Regex*, la substitució es fa servir exactament tal com s'ha
 escrit.
+
+| Substitueix | |
+|---|---|
+| `\U` | d’aquí a \E: majúscules |
+| `\L` | d’aquí a \E: minúscules |
+| `\E` | final de \U o \L |
+| `\u` | lletra següent en majúscula |
+| `\l` | lletra següent en minúscula |
+| `\i` | comptador: 1, 2, 3… (torna a començar a cada fitxer) |
+| `\i{001}` | comptador amb zeros al davant: 001, 002 |
+| `\i{10,5}` | comptador des de 10, de 5 en 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Ajuda per a regex** (**F2** o el botó *.\*?*). Explica la vostra expressió part per part, us deixa provar-la amb el
 vostre propi text i mostra el resultat de la substitució abans de tocar cap fitxer. A l'esquerra hi ha patrons

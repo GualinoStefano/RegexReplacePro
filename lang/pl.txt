@@ -352,3 +352,15 @@
 360=Tutaj przechowywane są oryginały plików zmienionych przez ostatnie zamiany: można je przywrócić także po zamknięciu programu.
 361=zmieniony później
 362=Pliki pozostaną bez zmian, ale nie będzie już można cofnąć zamiany.
+363=Wstaw
+364=cały znaleziony tekst
+365=odtąd do \\E: wielkie litery
+366=odtąd do \\E: małe litery
+367=koniec \\U lub \\L
+368=następna litera wielka
+369=następna litera mała
+370=licznik: 1, 2, 3… (w każdym pliku od nowa)
+371=licznik z zerami na początku: 001, 002…
+372=licznik od 10, co 5
+373=Plik zawiera też
+374=Plik nie zawiera

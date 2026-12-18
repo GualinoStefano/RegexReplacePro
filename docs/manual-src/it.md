@@ -140,6 +140,7 @@ Pulsante **{{Filters}}**:
 - **{{Modified in the last (days)}}**: solo i file recenti;
 - **{{Size at least}} / {{Size at most}}**: solo i file di una certa dimensione;
 - **{{Skip what .gitignore excludes}}**: per chi programma, segue i file `.gitignore` del progetto.
+- **{{File also contains}} / {{File does not contain}}**: cerca solo nei file che contengono anche, o che non contengono, un altro testo; negli archivi vale per ogni file contenuto.
 
 I filtri restano attivi finché non li azzeri (*{{Reset}}*). Mentre escludono dei file il pulsante *{{Filters}}*
 è evidenziato, così sai sempre che sono attivi.
@@ -254,6 +255,19 @@ parentesi della tua espressione, in ordine. Esempio: per trasformare `31/12/2026
 - {{Replace}}: `\4-\3-\2`
 
 `\n` nella sostituzione è un a capo. Senza *{{Regex}}*, la sostituzione viene usata esattamente come è scritta.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** o il pulsante *.\*?*). Spiega la tua espressione pezzo per pezzo, ti fa provarla sul
 tuo testo e mostra il risultato della sostituzione prima di toccare qualsiasi file. A sinistra ci sono modelli

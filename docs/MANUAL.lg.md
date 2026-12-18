@@ -128,6 +128,7 @@ Akatambi **Ebisunsula**:
 - **Ezikyusiddwa mu (nnaku) eziyise**: fayiro empya zokka;
 - **Obunene obusinga obutono / Obunene obusinga**: fayiro ez'obunene obumu zokka;
 - **Buuka ebyo .gitignore by'eggyamu**: ku bapulogulaamu, kigoberera fayiro `.gitignore` eza pulojekiti.
+- **Fayiro erimu ne / Fayiro temuli**: enoonya mu fayiro zokka ezirimu n'ebigambo ebirala, oba ezitabirimu; mu tterekero kikwata ku buli fayiro erimu.
 
 Filters zisigala nga zikola okutuusa lw'oziggyawo (*Zzaawo*). Bwe ziba nga ziggyamu fayiro, akatambi *Ebisunsula* kalabika bulungi, n'omanya bulijjo nti zikola.
 
@@ -222,6 +223,19 @@ Ggulawo **Regex** okukozesa regular expressions (enkola ya `re` eya Python). Eby
 - Wanyisa: `\4-\3-\2`
 
 `\n` mu kiwandiiko ekiggya ye nkomerero y'olunyiriri. Awatali *Regex*, ekiwandiiko ekiggya kikozesebwa nga bwe kyawandiikiddwa ddala.
+
+| Wanyisa | |
+|---|---|
+| `\U` | okuva wano okutuuka ku \E: ennukuta ennene |
+| `\L` | okuva wano okutuuka ku \E: ennukuta entono |
+| `\E` | enkomerero ya \U oba \L |
+| `\u` | ennukuta eddako nnene |
+| `\l` | ennukuta eddako ntono |
+| `\i` | omubazi: 1, 2, 3… (atandika buto mu buli fayiro) |
+| `\i{001}` | omubazi alina ziro mu maaso: 001, 002 |
+| `\i{10,5}` | omubazi okuva ku 10, ng’ayongerako 5 buli mulundi |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Omuyambi wa Regex** (**F2** oba akatambi *.\*?*). Kinnyonnyola expression yo kitundu ku kitundu, kikusobozesa okugigezesa ku kiwandiiko kyo, era kiraga ekivudde mu kukyusa nga fayiro yonna tennakwatibwako. Ku kkono waliwo enkola ezitegekeddwa ez'email, URL, ennaku, ennamba n'ebirala.
 

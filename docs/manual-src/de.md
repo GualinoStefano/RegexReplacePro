@@ -141,6 +141,7 @@ Schaltfläche **{{Filters}}**:
 - **{{Modified in the last (days)}}**: nur neuere Dateien;
 - **{{Size at least}} / {{Size at most}}**: nur Dateien einer bestimmten Größe;
 - **{{Skip what .gitignore excludes}}**: für Programmierer, folgt den `.gitignore`-Dateien des Projekts.
+- **{{File also contains}} / {{File does not contain}}**: durchsucht nur Dateien, die auch einen anderen Text enthalten oder ihn nicht enthalten; in Archiven gilt das für jede enthaltene Datei.
 
 Die Filter bleiben aktiv, bis du sie zurücksetzt (*{{Reset}}*). Solange sie Dateien ausschließen, ist die
 Schaltfläche *{{Filters}}* hervorgehoben, damit du immer weißt, dass sie aktiv sind.
@@ -258,6 +259,19 @@ Klammern deines Ausdrucks, der Reihe nach. Beispiel: um `31/12/2026` in `2026-12
 
 `\n` in der Ersetzung ist ein Zeilenumbruch. Ohne *{{Regex}}* wird die Ersetzung genau so verwendet, wie sie
 eingegeben wurde.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** oder die Schaltfläche *.\*?*). Erklärt deinen Ausdruck Stück für Stück, lässt ihn an
 deinem eigenen Text ausprobieren und zeigt das Ergebnis der Ersetzung, bevor eine Datei angefasst wird. Links gibt

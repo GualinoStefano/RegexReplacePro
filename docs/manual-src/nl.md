@@ -142,6 +142,7 @@ Knop **{{Filters}}**:
 - **{{Modified in the last (days)}}**: alleen recente bestanden;
 - **{{Size at least}} / {{Size at most}}**: alleen bestanden van een bepaalde grootte;
 - **{{Skip what .gitignore excludes}}**: voor programmeurs, volgt de `.gitignore`-bestanden van het project.
+- **{{File also contains}} / {{File does not contain}}**: zoekt alleen in bestanden die ook een andere tekst bevatten, of die juist niet bevatten; in archieven geldt dit voor elk bestand daarin.
 
 De filters blijven actief tot je ze wist (*{{Reset}}*). Zolang ze bestanden uitsluiten, is de knop *{{Filters}}*
 gemarkeerd, zodat je altijd weet dat ze aan staan.
@@ -256,6 +257,19 @@ tussen haakjes van je expressie, op volgorde. Voorbeeld: om `31/12/2026` in `202
 - {{Replace}}: `\4-\3-\2`
 
 `\n` in de vervanging is een regeleinde. Zonder *{{Regex}}* wordt de vervanging precies zo gebruikt als ze getypt is.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** of de knop *.\*?*). Legt je expressie stukje voor stukje uit, laat je haar op je eigen
 tekst uitproberen en toont het resultaat van de vervanging voordat er een bestand wordt aangeraakt. Links staan

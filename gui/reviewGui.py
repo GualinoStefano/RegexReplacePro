@@ -11,6 +11,7 @@ from PySide6.QtCore import Qt
 
 import Modules
 import docreader
+import globals
 import theme
 from i18n import tr
 from gui import preview
@@ -181,9 +182,10 @@ class ReplaceReview(QtWidgets.QDialog):
             return '<p style="color:%s">%s</p>' % (c['error'], escape(tr('Cannot read the file: %s') % err))
         mark = '<span style="background:%s;color:%s">%s</span>'
         out = ['<div dir="ltr" align="left" style="%s">' % mono]
+        replace = globals.begin(self.replace)
         for i, m in shown:
             try:
-                new = preview.replacement_text(self.regex, self.replace, raw, m)
+                new = preview.replacement_text(self.regex, replace, raw, m)
             except preview.re_error_types() as e:
                 out.append('<p style="color:%s">%s</p>' % (c['error'], escape(tr('Replace error: %s') % e)))
                 break

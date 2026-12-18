@@ -138,6 +138,7 @@ Knappen **Filtre**:
 - **Ændret inden for de sidste (dage)**: kun nye filer;
 - **Mindste størrelse / Største størrelse**: kun filer af en bestemt størrelse;
 - **Spring det over, som .gitignore udelukker**: for programmører, følger projektets `.gitignore`-filer.
+- **Filen indeholder også / Filen indeholder ikke**: søger kun i filer, der også indeholder, eller ikke indeholder, en anden tekst; i arkiver gælder det for hver fil i arkivet.
 
 Filtrene er aktive, indtil du rydder dem (*Nulstil*). Mens de udelukker filer, er knappen *Filtre* fremhævet,
 så du altid ved, at de er slået til.
@@ -249,6 +250,19 @@ udtryk, i rækkefølge. Eksempel: for at lave `31/12/2026` om til `2026-12-31`:
 - Erstat: `\4-\3-\2`
 
 `\n` i erstatningen er et linjeskift. Uden *Regex* bruges erstatningen præcis, som den er skrevet.
+
+| Erstat | |
+|---|---|
+| `\U` | herfra til \E: store bogstaver |
+| `\L` | herfra til \E: små bogstaver |
+| `\E` | slut på \U eller \L |
+| `\u` | næste bogstav stort |
+| `\l` | næste bogstav lille |
+| `\i` | tæller: 1, 2, 3… (starter forfra i hver fil) |
+| `\i{001}` | tæller med foranstillede nuller: 001, 002 |
+| `\i{10,5}` | tæller fra 10, 5 ad gangen |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Regex-hjælp** (**F2** eller knappen *.\*?*). Forklarer dit udtryk bid for bid, lader dig prøve det på din egen
 tekst og viser resultatet af erstatningen, før nogen fil røres. Til venstre er der færdige mønstre til e-mailadresser,

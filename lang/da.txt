@@ -352,3 +352,15 @@
 360=Her gemmes originalerne af de filer, der blev ændret ved de seneste erstatninger: de kan gendannes, også efter at programmet er lukket.
 361=ændret bagefter
 362=Filerne forbliver, som de er, men der kan ikke længere fortrydes.
+363=Indsæt
+364=hele den fundne tekst
+365=herfra til \\E: store bogstaver
+366=herfra til \\E: små bogstaver
+367=slut på \\U eller \\L
+368=næste bogstav stort
+369=næste bogstav lille
+370=tæller: 1, 2, 3… (starter forfra i hver fil)
+371=tæller med foranstillede nuller: 001, 002…
+372=tæller fra 10, 5 ad gangen
+373=Filen indeholder også
+374=Filen indeholder ikke

@@ -140,6 +140,7 @@ değiştirme işlemi onları atlar ve program bunu bildirir.
 - **Son (gün) içinde değiştirilen**: yalnızca yeni dosyalar;
 - **En küçük boyut / En büyük boyut**: yalnızca belirli boyuttaki dosyalar;
 - **.gitignore'un dışladıklarını atla**: programcılar için, projenin `.gitignore` dosyalarına uyar.
+- **Dosya şunu da içerir / Dosya şunu içermez**: yalnızca başka bir metni de içeren veya içermeyen dosyalarda arar; arşivlerde bu, içindeki her dosya için geçerlidir.
 
 Filtreler siz temizleyene kadar (*Sıfırla*) etkin kalır. Dosyaları dışarıda bıraktıkları sürece *Filtreler*
 düğmesi vurgulanır, böylece açık olduklarını her zaman bilirsiniz.
@@ -251,6 +252,19 @@ içi gruplardır, sırayla. Örnek: `31/12/2026` değerini `2026-12-31` yapmak i
 - Değiştir: `\4-\3-\2`
 
 Değiştirmedeki `\n` bir satır sonudur. *Regex* kapalıyken değiştirme metni tam yazıldığı gibi kullanılır.
+
+| Değiştir | |
+|---|---|
+| `\U` | buradan \E konumuna kadar: büyük harf |
+| `\L` | buradan \E konumuna kadar: küçük harf |
+| `\E` | \U veya \L sonu |
+| `\u` | sonraki harf büyük |
+| `\l` | sonraki harf küçük |
+| `\i` | sayaç: 1, 2, 3… (her dosyada baştan başlar) |
+| `\i{001}` | başında sıfır olan sayaç: 001, 002 |
+| `\i{10,5}` | 10’dan başlayan, 5’er artan sayaç |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Regex yardımcısı** (**F2** veya *.\*?* düğmesi). İfadenizi parça parça açıklar, kendi metniniz üzerinde denemenizi
 sağlar ve hiçbir dosyaya dokunmadan değiştirmenin sonucunu gösterir. Solda e-posta adresleri, URL'ler, tarihler,

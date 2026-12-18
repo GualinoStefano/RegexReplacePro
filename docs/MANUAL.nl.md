@@ -142,6 +142,7 @@ Knop **Filters**:
 - **Gewijzigd in de laatste (dagen)**: alleen recente bestanden;
 - **Minimale grootte / Maximale grootte**: alleen bestanden van een bepaalde grootte;
 - **Overslaan wat .gitignore uitsluit**: voor programmeurs, volgt de `.gitignore`-bestanden van het project.
+- **Bestand bevat ook / Bestand bevat niet**: zoekt alleen in bestanden die ook een andere tekst bevatten, of die juist niet bevatten; in archieven geldt dit voor elk bestand daarin.
 
 De filters blijven actief tot je ze wist (*Herstellen*). Zolang ze bestanden uitsluiten, is de knop *Filters*
 gemarkeerd, zodat je altijd weet dat ze aan staan.
@@ -256,6 +257,19 @@ tussen haakjes van je expressie, op volgorde. Voorbeeld: om `31/12/2026` in `202
 - Vervangen: `\4-\3-\2`
 
 `\n` in de vervanging is een regeleinde. Zonder *Regex* wordt de vervanging precies zo gebruikt als ze getypt is.
+
+| Vervangen | |
+|---|---|
+| `\U` | van hier tot \E: hoofdletters |
+| `\L` | van hier tot \E: kleine letters |
+| `\E` | einde van \U of \L |
+| `\u` | volgende letter als hoofdletter |
+| `\l` | volgende letter als kleine letter |
+| `\i` | teller: 1, 2, 3… (begint opnieuw in elk bestand) |
+| `\i{001}` | teller met voorloopnullen: 001, 002 |
+| `\i{10,5}` | teller vanaf 10, in stappen van 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Regex-hulp** (**F2** of de knop *.\*?*). Legt je expressie stukje voor stukje uit, laat je haar op je eigen
 tekst uitproberen en toont het resultaat van de vervanging voordat er een bestand wordt aangeraakt. Links staan

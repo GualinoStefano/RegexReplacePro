@@ -140,6 +140,7 @@ Poga **Filtri**:
 - **Mainīti pēdējās (dienās)**: tikai jauni faili;
 - **Mazākais lielums / Lielākais lielums**: tikai noteikta izmēra faili;
 - **Izlaist to, ko izslēdz .gitignore**: programmētājiem, ievēro projekta `.gitignore` failus.
+- **Failā ir arī / Failā nav**: meklē tikai failos, kuros ir arī cits teksts vai kuros tā nav; arhīvos tas attiecas uz katru tajos esošo failu.
 
 Filtri paliek spēkā, līdz tos notīrāt (*Atiestatīt*). Kamēr tie izslēdz failus, poga *Filtri* ir izcelta, tāpēc
 jūs vienmēr zināt, ka tie ir ieslēgti.
@@ -250,6 +251,19 @@ iekavās esošās grupas secībā. Piemērs: lai `31/12/2026` pārvērstu par `2
 - Aizstāt: `\4-\3-\2`
 
 Aizstājējā `\n` ir rindas beigas. Bez *Regex* aizstājējteksts tiek izmantots tieši tā, kā uzrakstīts.
+
+| Aizstāt | |
+|---|---|
+| `\U` | no šejienes līdz \E: lielie burti |
+| `\L` | no šejienes līdz \E: mazie burti |
+| `\E` | \U vai \L beigas |
+| `\u` | nākamais burts lielais |
+| `\l` | nākamais burts mazais |
+| `\i` | skaitītājs: 1, 2, 3… (katrā failā sākas no jauna) |
+| `\i{001}` | skaitītājs ar nullēm priekšā: 001, 002 |
+| `\i{10,5}` | skaitītājs no 10, ik pa 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Regex palīgs** (**F2** vai poga *.\*?*). Izskaidro izteiksmi pa daļām, ļauj to izmēģināt ar savu tekstu un parāda
 aizstāšanas rezultātu, pirms tiek aizskarts kāds fails. Pa kreisi ir gatavi šabloni e-pasta adresēm, URL, datumiem,

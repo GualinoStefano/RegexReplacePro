@@ -137,6 +137,7 @@ Nút **Bộ lọc**:
 - **Sửa đổi trong (ngày) gần đây**: chỉ tệp mới gần đây;
 - **Kích thước tối thiểu / Kích thước tối đa**: chỉ tệp có kích thước nhất định;
 - **Bỏ qua những gì .gitignore loại trừ**: cho lập trình viên, tuân theo các tệp `.gitignore` của dự án.
+- **Tệp cũng chứa / Tệp không chứa**: chỉ tìm trong các tệp cũng chứa, hoặc không chứa, một văn bản khác; trong tệp nén, điều kiện áp dụng cho từng tệp bên trong.
 
 Bộ lọc vẫn hoạt động cho đến khi bạn xóa chúng (*Đặt lại*). Khi chúng loại trừ tệp, nút *Bộ lọc* được tô sáng,
 nên bạn luôn biết chúng đang bật.
@@ -247,6 +248,19 @@ ngoặc đơn của biểu thức, theo thứ tự. Ví dụ: để biến `31/1
 - Thay bằng: `\4-\3-\2`
 
 `\n` trong phần thay thế là ký tự xuống dòng. Khi không bật *Regex*, phần thay thế được dùng đúng như đã viết.
+
+| Thay bằng | |
+|---|---|
+| `\U` | từ đây đến \E: chữ hoa |
+| `\L` | từ đây đến \E: chữ thường |
+| `\E` | kết thúc \U hoặc \L |
+| `\u` | chữ cái tiếp theo viết hoa |
+| `\l` | chữ cái tiếp theo viết thường |
+| `\i` | bộ đếm: 1, 2, 3… (bắt đầu lại trong mỗi tệp) |
+| `\i{001}` | bộ đếm có số 0 ở đầu: 001, 002 |
+| `\i{10,5}` | bộ đếm từ 10, mỗi lần thêm 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Trợ giúp regex** (**F2** hoặc nút *.\*?*). Giải thích biểu thức của bạn từng phần, cho bạn thử trên văn bản của
 mình và hiển thị kết quả thay thế trước khi bất kỳ tệp nào bị động đến. Bên trái có các mẫu dựng sẵn cho email, URL,

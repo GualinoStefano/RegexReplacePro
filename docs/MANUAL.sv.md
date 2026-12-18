@@ -138,6 +138,7 @@ Knappen **Filter**:
 - **Ändrade de senaste (dagarna)**: bara nya filer;
 - **Minsta storlek / Största storlek**: bara filer av en viss storlek;
 - **Hoppa över det som .gitignore utesluter**: för programmerare, följer projektets `.gitignore`-filer.
+- **Filen innehåller även / Filen innehåller inte**: söker bara i filer som även innehåller, eller inte innehåller, en annan text; i arkiv gäller det varje fil i arkivet.
 
 Filtren är aktiva tills du rensar dem (*Återställ*). Medan de utesluter filer är knappen *Filter* markerad, så
 att du alltid vet att de är på.
@@ -247,6 +248,19 @@ ditt uttryck, i ordning. Exempel: för att göra om `31/12/2026` till `2026-12-3
 - Ersätt: `\4-\3-\2`
 
 `\n` i ersättningen är en radbrytning. Utan *Regex* används ersättningen exakt som den skrevs.
+
+| Ersätt | |
+|---|---|
+| `\U` | härifrån till \E: versaler |
+| `\L` | härifrån till \E: gemener |
+| `\E` | slut på \U eller \L |
+| `\u` | nästa bokstav versal |
+| `\l` | nästa bokstav gemen |
+| `\i` | räknare: 1, 2, 3… (börjar om i varje fil) |
+| `\i{001}` | räknare med inledande nollor: 001, 002 |
+| `\i{10,5}` | räknare från 10, 5 i taget |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Regex-hjälp** (**F2** eller knappen *.\*?*). Förklarar ditt uttryck del för del, låter dig prova det på din egen
 text och visar resultatet av ersättningen innan någon fil rörs. Till vänster finns färdiga mönster för e-postadresser,

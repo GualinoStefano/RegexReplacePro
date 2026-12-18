@@ -66,9 +66,13 @@ def build_parser():
     g.add_argument('--days', type=float, metavar='N', help='only files modified in the last N days')
     g.add_argument('--min-size', type=float, metavar='MB')
     g.add_argument('--max-size', type=float, metavar='MB')
+    g.add_argument('--contains', metavar='TEXT', help='only files that also contain TEXT '
+                                                      '(a regex with -E; -i applies too)')
+    g.add_argument('--not-contains', metavar='TEXT', help='only files that do not contain TEXT')
     g = p.add_argument_group('replace')
     g.add_argument('-r', '--replace', metavar='TEXT', help='replacement; in a regex \\1 is the whole match, '
-                                                           '\\2... are your groups')
+                                                           '\\2... are your groups, \\U \\L \\u \\l \\E change case, '
+                                                           '\\i \\i{001} \\i{10,5} are counters')
     g.add_argument('--apply', action='store_true', help='really modify the files (without it nothing is changed)')
     g.add_argument('--backup', metavar='FOLDER', help='copy each file there before modifying it '
                                                       '(default: the backup folder of the program, if set)')
@@ -96,7 +100,8 @@ def plan(a, settings):
            'subFolders': True, 'multi': None}
     out.update((k, False) for k in ('caseSensitive', 'wholeWord', 'regularExpression', 'dotall', 'zipfiles',
                                     'msoffice', 'pdf'))
-    out.update(filter_days=0, filter_min_mb=0, filter_max_mb=0, filter_gitignore=False)
+    out.update(filter_days=0, filter_min_mb=0, filter_max_mb=0, filter_gitignore=False, filter_has='', filter_lacks='',
+               filter_text_icase=False, filter_text_regex=False)
     paths = list(a.args)
     if a.saved and a.rules:
         raise Failure('use either --saved or --rules')
@@ -141,6 +146,10 @@ def plan(a, settings):
                     ('dotall', a.dot_all), ('zipfiles', a.archives), ('msoffice', a.office), ('pdf', a.pdf),
                     ('filter_gitignore', a.gitignore)):
         out[key] = out[key] is True or on
+    if a.contains is not None or a.not_contains is not None:
+        # al posto delle condizioni della ricerca salvata, con le opzioni date qui
+        out.update(filter_has=a.contains or '', filter_lacks=a.not_contains or '',
+                   filter_text_icase=a.ignore_case, filter_text_regex=a.regex)
     if a.no_subfolders:
         out['subFolders'] = False
     for key, value in (('filter_days', a.days), ('filter_min_mb', a.min_size), ('filter_max_mb', a.max_size)):
@@ -219,7 +228,12 @@ def run(a, settings):
     settings.settings['backup_dir'] = backup
 
     from PySide6 import QtCore
-    from SrObjects import mpworker, report, srcore
+    from SrObjects import condition, mpworker, report, srcore
+    try:
+        only = condition.build({k: v if v is True or isinstance(v, str) else '' for k, v in o.items()
+                                if k in condition.TEXTS + condition.FLAGS})
+    except condition.ConditionError as e:
+        raise Failure('invalid condition "%s": %s' % e.args)
 
     class Owner(QtCore.QObject):
         srworking = True
@@ -233,6 +247,7 @@ def run(a, settings):
                          o['wholeWord'] and not o['regularExpression'], o['regularExpression'], False, o['dotall'],
                          o['pdf'], o['zipfiles'])
     core.office, core.multi = o['msoffice'], o['multi']
+    core.condition = only
     core.max_per_file = core.max_total = report.MAX_ROWS['xlsx']
     core.cache_bytes = 0                  # una ricerca sola: la cache non serve
     srcore.CACHE.configure(0, None)

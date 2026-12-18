@@ -128,6 +128,7 @@
 - **{{Modified in the last (days)}}**: רק קבצים חדשים;
 - **{{Size at least}} / {{Size at most}}**: רק קבצים בגודל מסוים;
 - **{{Skip what .gitignore excludes}}**: למתכנתים, פועל לפי קובצי `.gitignore` של הפרויקט.
+- **{{File also contains}} / {{File does not contain}}**: מחפש רק בקבצים שמכילים גם טקסט אחר, או שאינם מכילים אותו; בארכיונים זה חל על כל קובץ שבתוכם.
 
 המסננים נשארים פעילים עד שתנקו אותם (*{{Reset}}*). כל עוד הם מוציאים קבצים, הכפתור *{{Filters}}* מודגש, כך שתמיד תדעו שהם פועלים.
 
@@ -221,6 +222,19 @@
 - {{Replace}}: `\4-\3-\2`
 
 `\n` בהחלפה הוא סוף שורה. בלי *{{Regex}}*, טקסט ההחלפה משמש בדיוק כפי שנכתב.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** או הכפתור *.\*?*). מסביר את הביטוי חלק אחר חלק, מאפשר לנסות אותו על הטקסט שלכם, ומציג את תוצאת ההחלפה לפני שנוגעים בקובץ כלשהו. משמאל יש תבניות מוכנות לכתובות דוא"ל, כתובות URL, תאריכים, מספרים ועוד.
 

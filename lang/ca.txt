@@ -352,3 +352,15 @@
 360=Aquí es conserven els originals dels fitxers modificats per les últimes substitucions: podeu restaurar-los fins i tot després de tancar el programa.
 361=modificat després
 362=Els fitxers es queden com estan, però ja no es podrà desfer.
+363=Insereix
+364=tot el text trobat
+365=d’aquí a \\E: majúscules
+366=d’aquí a \\E: minúscules
+367=final de \\U o \\L
+368=lletra següent en majúscula
+369=lletra següent en minúscula
+370=comptador: 1, 2, 3… (torna a començar a cada fitxer)
+371=comptador amb zeros al davant: 001, 002…
+372=comptador des de 10, de 5 en 5
+373=El fitxer també conté
+374=El fitxer no conté

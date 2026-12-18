@@ -140,6 +140,7 @@ Tombol **{{Filters}}**:
 - **{{Modified in the last (days)}}**: hanya berkas terbaru;
 - **{{Size at least}} / {{Size at most}}**: hanya berkas dengan ukuran tertentu;
 - **{{Skip what .gitignore excludes}}**: untuk pemrogram, mengikuti berkas `.gitignore` proyek.
+- **{{File also contains}} / {{File does not contain}}**: hanya mencari di berkas yang juga memuat, atau tidak memuat, teks lain; di dalam arsip ini berlaku untuk setiap berkas di dalamnya.
 
 Filter tetap aktif sampai Anda menghapusnya (*{{Reset}}*). Selama filter mengecualikan berkas, tombol *{{Filters}}*
 disorot, sehingga Anda selalu tahu bahwa filter sedang aktif.
@@ -253,6 +254,19 @@ tanda kurung di ekspresi Anda, berurutan. Contoh: untuk mengubah `31/12/2026` me
 - {{Replace}}: `\4-\3-\2`
 
 `\n` di penggantian adalah akhir baris. Tanpa *{{Regex}}*, penggantian digunakan persis seperti yang ditulis.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** atau tombol *.\*?*). Menjelaskan ekspresi Anda bagian demi bagian, memungkinkan Anda
 mencobanya pada teks Anda sendiri, dan menampilkan hasil penggantian sebelum berkas apa pun disentuh. Di kiri ada pola

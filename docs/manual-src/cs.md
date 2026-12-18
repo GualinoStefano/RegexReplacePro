@@ -141,6 +141,7 @@ Tlačítko **{{Filters}}**:
 - **{{Modified in the last (days)}}**: jen nedávné soubory;
 - **{{Size at least}} / {{Size at most}}**: jen soubory určité velikosti;
 - **{{Skip what .gitignore excludes}}**: pro programátory, řídí se soubory `.gitignore` projektu.
+- **{{File also contains}} / {{File does not contain}}**: hledá jen v souborech, které obsahují také jiný text, nebo ho neobsahují; v archivech to platí pro každý soubor uvnitř.
 
 Filtry zůstávají aktivní, dokud je nevymažete (*{{Reset}}*). Když vylučují soubory, je tlačítko *{{Filters}}*
 zvýrazněné, takže vždy víte, že jsou zapnuté.
@@ -250,6 +251,19 @@ vašeho výrazu, popořadě. Příklad: chcete-li změnit `31/12/2026` na `2026-
 - {{Replace}}: `\4-\3-\2`
 
 `\n` v nahrazení je nový řádek. Bez *{{Regex}}* se náhradní text použije přesně tak, jak byl napsán.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** nebo tlačítko *.\*?*). Vysvětlí váš výraz po částech, nechá vás ho vyzkoušet na vlastním
 textu a ukáže výsledek nahrazení dřív, než se změní jakýkoli soubor. Vlevo jsou hotové vzory pro e-mailové adresy,

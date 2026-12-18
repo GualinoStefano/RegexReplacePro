@@ -138,6 +138,7 @@ Knappen **{{Filters}}**:
 - **{{Modified in the last (days)}}**: bara nya filer;
 - **{{Size at least}} / {{Size at most}}**: bara filer av en viss storlek;
 - **{{Skip what .gitignore excludes}}**: för programmerare, följer projektets `.gitignore`-filer.
+- **{{File also contains}} / {{File does not contain}}**: söker bara i filer som även innehåller, eller inte innehåller, en annan text; i arkiv gäller det varje fil i arkivet.
 
 Filtren är aktiva tills du rensar dem (*{{Reset}}*). Medan de utesluter filer är knappen *{{Filters}}* markerad, så
 att du alltid vet att de är på.
@@ -247,6 +248,19 @@ ditt uttryck, i ordning. Exempel: för att göra om `31/12/2026` till `2026-12-3
 - {{Replace}}: `\4-\3-\2`
 
 `\n` i ersättningen är en radbrytning. Utan *{{Regex}}* används ersättningen exakt som den skrevs.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** eller knappen *.\*?*). Förklarar ditt uttryck del för del, låter dig prova det på din egen
 text och visar resultatet av ersättningen innan någon fil rörs. Till vänster finns färdiga mönster för e-postadresser,

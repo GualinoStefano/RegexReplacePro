@@ -140,6 +140,7 @@ değiştirme işlemi onları atlar ve program bunu bildirir.
 - **{{Modified in the last (days)}}**: yalnızca yeni dosyalar;
 - **{{Size at least}} / {{Size at most}}**: yalnızca belirli boyuttaki dosyalar;
 - **{{Skip what .gitignore excludes}}**: programcılar için, projenin `.gitignore` dosyalarına uyar.
+- **{{File also contains}} / {{File does not contain}}**: yalnızca başka bir metni de içeren veya içermeyen dosyalarda arar; arşivlerde bu, içindeki her dosya için geçerlidir.
 
 Filtreler siz temizleyene kadar (*{{Reset}}*) etkin kalır. Dosyaları dışarıda bıraktıkları sürece *{{Filters}}*
 düğmesi vurgulanır, böylece açık olduklarını her zaman bilirsiniz.
@@ -251,6 +252,19 @@ içi gruplardır, sırayla. Örnek: `31/12/2026` değerini `2026-12-31` yapmak i
 - {{Replace}}: `\4-\3-\2`
 
 Değiştirmedeki `\n` bir satır sonudur. *{{Regex}}* kapalıyken değiştirme metni tam yazıldığı gibi kullanılır.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** veya *.\*?* düğmesi). İfadenizi parça parça açıklar, kendi metniniz üzerinde denemenizi
 sağlar ve hiçbir dosyaya dokunmadan değiştirmenin sonucunu gösterir. Solda e-posta adresleri, URL'ler, tarihler,

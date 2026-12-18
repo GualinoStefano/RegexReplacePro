@@ -141,6 +141,7 @@ A **{{Filters}}** gomb:
 - **{{Modified in the last (days)}}**: csak az újabb fájlok;
 - **{{Size at least}} / {{Size at most}}**: csak adott méretű fájlok;
 - **{{Skip what .gitignore excludes}}**: programozóknak, követi a projekt `.gitignore` fájljait.
+- **{{File also contains}} / {{File does not contain}}**: csak azokban a fájlokban keres, amelyek egy másik szöveget is tartalmaznak, vagy nem tartalmazzák azt; archívumokban ez minden benne lévő fájlra érvényes.
 
 A szűrők addig aktívak, amíg nem törli őket (*{{Reset}}*). Amíg fájlokat zárnak ki, a *{{Filters}}* gomb ki van emelve,
 így mindig tudja, hogy be vannak kapcsolva.
@@ -254,6 +255,19 @@ zárójeles csoportjai sorrendben. Példa: a `31/12/2026` átalakítása `2026-1
 - {{Replace}}: `\4-\3-\2`
 
 A cserében a `\n` sortörést jelent. *{{Regex}}* nélkül a csereszöveget pontosan úgy használja, ahogy beírta.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** vagy a *.\*?* gomb). Részenként elmagyarázza a kifejezést, kipróbálhatja a saját
 szövegén, és megmutatja a csere eredményét, mielőtt bármelyik fájlhoz hozzányúlna. Bal oldalt kész minták vannak

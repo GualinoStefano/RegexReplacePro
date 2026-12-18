@@ -60,7 +60,18 @@ class RegexGui(QtWidgets.QDialog):
             edit.setFont(mono)
             edit.setLayoutDirection(Qt.LeftToRight)
             edit.textChanged.connect(lambda *_: self.timer.start())
-            form.addRow(text, edit)
+            if edit is self.find:
+                form.addRow(text, edit)
+        insert = QtWidgets.QPushButton(tr('Insert'))
+        insert.setAutoDefault(False)
+        menu = QtWidgets.QMenu(insert)
+        for token, text in regexhelp.replace_tokens():
+            menu.addAction('%s    %s' % (_ltr(token), text), lambda *_, t=token: self._insert(t))
+        insert.setMenu(menu)
+        row = QtWidgets.QHBoxLayout()
+        row.addWidget(self.replace, 1)
+        row.addWidget(insert)
+        form.addRow(tr('Replace'), row)
         rv.addLayout(form)
         self.error = QtWidgets.QLabel()
         self.error.setWordWrap(True)
@@ -133,6 +144,10 @@ class RegexGui(QtWidgets.QDialog):
         v.addWidget(widget, 1)
         return w
 
+    def _insert(self, token):
+        self.replace.insert(token)
+        self.replace.setFocus()
+
     def _example(self, item, *_):
         if item is not None:
             self.find.setText(item.data(Qt.UserRole))
@@ -193,6 +208,7 @@ class RegexGui(QtWidgets.QDialog):
 
         def pos(i):
             return i + sum(1 for w in wide if w < i)
+        expand = globals.begin(replace) if replace is not None else None
         for m in (rx.finditer(text) if rx is not None else ()):
             n += 1
             if n <= MAX_SHOWN:
@@ -203,7 +219,7 @@ class RegexGui(QtWidgets.QDialog):
                 sel.cursor, sel.format = cur, fmt
                 sels.append(sel)
             if replace is not None:
-                out += (text[last:m.start()], m.expand(replace))
+                out += (text[last:m.start()], expand(m))
                 last = m.end()
         self.text.setExtraSelections(sels)
         self.count.setText('' if rx is None else tr('1 match') if n == 1 else tr('%s matches') % n)

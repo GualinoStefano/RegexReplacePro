@@ -352,3 +352,15 @@
 360=Čia saugomi paskutinių keitimų pakeistų failų originalai: juos galima atkurti ir uždarius programą.
 361=pakeistas vėliau
 362=Failai lieka tokie, kokie yra, bet atšaukti nebebus galima.
+363=Įterpti
+364=visas rastas tekstas
+365=nuo čia iki \\E: didžiosios raidės
+366=nuo čia iki \\E: mažosios raidės
+367=\\U arba \\L pabaiga
+368=kita raidė didžioji
+369=kita raidė mažoji
+370=skaitiklis: 1, 2, 3… (kiekviename faile iš naujo)
+371=skaitiklis su nuliais priekyje: 001, 002…
+372=skaitiklis nuo 10, kas 5
+373=Faile taip pat yra
+374=Faile nėra

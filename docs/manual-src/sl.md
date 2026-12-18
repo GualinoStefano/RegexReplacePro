@@ -138,6 +138,7 @@ Gumb **{{Filters}}**:
 - **{{Modified in the last (days)}}**: samo novejše datoteke;
 - **{{Size at least}} / {{Size at most}}**: samo datoteke določene velikosti;
 - **{{Skip what .gitignore excludes}}**: za programerje, upošteva datoteke `.gitignore` projekta.
+- **{{File also contains}} / {{File does not contain}}**: išče samo v datotekah, ki vsebujejo tudi drugo besedilo ali ga ne vsebujejo; v arhivih to velja za vsako datoteko v njih.
 
 Filtri ostanejo vklopljeni, dokler jih ne počistite (*{{Reset}}*). Ko izključujejo datoteke, je gumb *{{Filters}}*
 poudarjen, tako da vedno veste, da so vklopljeni.
@@ -249,6 +250,19 @@ vašega izraza, po vrsti. Primer: da `31/12/2026` spremenite v `2026-12-31`:
 - {{Replace}}: `\4-\3-\2`
 
 `\n` v zamenjavi je prelom vrstice. Brez *{{Regex}}* se zamenjava uporabi natanko tako, kot je vpisana.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** ali gumb *.\*?*). Razloži vaš izraz del za delom, omogoči preizkus na lastnem besedilu
 in prikaže rezultat zamenjave, preden se dotaknete katerekoli datoteke. Na levi so pripravljeni vzorci za e-poštne

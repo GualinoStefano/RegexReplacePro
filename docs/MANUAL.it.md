@@ -140,6 +140,7 @@ Pulsante **Filtri**:
 - **Modificati negli ultimi (giorni)**: solo i file recenti;
 - **Dimensione minima / Dimensione massima**: solo i file di una certa dimensione;
 - **Salta ciò che .gitignore esclude**: per chi programma, segue i file `.gitignore` del progetto.
+- **Il file contiene anche / Il file non contiene**: cerca solo nei file che contengono anche, o che non contengono, un altro testo; negli archivi vale per ogni file contenuto.
 
 I filtri restano attivi finché non li azzeri (*Ripristina*). Mentre escludono dei file il pulsante *Filtri*
 è evidenziato, così sai sempre che sono attivi.
@@ -254,6 +255,19 @@ parentesi della tua espressione, in ordine. Esempio: per trasformare `31/12/2026
 - Sostituisci: `\4-\3-\2`
 
 `\n` nella sostituzione è un a capo. Senza *Regex*, la sostituzione viene usata esattamente come è scritta.
+
+| Sostituisci | |
+|---|---|
+| `\U` | da qui a \E: maiuscolo |
+| `\L` | da qui a \E: minuscolo |
+| `\E` | fine di \U o \L |
+| `\u` | lettera seguente maiuscola |
+| `\l` | lettera seguente minuscola |
+| `\i` | contatore: 1, 2, 3… (riparte in ogni file) |
+| `\i{001}` | contatore con gli zeri davanti: 001, 002 |
+| `\i{10,5}` | contatore da 10, di 5 in 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Aiuto per le regex** (**F2** o il pulsante *.\*?*). Spiega la tua espressione pezzo per pezzo, ti fa provarla sul
 tuo testo e mostra il risultato della sostituzione prima di toccare qualsiasi file. A sinistra ci sono modelli

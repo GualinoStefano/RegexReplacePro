@@ -37,7 +37,7 @@ import i18n  # noqa: E402
 from i18n import tr  # noqa: E402
 from gui import settingsGui, aboutGui, preview, savedGui, batchGui, regexGui, tutorialGui, reviewGui, replacelogGui  # noqa: E402
 from SrWidgets import treewidget, combobox, elidedlabel, filefilter, picker  # noqa: E402
-from SrObjects import report, grabber, srcore, mpworker, replacelog  # noqa: E402
+from SrObjects import condition, report, grabber, srcore, mpworker, replacelog  # noqa: E402
 
 POLL_MS = 100  # frequenza di aggiornamento della GUI durante la ricerca
 FLUSH_COST_FACTOR = 4   # dopo un aggiornamento della lista costato t, il prossimo tra almeno 4*t
@@ -1015,6 +1015,12 @@ class MainWindow(QtWidgets.QMainWindow):
             if err:
                 QtWidgets.QMessageBox.critical(self, tr('Regular expression'), tr('Replace error: %s') % err)
                 return
+        try:
+            only = condition.build(filefilter.values())
+        except condition.ConditionError as e:
+            QtWidgets.QMessageBox.critical(self, tr('Filters'), '“%s”\n%s' % (
+                e.args[0], tr('Invalid expression:\n%s') % e.args[1]))
+            return
         if not self.preview.closeEditor():
             return
         self.updateSettingsValues(batch is None)
@@ -1045,6 +1051,7 @@ class MainWindow(QtWidgets.QMainWindow):
                 opts['regularExpression'], False, opts['dotall'], opts['pdf'], opts['zipfiles'])
             core.office = opts['msoffice']
             core.multi = batch
+            core.condition = only
             core.undo_base = replacelog.BASE if replacelog.keep(Modules.Settings) else None
             core.undo_info = {'folder': p_path, 'rules': [list(pair) for pair in batch.source]} if batch is not None \
                 else {'folder': p_path, 'find': p_search, 'replace': p_replace}

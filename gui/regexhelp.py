@@ -30,6 +30,22 @@ def examples():
     )
 
 
+def replace_tokens():
+    """((testo da inserire nella sostituzione, spiegazione), ...)"""
+    return (
+        ('\\1', tr('the whole match')),
+        ('\\2', tr('group %s, reusable in the replacement') % '\\2'),
+        ('\\U', tr('from here to \\E: uppercase')),
+        ('\\L', tr('from here to \\E: lowercase')),
+        ('\\E', tr('end of \\U or \\L')),
+        ('\\u', tr('next letter uppercase')),
+        ('\\l', tr('next letter lowercase')),
+        ('\\i', tr('counter: 1, 2, 3… (restarts in each file)')),
+        ('\\i{001}', tr('counter with leading zeros: 001, 002…')),
+        ('\\i{10,5}', tr('counter from 10, adding 5 each time')),
+    )
+
+
 SAMPLE = '''info@example.com, anna.rossi@mail.example.org
 https://www.example.com/page?id=5
 192.168.1.10  10.0.0.1

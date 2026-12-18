@@ -352,3 +352,15 @@
 360=Berkas asli yang diubah oleh penggantian terakhir disimpan di sini: Anda dapat memulihkannya bahkan setelah program ditutup.
 361=diubah setelahnya
 362=Berkas tetap seperti adanya, tetapi tidak dapat diurungkan lagi.
+363=Sisipkan
+364=seluruh teks yang ditemukan
+365=dari sini sampai \\E: huruf besar
+366=dari sini sampai \\E: huruf kecil
+367=akhir \\U atau \\L
+368=huruf berikutnya huruf besar
+369=huruf berikutnya huruf kecil
+370=penghitung: 1, 2, 3… (mulai lagi di setiap berkas)
+371=penghitung dengan nol di depan: 001, 002…
+372=penghitung dari 10, bertambah 5 setiap kali
+373=Berkas juga memuat
+374=Berkas tidak memuat

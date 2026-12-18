@@ -140,6 +140,7 @@ Nupp **{{Filters}}**:
 - **{{Modified in the last (days)}}**: ainult hiljutised failid;
 - **{{Size at least}} / {{Size at most}}**: ainult kindla suurusega failid;
 - **{{Skip what .gitignore excludes}}**: programmeerijatele, järgib projekti `.gitignore` faile.
+- **{{File also contains}} / {{File does not contain}}**: otsib ainult failidest, mis sisaldavad ka teist teksti või ei sisalda seda; arhiivides kehtib see iga sisalduva faili kohta.
 
 Filtrid jäävad kehtima, kuni need tühjendate (*{{Reset}}*). Kui need jätavad faile välja, on nupp *{{Filters}}* esile
 tõstetud, nii et teate alati, et need on sees.
@@ -249,6 +250,19 @@ olevad rühmad järjekorras. Näide: `31/12/2026` muutmiseks kujule `2026-12-31`
 - {{Replace}}: `\4-\3-\2`
 
 `\n` asenduses on reavahetus. Ilma valikuta *{{Regex}}* kasutatakse asendust täpselt nii, nagu see on kirjutatud.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** või nupp *.\*?*). Selgitab avaldist tükk-tükilt, laseb seda proovida oma tekstil ja
 näitab asenduse tulemust enne, kui ühtegi faili puudutatakse. Vasakul on valmis mustrid e-posti aadresside, URL-ide,

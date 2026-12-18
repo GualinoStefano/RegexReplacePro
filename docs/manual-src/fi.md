@@ -141,6 +141,7 @@ Painike **{{Filters}}**:
 - **{{Modified in the last (days)}}**: vain tuoreet tiedostot;
 - **{{Size at least}} / {{Size at most}}**: vain tietyn kokoiset tiedostot;
 - **{{Skip what .gitignore excludes}}**: ohjelmoijille, noudattaa projektin `.gitignore`-tiedostoja.
+- **{{File also contains}} / {{File does not contain}}**: hakee vain tiedostoista, jotka sisältävät myös toisen tekstin tai eivät sisällä sitä; arkistoissa ehto koskee jokaista arkiston tiedostoa.
 
 Suodattimet pysyvät voimassa, kunnes tyhjennät ne (*{{Reset}}*). Kun ne rajaavat tiedostoja pois, painike
 *{{Filters}}* on korostettu, joten tiedät aina, että ne ovat päällä.
@@ -253,6 +254,19 @@ olevat ryhmät järjestyksessä. Esimerkki: muuttaaksesi `31/12/2026` muotoon `2
 - {{Replace}}: `\4-\3-\2`
 
 `\n` korvauksessa on rivinvaihto. Ilman asetusta *{{Regex}}* korvausta käytetään täsmälleen kirjoitetussa muodossa.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** tai painike *.\*?*). Selittää lausekkeen pala palalta, antaa kokeilla sitä omaan
 tekstiisi ja näyttää korvauksen tuloksen ennen kuin mihinkään tiedostoon kosketaan. Vasemmalla on valmiita kuvioita

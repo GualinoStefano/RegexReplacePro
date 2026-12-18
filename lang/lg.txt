@@ -352,3 +352,15 @@
 360=Fayiro ezaasooka, ezaakyusibwa okukyusa okwasembyeyo, zikuumibwa wano: osobola okuzizzaawo ne bw'oba oggaddewo puloguramu.
 361=yakyusibwa oluvannyuma
 362=Fayiro zisigala nga bwe ziri, naye tojja kusobola kuzzaawo nate.
+363=Yingiza
+364=ebigambo byonna ebizuuliddwa
+365=okuva wano okutuuka ku \\E: ennukuta ennene
+366=okuva wano okutuuka ku \\E: ennukuta entono
+367=enkomerero ya \\U oba \\L
+368=ennukuta eddako nnene
+369=ennukuta eddako ntono
+370=omubazi: 1, 2, 3… (atandika buto mu buli fayiro)
+371=omubazi alina ziro mu maaso: 001, 002…
+372=omubazi okuva ku 10, ng’ayongerako 5 buli mulundi
+373=Fayiro erimu ne
+374=Fayiro temuli

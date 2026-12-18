@@ -138,6 +138,7 @@ Knappen **{{Filters}}**:
 - **{{Modified in the last (days)}}**: kun nye filer;
 - **{{Size at least}} / {{Size at most}}**: kun filer af en bestemt størrelse;
 - **{{Skip what .gitignore excludes}}**: for programmører, følger projektets `.gitignore`-filer.
+- **{{File also contains}} / {{File does not contain}}**: søger kun i filer, der også indeholder, eller ikke indeholder, en anden tekst; i arkiver gælder det for hver fil i arkivet.
 
 Filtrene er aktive, indtil du rydder dem (*{{Reset}}*). Mens de udelukker filer, er knappen *{{Filters}}* fremhævet,
 så du altid ved, at de er slået til.
@@ -249,6 +250,19 @@ udtryk, i rækkefølge. Eksempel: for at lave `31/12/2026` om til `2026-12-31`:
 - {{Replace}}: `\4-\3-\2`
 
 `\n` i erstatningen er et linjeskift. Uden *{{Regex}}* bruges erstatningen præcis, som den er skrevet.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** eller knappen *.\*?*). Forklarer dit udtryk bid for bid, lader dig prøve det på din egen
 tekst og viser resultatet af erstatningen, før nogen fil røres. Til venstre er der færdige mønstre til e-mailadresser,

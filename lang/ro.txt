@@ -352,3 +352,15 @@
 360=Aici se păstrează originalele fișierelor modificate de ultimele înlocuiri: le puteți restaura și după închiderea programului.
 361=modificat ulterior
 362=Fișierele rămân așa cum sunt, dar nu se va mai putea anula.
+363=Inserează
+364=tot textul găsit
+365=de aici până la \\E: majuscule
+366=de aici până la \\E: minuscule
+367=sfârșitul lui \\U sau \\L
+368=litera următoare majusculă
+369=litera următoare minusculă
+370=contor: 1, 2, 3… (reîncepe în fiecare fișier)
+371=contor cu zerouri în față: 001, 002…
+372=contor de la 10, din 5 în 5
+373=Fișierul conține și
+374=Fișierul nu conține

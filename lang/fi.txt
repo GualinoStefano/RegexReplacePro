@@ -352,3 +352,15 @@
 360=Tässä säilytetään viimeisimpien korvausten muuttamien tiedostojen alkuperäiset versiot: ne voi palauttaa myös ohjelman sulkemisen jälkeen.
 361=muutettu jälkeenpäin
 362=Tiedostot jäävät ennalleen, mutta kumoaminen ei ole enää mahdollista.
+363=Lisää
+364=koko löydetty teksti
+365=tästä kohtaan \\E: isot kirjaimet
+366=tästä kohtaan \\E: pienet kirjaimet
+367=\\U:n tai \\L:n loppu
+368=seuraava kirjain isoksi
+369=seuraava kirjain pieneksi
+370=laskuri: 1, 2, 3… (alkaa alusta joka tiedostossa)
+371=laskuri etunollilla: 001, 002…
+372=laskuri luvusta 10, viiden välein
+373=Tiedosto sisältää myös
+374=Tiedosto ei sisällä

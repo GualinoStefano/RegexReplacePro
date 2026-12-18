@@ -141,6 +141,7 @@ Painike **Suodattimet**:
 - **Muutettu viimeisten (päivien) aikana**: vain tuoreet tiedostot;
 - **Vähimmäiskoko / Enimmäiskoko**: vain tietyn kokoiset tiedostot;
 - **Ohita .gitignoren poissulkemat**: ohjelmoijille, noudattaa projektin `.gitignore`-tiedostoja.
+- **Tiedosto sisältää myös / Tiedosto ei sisällä**: hakee vain tiedostoista, jotka sisältävät myös toisen tekstin tai eivät sisällä sitä; arkistoissa ehto koskee jokaista arkiston tiedostoa.
 
 Suodattimet pysyvät voimassa, kunnes tyhjennät ne (*Palauta*). Kun ne rajaavat tiedostoja pois, painike
 *Suodattimet* on korostettu, joten tiedät aina, että ne ovat päällä.
@@ -253,6 +254,19 @@ olevat ryhmät järjestyksessä. Esimerkki: muuttaaksesi `31/12/2026` muotoon `2
 - Korvaa: `\4-\3-\2`
 
 `\n` korvauksessa on rivinvaihto. Ilman asetusta *Regex* korvausta käytetään täsmälleen kirjoitetussa muodossa.
+
+| Korvaa | |
+|---|---|
+| `\U` | tästä kohtaan \E: isot kirjaimet |
+| `\L` | tästä kohtaan \E: pienet kirjaimet |
+| `\E` | \U:n tai \L:n loppu |
+| `\u` | seuraava kirjain isoksi |
+| `\l` | seuraava kirjain pieneksi |
+| `\i` | laskuri: 1, 2, 3… (alkaa alusta joka tiedostossa) |
+| `\i{001}` | laskuri etunollilla: 001, 002 |
+| `\i{10,5}` | laskuri luvusta 10, viiden välein |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Regex-apuri** (**F2** tai painike *.\*?*). Selittää lausekkeen pala palalta, antaa kokeilla sitä omaan
 tekstiisi ja näyttää korvauksen tuloksen ennen kuin mihinkään tiedostoon kosketaan. Vasemmalla on valmiita kuvioita

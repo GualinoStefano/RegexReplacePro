@@ -137,6 +137,7 @@ Nút **{{Filters}}**:
 - **{{Modified in the last (days)}}**: chỉ tệp mới gần đây;
 - **{{Size at least}} / {{Size at most}}**: chỉ tệp có kích thước nhất định;
 - **{{Skip what .gitignore excludes}}**: cho lập trình viên, tuân theo các tệp `.gitignore` của dự án.
+- **{{File also contains}} / {{File does not contain}}**: chỉ tìm trong các tệp cũng chứa, hoặc không chứa, một văn bản khác; trong tệp nén, điều kiện áp dụng cho từng tệp bên trong.
 
 Bộ lọc vẫn hoạt động cho đến khi bạn xóa chúng (*{{Reset}}*). Khi chúng loại trừ tệp, nút *{{Filters}}* được tô sáng,
 nên bạn luôn biết chúng đang bật.
@@ -247,6 +248,19 @@ ngoặc đơn của biểu thức, theo thứ tự. Ví dụ: để biến `31/1
 - {{Replace}}: `\4-\3-\2`
 
 `\n` trong phần thay thế là ký tự xuống dòng. Khi không bật *{{Regex}}*, phần thay thế được dùng đúng như đã viết.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** hoặc nút *.\*?*). Giải thích biểu thức của bạn từng phần, cho bạn thử trên văn bản của
 mình và hiển thị kết quả thay thế trước khi bất kỳ tệp nào bị động đến. Bên trái có các mẫu dựng sẵn cho email, URL,

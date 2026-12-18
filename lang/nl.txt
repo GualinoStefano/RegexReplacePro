@@ -352,3 +352,15 @@
 360=Hier worden de originelen bewaard van de bestanden die bij de laatste vervangingen zijn gewijzigd: ze zijn ook na het sluiten van het programma te herstellen.
 361=daarna gewijzigd
 362=De bestanden blijven zoals ze zijn, maar ongedaan maken kan dan niet meer.
+363=Invoegen
+364=de hele gevonden tekst
+365=van hier tot \\E: hoofdletters
+366=van hier tot \\E: kleine letters
+367=einde van \\U of \\L
+368=volgende letter als hoofdletter
+369=volgende letter als kleine letter
+370=teller: 1, 2, 3… (begint opnieuw in elk bestand)
+371=teller met voorloopnullen: 001, 002…
+372=teller vanaf 10, in stappen van 5
+373=Bestand bevat ook
+374=Bestand bevat niet

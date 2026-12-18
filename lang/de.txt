@@ -352,3 +352,15 @@
 360=Hier werden die Originale der Dateien aufbewahrt, die bei den letzten Ersetzungen geändert wurden: Sie lassen sich auch nach dem Schließen des Programms wiederherstellen.
 361=danach geändert
 362=Die Dateien bleiben, wie sie sind, aber Rückgängig ist nicht mehr möglich.
+363=Einfügen
+364=der ganze Treffer
+365=von hier bis \\E: Großbuchstaben
+366=von hier bis \\E: Kleinbuchstaben
+367=Ende von \\U oder \\L
+368=nächster Buchstabe groß
+369=nächster Buchstabe klein
+370=Zähler: 1, 2, 3… (beginnt in jeder Datei neu)
+371=Zähler mit führenden Nullen: 001, 002…
+372=Zähler ab 10, in Fünferschritten
+373=Datei enthält auch
+374=Datei enthält nicht

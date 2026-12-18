@@ -352,3 +352,15 @@
 360=Ovdje se čuvaju izvornici datoteka promijenjenih posljednjim zamjenama: mogu se vratiti i nakon zatvaranja programa.
 361=naknadno promijenjeno
 362=Datoteke ostaju kakve jesu, ali poništavanje više neće biti moguće.
+363=Umetni
+364=cijeli pronađeni tekst
+365=odavde do \\E: velika slova
+366=odavde do \\E: mala slova
+367=kraj \\U ili \\L
+368=sljedeće slovo veliko
+369=sljedeće slovo malo
+370=brojač: 1, 2, 3… (u svakoj datoteci ispočetka)
+371=brojač s nulama ispred: 001, 002…
+372=brojač od 10, po 5
+373=Datoteka sadrži i
+374=Datoteka ne sadrži

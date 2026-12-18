@@ -352,3 +352,15 @@
 360=Tu se hranijo izvirniki datotek, ki so jih spremenile zadnje zamenjave: obnoviti jih je mogoče tudi po zaprtju programa.
 361=pozneje spremenjeno
 362=Datoteke ostanejo, kakršne so, vendar razveljavitev ne bo več mogoča.
+363=Vstavi
+364=celotno najdeno besedilo
+365=od tu do \\E: velike črke
+366=od tu do \\E: male črke
+367=konec \\U ali \\L
+368=naslednja črka velika
+369=naslednja črka mala
+370=števec: 1, 2, 3… (v vsaki datoteki od začetka)
+371=števec z ničlami spredaj: 001, 002…
+372=števec od 10, po 5
+373=Datoteka vsebuje tudi
+374=Datoteka ne vsebuje

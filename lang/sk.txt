@@ -352,3 +352,15 @@
 360=Tu sa uchovávajú originály súborov zmenených poslednými nahradeniami: možno ich obnoviť aj po zatvorení programu.
 361=neskôr zmenené
 362=Súbory zostanú, ako sú, ale nahradenie sa už nebude dať vrátiť.
+363=Vložiť
+364=celý nájdený text
+365=odtiaľto po \\E: veľké písmená
+366=odtiaľto po \\E: malé písmená
+367=koniec \\U alebo \\L
+368=ďalšie písmeno veľké
+369=ďalšie písmeno malé
+370=počítadlo: 1, 2, 3… (v každom súbore od začiatku)
+371=počítadlo s nulami na začiatku: 001, 002…
+372=počítadlo od 10, po 5
+373=Súbor obsahuje aj
+374=Súbor neobsahuje

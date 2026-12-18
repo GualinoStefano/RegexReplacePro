@@ -360,7 +360,8 @@ class TextCache:
             self.size -= len(e[1])
 
 
-def search_file(path, st, data, regex, cache, auto, candidates, check=None, max_store=MAX_SHOWN_MATCHES):
+def search_file(path, st, data, regex, cache, auto, candidates, check=None, max_store=MAX_SHOWN_MATCHES,
+                condition=None):
     """Cerca in un file gia' letto (o in cache). -> dict risultato o None."""
     may_match = _prefilter_for(regex)
     if data is None:
@@ -378,10 +379,12 @@ def search_file(path, st, data, regex, cache, auto, candidates, check=None, max_
         text, enc = textcodec.decode_bytes(data, auto, candidates)
         cache.put_bytes(path, st, data, enc)
     count, matches = search_text(regex, text, check, max_store)
-    return make_result(path, '', count, enc, matches) if count else None
+    if not count or (condition is not None and not condition.ok(text)):
+        return None
+    return make_result(path, '', count, enc, matches)
 
 
-def search_document(path, st, regex, cache, check=None, max_store=MAX_SHOWN_MATCHES):
+def search_document(path, st, regex, cache, check=None, max_store=MAX_SHOWN_MATCHES, condition=None):
     """Documento Office/PDF: testo estratto (o dalla cache). -> dict risultato o None.
     Solleva docreader.DocumentError se il documento non e' leggibile."""
     got = cache.get(path, st)
@@ -391,7 +394,9 @@ def search_document(path, st, regex, cache, check=None, max_store=MAX_SHOWN_MATC
         text, lab = docreader.extract(path), docreader.label(path)
         cache.put_text(path, st, text, lab)
     count, matches = search_text(regex, text, check, max_store)
-    return make_result(path, '', count, lab, matches) if count else None
+    if not count or (condition is not None and not condition.ok(text)):
+        return None
+    return make_result(path, '', count, lab, matches)
 
 
 # ---------------------------------------------------------------- processo worker
@@ -439,6 +444,7 @@ def worker_main(wid, in_q, out_q, scan_q, cancelled, count_only):
             out_q.put(('res', job, wid, [], len(items), 0))
             continue
         regex, auto, cands = params['regex'], params['auto'], params['candidates']
+        condition = params.get('condition')
         office, pdf = params.get('office', False), params.get('pdf', False)
 
         def check():
@@ -466,7 +472,7 @@ def worker_main(wid, in_q, out_q, scan_q, cancelled, count_only):
                 check()
                 if path in docs:
                     try:
-                        r = search_document(path, st, regex, cache, check, store())
+                        r = search_document(path, st, regex, cache, check, store(), condition)
                     except docreader.DocumentError as e:
                         r = error_result(path, e)
                     if r is not None:
@@ -475,7 +481,7 @@ def worker_main(wid, in_q, out_q, scan_q, cancelled, count_only):
                     continue
                 fut = futs.get(path)
                 if fut is None:
-                    r = search_file(path, st, None, regex, cache, auto, cands, check, store())
+                    r = search_file(path, st, None, regex, cache, auto, cands, check, store(), condition)
                 else:
                     data, err = fut.result()
                     if err is None and data is None:      # file enorme: lettura ora
@@ -484,7 +490,7 @@ def worker_main(wid, in_q, out_q, scan_q, cancelled, count_only):
                         results.append(error_result(path, err))
                         done += 1
                         continue
-                    r = search_file(path, st, data, regex, cache, auto, cands, check, store())
+                    r = search_file(path, st, data, regex, cache, auto, cands, check, store(), condition)
                 if r is not None:
                     results.append(r)
                 done += 1

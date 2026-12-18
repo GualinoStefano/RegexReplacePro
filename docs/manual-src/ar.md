@@ -128,6 +128,7 @@
 - **{{Modified in the last (days)}}**: الملفات الحديثة فقط؛
 - **{{Size at least}} / {{Size at most}}**: الملفات ذات حجم معيّن فقط؛
 - **{{Skip what .gitignore excludes}}**: للمبرمجين، يتبع ملفات `.gitignore` في المشروع.
+- **{{File also contains}} / {{File does not contain}}**: يبحث فقط في الملفات التي تحتوي أيضًا على نص آخر أو التي لا تحتوي عليه؛ وفي الأرشيفات ينطبق ذلك على كل ملف بداخلها.
 
 تبقى المرشحات فعّالة حتى تمسحها (*{{Reset}}*). وما دامت تستبعد ملفات، يبقى زر *{{Filters}}* مميزًا، فتعرف دائمًا أنها مفعّلة.
 
@@ -221,6 +222,19 @@
 - {{Replace}}: `\4-\3-\2`
 
 `\n` في الاستبدال هو نهاية سطر. بدون *{{Regex}}* يُستخدم نص الاستبدال كما كُتب تمامًا.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** أو زر *.\*?*). يشرح تعبيرك جزءًا جزءًا، ويتيح لك تجربته على نصك، ويعرض نتيجة الاستبدال قبل لمس أي ملف. على اليسار أنماط جاهزة للبريد الإلكتروني وعناوين URL والتواريخ والأرقام وغيرها.
 

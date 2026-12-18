@@ -138,6 +138,7 @@ Gumb **Filtri**:
 - **Spremenjene v zadnjih (dneh)**: samo novejše datoteke;
 - **Najmanjša velikost / Največja velikost**: samo datoteke določene velikosti;
 - **Preskoči, kar izključuje .gitignore**: za programerje, upošteva datoteke `.gitignore` projekta.
+- **Datoteka vsebuje tudi / Datoteka ne vsebuje**: išče samo v datotekah, ki vsebujejo tudi drugo besedilo ali ga ne vsebujejo; v arhivih to velja za vsako datoteko v njih.
 
 Filtri ostanejo vklopljeni, dokler jih ne počistite (*Ponastavi*). Ko izključujejo datoteke, je gumb *Filtri*
 poudarjen, tako da vedno veste, da so vklopljeni.
@@ -249,6 +250,19 @@ vašega izraza, po vrsti. Primer: da `31/12/2026` spremenite v `2026-12-31`:
 - Zamenjaj: `\4-\3-\2`
 
 `\n` v zamenjavi je prelom vrstice. Brez *Regex* se zamenjava uporabi natanko tako, kot je vpisana.
+
+| Zamenjaj | |
+|---|---|
+| `\U` | od tu do \E: velike črke |
+| `\L` | od tu do \E: male črke |
+| `\E` | konec \U ali \L |
+| `\u` | naslednja črka velika |
+| `\l` | naslednja črka mala |
+| `\i` | števec: 1, 2, 3… (v vsaki datoteki od začetka) |
+| `\i{001}` | števec z ničlami spredaj: 001, 002 |
+| `\i{10,5}` | števec od 10, po 5 |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **Pomoč za regex** (**F2** ali gumb *.\*?*). Razloži vaš izraz del za delom, omogoči preizkus na lastnem besedilu
 in prikaže rezultat zamenjave, preden se dotaknete katerekoli datoteke. Na levi so pripravljeni vzorci za e-poštne

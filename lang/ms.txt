@@ -352,3 +352,15 @@
 360=Fail asal yang diubah oleh penggantian terakhir disimpan di sini: anda boleh memulihkannya walaupun selepas program ditutup.
 361=diubah kemudian
 362=Fail kekal seperti sedia ada, tetapi tidak boleh dibuat asal lagi.
+363=Sisipkan
+364=seluruh teks yang ditemui
+365=dari sini hingga \\E: huruf besar
+366=dari sini hingga \\E: huruf kecil
+367=akhir \\U atau \\L
+368=huruf seterusnya huruf besar
+369=huruf seterusnya huruf kecil
+370=pembilang: 1, 2, 3… (bermula semula dalam setiap fail)
+371=pembilang dengan sifar di hadapan: 001, 002…
+372=pembilang dari 10, bertambah 5 setiap kali
+373=Fail juga mengandungi
+374=Fail tidak mengandungi

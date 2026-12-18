@@ -128,6 +128,7 @@ Windows에서는 프로그램이 개인 인증서로 서명되어 있어 Windows
 - **{{Modified in the last (days)}}**: 최근 파일만;
 - **{{Size at least}} / {{Size at most}}**: 특정 크기의 파일만;
 - **{{Skip what .gitignore excludes}}**: 프로그래머용으로, 프로젝트의 `.gitignore` 파일을 따릅니다.
+- **{{File also contains}} / {{File does not contain}}**: 다른 텍스트도 포함하거나 포함하지 않는 파일에서만 찾습니다. 압축 파일에서는 그 안의 각 파일에 적용됩니다.
 
 필터는 지울 때까지(*{{Reset}}*) 계속 적용됩니다. 필터가 파일을 제외하는 동안에는 *{{Filters}}* 버튼이 강조 표시되므로 켜져 있다는 것을 항상 알 수 있습니다.
 
@@ -221,6 +222,19 @@ Windows에서는 프로그램이 개인 인증서로 서명되어 있어 Windows
 - {{Replace}}: `\4-\3-\2`
 
 바꿀 문자열의 `\n`은 줄바꿈입니다. *{{Regex}}*가 꺼져 있으면 바꿀 문자열을 적은 그대로 사용합니다.
+
+| {{Replace}} | |
+|---|---|
+| `\U` | {{from here to \E: uppercase}} |
+| `\L` | {{from here to \E: lowercase}} |
+| `\E` | {{end of \U or \L}} |
+| `\u` | {{next letter uppercase}} |
+| `\l` | {{next letter lowercase}} |
+| `\i` | {{counter: 1, 2, 3… (restarts in each file)}} |
+| `\i{001}` | {{counter with leading zeros: 001, 002…}} |
+| `\i{10,5}` | {{counter from 10, adding 5 each time}} |
+
+`\w+` → `\u\L\1`: `anna ROSSI` → `Anna Rossi`
 
 **{{Regex helper}}** (**F2** 또는 *.\*?* 버튼). 식을 부분별로 설명하고, 내 텍스트로 시험해 볼 수 있으며, 파일을 건드리기 전에 바꾸기 결과를 보여 줍니다. 왼쪽에는 이메일 주소, URL, 날짜, 숫자 등을 위한 기본 패턴이 있습니다.
 
