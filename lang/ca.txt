@@ -112,7 +112,6 @@
 113=No hi ha cap fitxer marcat.
 114=als fitxers marcats (%s)
 115=Desfés
-116=Voleu restaurar els fitxers modificats per l'última substitució (%s)?
 117=%s fitxers restaurats, errors:\n%s
 118=%s fitxers restaurats
 119=Exporta els resultats
@@ -307,7 +306,6 @@
 313=Resultats de la cerca
 314=Només es mostren les primeres %s coincidències.
 315=Desat: %s
-316=Després heu editat %s d’aquests fitxers: aquests canvis es perdran.
 317=Edita aquí
 318=Un altre programa ha canviat aquest fitxer: no s’ha desat. Copieu els canvis, tanqueu aquest editor i torneu-lo a obrir.
 319=Voleu desar els canvis de %s?
@@ -341,3 +339,16 @@
 347=Cerca actualitzacions en iniciar
 348=Cerca ara
 349=Actualitzacions
+350=Historial de substitucions
+351=Sense còpies de seguretat. Desfés (Ctrl+Z) funciona fins i tot després de tancar el programa.
+352=Nombre de substitucions que es poden desfer fins i tot després de tancar el programa: es conserven els fitxers originals, fins a %s MB. 0 = només fins que tanqueu el programa.
+353=Voleu restaurar els fitxers modificats per aquesta substitució (%s)?
+354=%s d’aquests fitxers s’han modificat o suprimit després de la substitució: en restaurar-los es perden aquests canvis.
+355=Restaura-ho tot
+356=Només els fitxers sense canvis
+357=Suprimeix-ho tot
+358=Restaura…
+359=%s fitxers
+360=Aquí es conserven els originals dels fitxers modificats per les últimes substitucions: podeu restaurar-los fins i tot després de tancar el programa.
+361=modificat després
+362=Els fitxers es queden com estan, però ja no es podrà desfer.

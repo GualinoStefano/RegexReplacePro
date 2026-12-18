@@ -227,7 +227,8 @@ Os ficheiros são guardados na codificação original e com as quebras de linha 
 ## 8. Anular e cópias de backup
 
 - **Anular** (Ctrl+Z, ou *Pesquisar → Anular a última substituição*) restaura os ficheiros alterados pela última
-  substituição. Funciona até fechar o programa.
+  substituição.
+- **Histórico de substituições** (Ctrl+Shift+Z): Os originais dos ficheiros modificados pelas últimas substituições são guardados aqui: pode restaurá-los mesmo depois de fechar o programa. Se alguns ficheiros foram alterados depois, o programa avisa e pode deixá-los como estão. O número de substituições guardadas define-se em *Ferramentas → Definições → Geral → Histórico de substituições*.
 - **Cópias de backup**: em *Ferramentas → Definições → Geral → Pasta de cópia de segurança* escolha uma pasta. Cada
   ficheiro é copiado para lá, com a sua estrutura de pastas, antes de ser modificado. Essas cópias mantêm-se depois
   de fechar o programa.
@@ -329,7 +330,7 @@ O relatório contém sempre todas as ocorrências, mesmo as que ultrapassam as 3
 
 *Ferramentas → Definições* (**Ctrl+,**). Cada mudança aplica-se de imediato.
 
-- **Geral**: *Editor externo*, *Pasta de cópia de segurança*, *Tema*, *Idioma*, *Cache de pesquisa*,
+- **Geral**: *Editor externo*, *Pasta de cópia de segurança*, *Histórico de substituições*, *Tema*, *Idioma*, *Cache de pesquisa*,
   *Processos de pesquisa*, *Menu do Explorador*, *Atualizações*.
 - **Codificação**: os ficheiros são lidos primeiro como UTF-8; se falhar, a codificação é detetada
   automaticamente, ou o programa tenta por ordem as codificações preferidas. Altere-as só se alguns ficheiros
@@ -382,6 +383,7 @@ janela, por isso use `--backup`. Códigos de saída: 0 encontrado, 1 nada encont
 | Ctrl+Shift+F | Filtrar resultados |
 | Ctrl+Shift+R | Substituir tudo |
 | Ctrl+Z | Anular a última substituição |
+| Ctrl+Shift+Z | Histórico de substituições |
 | Ctrl+M | Substituição múltipla |
 | Ctrl+S / Ctrl+O | Guardar esta pesquisa / Pesquisas guardadas |
 | Ctrl+E | Exportar resultados |
@@ -413,8 +415,7 @@ Para procurá-los literalmente, coloque `\` antes (`\.` encontra um ponto) ou de
 **A primeira pesquisa é lenta.** Normalmente é o antivírus que verifica cada ficheiro ao abri-lo. As pesquisas
 seguintes na mesma pasta são muito mais rápidas graças ao cache de pesquisa.
 
-**Substituí algo por engano.** Prima **Ctrl+Z** antes de fechar o programa, ou recupere os ficheiros da pasta de
-backup.
+**Substituí algo por engano.** Prima **Ctrl+Z** (*Histórico de substituições*: Ctrl+Shift+Z), ou recupere os ficheiros da pasta de backup.
 
 **Saiu uma nova versão, mas o programa não o indica.** Verifique se *Procurar atualizações ao iniciar* está ativo
 (*Ferramentas → Definições → Geral → Atualizações*), ou use *Ajuda → Procurar atualizações*. A verificação

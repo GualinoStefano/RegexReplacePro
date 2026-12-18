@@ -220,7 +220,8 @@ Datoteke se shranijo v izvirnem kodiranju in z izvirnimi prelomi vrstic (Windows
 ## 8. Razveljavitev in varnostne kopije
 
 - **Razveljavi** (Ctrl+Z ali *Iskanje → Razveljavi zadnjo zamenjavo*) obnovi datoteke, ki jih je spremenila zadnja
-  zamenjava. Deluje, dokler ne zaprete programa.
+  zamenjava.
+- **Zgodovina zamenjav** (Ctrl+Shift+Z): Tu se hranijo izvirniki datotek, ki so jih spremenile zadnje zamenjave: obnoviti jih je mogoče tudi po zaprtju programa. Če so bile nekatere datoteke pozneje spremenjene, vas program opozori in jih lahko pustite, kakršne so. Število hranjenih zamenjav izberete v *Orodja → Nastavitve → Splošno → Zgodovina zamenjav*.
 - **Varnostne kopije**: v *Orodja → Nastavitve → Splošno → Mapa za varnostne kopije* izberite mapo. Vsaka
   datoteka se tja prekopira, s strukturo map, preden se spremeni. Te kopije ostanejo tudi po zaprtju programa.
 
@@ -321,7 +322,7 @@ Poročilo vedno vsebuje vse zadetke, tudi tiste nad 300 vrsticami na datoteko, p
 
 *Orodja → Nastavitve* (**Ctrl+,**). Vsaka sprememba velja takoj.
 
-- **Splošno**: *Zunanji urejevalnik*, *Mapa za varnostne kopije*, *Tema*, *Jezik*, *Predpomnilnik iskanja*,
+- **Splošno**: *Zunanji urejevalnik*, *Mapa za varnostne kopije*, *Zgodovina zamenjav*, *Tema*, *Jezik*, *Predpomnilnik iskanja*,
   *Iskalni procesi*, *Meni Raziskovalca*, *Posodobitve*.
 - **Kodiranje**: datoteke se najprej berejo kot UTF-8; če to ne uspe, se kodiranje prepozna samodejno ali pa
   program po vrsti preizkusi prednostna kodiranja. Spremenite jih samo, če nekatere datoteke kažejo napačne znake.
@@ -372,6 +373,7 @@ različica), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support
 | Ctrl+Shift+F | Filtriraj rezultate |
 | Ctrl+Shift+R | Zamenjaj vse |
 | Ctrl+Z | Razveljavi zadnjo zamenjavo |
+| Ctrl+Shift+Z | Zgodovina zamenjav |
 | Ctrl+M | Več zamenjav |
 | Ctrl+S / Ctrl+O | Shrani to iskanje / Shranjena iskanja |
 | Ctrl+E | Izvozi rezultate |
@@ -402,8 +404,7 @@ gumb *Filtri* (poudarjen, ko je vklopljen). Preverite tudi, ali je *Filtriraj re
 **Prvo iskanje je počasno.** Navadno protivirusni program pregleda vsako datoteko ob odpiranju. Poznejša iskanja v
 isti mapi so zaradi predpomnilnika iskanja veliko hitrejša.
 
-**Pomotoma sem nekaj zamenjal.** Pritisnite **Ctrl+Z**, preden zaprete program, ali vzemite datoteke iz mape za
-varnostne kopije.
+**Pomotoma sem nekaj zamenjal.** Pritisnite **Ctrl+Z** (*Zgodovina zamenjav*: Ctrl+Shift+Z) ali vzemite datoteke iz mape za varnostne kopije.
 
 **Izšla je nova različica, a program tega ne pove.** Preverite, ali je *Ob zagonu preveri posodobitve* vklopljeno
 (*Orodja → Nastavitve → Splošno → Posodobitve*), ali uporabite *Pomoč → Preveri posodobitve*.

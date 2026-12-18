@@ -224,7 +224,8 @@ I file vengono salvati nella loro codifica originale e con i loro a capo origina
 ## 8. Annullare e copie di backup
 
 - **Annulla** (Ctrl+Z, o *Cerca → Annulla l'ultima sostituzione*) ripristina i file modificati dall'ultima
-  sostituzione. Funziona finché non chiudi il programma.
+  sostituzione.
+- **Cronologia delle sostituzioni** (Ctrl+Shift+Z): Qui si conservano gli originali dei file modificati dalle ultime sostituzioni: puoi ripristinarli anche dopo aver chiuso il programma. Se alcuni file sono stati modificati dopo, il programma avvisa e puoi lasciarli come sono. Quante sostituzioni conservare si sceglie in *Strumenti → Impostazioni → Generale → Cronologia delle sostituzioni*.
 - **Copie di backup**: in *Strumenti → Impostazioni → Generale → Cartella di backup* scegli una cartella.
   Ogni file viene copiato lì, con la sua struttura di cartelle, prima di essere modificato. Queste copie restano
   anche dopo la chiusura del programma.
@@ -326,7 +327,7 @@ Il report contiene sempre tutti i risultati, anche quelli oltre le 300 righe per
 
 *Strumenti → Impostazioni* (**Ctrl+,**). Ogni modifica vale subito.
 
-- **Generale**: *Editor esterno*, *Cartella di backup*, *Tema*, *Lingua*, *Cache di ricerca*,
+- **Generale**: *Editor esterno*, *Cartella di backup*, *Cronologia delle sostituzioni*, *Tema*, *Lingua*, *Cache di ricerca*,
   *Processi di ricerca*, *Menu di Esplora file*, *Aggiornamenti*.
 - **Codifica**: i file vengono letti prima come UTF-8; se non va, la codifica viene riconosciuta in
   automatico, oppure il programma prova in ordine le codifiche preferite. Cambiale solo se alcuni file mostrano
@@ -380,6 +381,7 @@ annullare dalla finestra, quindi usa `--backup`. Codici di uscita: 0 trovato, 1 
 | Ctrl+Maiusc+F | Filtra risultati |
 | Ctrl+Maiusc+R | Sostituisci tutto |
 | Ctrl+Z | Annulla l'ultima sostituzione |
+| Ctrl+Shift+Z | Cronologia delle sostituzioni |
 | Ctrl+M | Sostituzioni multiple |
 | Ctrl+S / Ctrl+O | Salva questa ricerca / Ricerche salvate |
 | Ctrl+E | Esporta risultati |
@@ -411,8 +413,7 @@ speciale. Per cercarli alla lettera, mettici davanti `\` (`\.` trova un punto) o
 **La prima ricerca è lenta.** Di solito è l'antivirus che controlla ogni file mentre viene aperto. Le ricerche
 successive nella stessa cartella sono molto più veloci, grazie alla cache di ricerca.
 
-**Ho sostituito qualcosa per errore.** Premi **Ctrl+Z** prima di chiudere il programma, o riprendi i file dalla
-cartella di backup.
+**Ho sostituito qualcosa per errore.** Premi **Ctrl+Z** (*Cronologia delle sostituzioni*: Ctrl+Shift+Z), o riprendi i file dalla cartella di backup.
 
 **È uscita una nuova versione ma il programma non lo dice.** Controlla che *Controlla gli aggiornamenti all'avvio* sia
 attivo (*Strumenti → Impostazioni → Generale → Aggiornamenti*), oppure usa *Aiuto → Controlla aggiornamenti*. Il

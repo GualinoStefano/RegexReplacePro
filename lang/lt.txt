@@ -112,7 +112,6 @@
 113=Nepažymėtas nė vienas failas.
 114=pažymėtuose failuose (%s)
 115=Anuliuoti
-116=Atkurti paskutinio pakeitimo metu pakeistus failus (%s)?
 117=Atkurta failų: %s, klaidos:\n%s
 118=Atkurta failų: %s
 119=Eksportuoti rezultatus
@@ -307,7 +306,6 @@
 313=Paieškos rezultatai
 314=Pateikiami tik pirmieji %s atitikmenys.
 315=Įrašyta: %s
-316=Vėliau redagavote %s iš šių failų: tie pakeitimai bus prarasti.
 317=Redaguoti čia
 318=Kita programa pakeitė šį failą: jis neįrašytas. Nukopijuokite savo pakeitimus, uždarykite šį redaktorių ir atverkite jį iš naujo.
 319=Įrašyti %s pakeitimus?
@@ -341,3 +339,16 @@
 347=Ieškoti naujinimų paleidžiant
 348=Ieškoti dabar
 349=Naujinimai
+350=Keitimų istorija
+351=Atsarginių kopijų nėra. Atšaukti (Ctrl+Z) galima ir uždarius programą.
+352=Kiek keitimų galima atšaukti ir uždarius programą: originalūs failai saugomi, iki %s MB. 0 = tik kol programa uždaroma.
+353=Atkurti šio keitimo pakeistus failus (%s)?
+354=%s iš šių failų po keitimo buvo pakeisti arba ištrinti: juos atkūrus tie pakeitimai bus prarasti.
+355=Atkurti visus
+356=Tik nepakeistus failus
+357=Ištrinti viską
+358=Atkurti…
+359=Failų: %s
+360=Čia saugomi paskutinių keitimų pakeistų failų originalai: juos galima atkurti ir uždarius programą.
+361=pakeistas vėliau
+362=Failai lieka tokie, kokie yra, bet atšaukti nebebus galima.

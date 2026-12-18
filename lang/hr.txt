@@ -112,7 +112,6 @@
 113=Nijedna datoteka nije označena.
 114=u označenim datotekama (%s)
 115=Poništi
-116=Vratiti datoteke izmijenjene zadnjom zamjenom (%s)?
 117=Vraćeno datoteka: %s, pogreške:\n%s
 118=Vraćeno datoteka: %s
 119=Izvezi rezultate
@@ -307,7 +306,6 @@
 313=Rezultati pretrage
 314=Navedeno je samo prvih %s podudaranja.
 315=Spremljeno: %s
-316=Broj ovih datoteka koje ste poslije uredili: %s. Te će promjene biti izgubljene.
 317=Uredi ovdje
 318=Drugi je program promijenio ovu datoteku: nije spremljena. Kopirajte svoje promjene, zatvorite ovaj uređivač i ponovno ga otvorite.
 319=Spremiti promjene u datoteci %s?
@@ -341,3 +339,16 @@
 347=Provjeri ažuriranja pri pokretanju
 348=Provjeri sada
 349=Ažuriranja
+350=Povijest zamjena
+351=Nema sigurnosnih kopija. Poništi (Ctrl+Z) radi i nakon zatvaranja programa.
+352=Broj zamjena koje se mogu poništiti i nakon zatvaranja programa: izvorne datoteke se čuvaju, do %s MB. 0 = samo do zatvaranja programa.
+353=Vratiti datoteke promijenjene ovom zamjenom (%s)?
+354=Datoteke promijenjene ili izbrisane nakon zamjene: %s. Vraćanjem se te promjene gube.
+355=Vrati sve
+356=Samo nepromijenjene datoteke
+357=Izbriši sve
+358=Vrati…
+359=Datoteke: %s
+360=Ovdje se čuvaju izvornici datoteka promijenjenih posljednjim zamjenama: mogu se vratiti i nakon zatvaranja programa.
+361=naknadno promijenjeno
+362=Datoteke ostaju kakve jesu, ali poništavanje više neće biti moguće.

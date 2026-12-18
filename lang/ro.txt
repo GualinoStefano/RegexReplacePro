@@ -112,7 +112,6 @@
 113=Niciun fișier nu este bifat.
 114=în fișierele bifate (%s)
 115=Anulează
-116=Restaurezi fișierele modificate de ultima înlocuire (%s)?
 117=%s fișiere restaurate, erori:\n%s
 118=%s fișiere restaurate
 119=Exportă rezultatele
@@ -307,7 +306,6 @@
 313=Rezultatele căutării
 314=Sunt listate doar primele %s potriviri.
 315=Salvat: %s
-316=Ați modificat ulterior %s dintre aceste fișiere: acele modificări se vor pierde.
 317=Editează aici
 318=Un alt program a modificat acest fișier: nu a fost salvat. Copiați modificările, închideți acest editor și deschideți-l din nou.
 319=Salvați modificările din %s?
@@ -341,3 +339,16 @@
 347=Caută actualizări la pornire
 348=Caută acum
 349=Actualizări
+350=Istoricul înlocuirilor
+351=Fără copii de rezervă. Anulează (Ctrl+Z) funcționează și după închiderea programului.
+352=Numărul de înlocuiri care pot fi anulate și după închiderea programului: fișierele originale sunt păstrate, până la %s MB. 0 = doar până la închiderea programului.
+353=Restaurați fișierele modificate de această înlocuire (%s)?
+354=%s dintre aceste fișiere au fost modificate sau șterse după înlocuire: restaurarea lor duce la pierderea acelor modificări.
+355=Restaurează tot
+356=Doar fișierele nemodificate
+357=Șterge tot
+358=Restaurează…
+359=%s fișiere
+360=Aici se păstrează originalele fișierelor modificate de ultimele înlocuiri: le puteți restaura și după închiderea programului.
+361=modificat ulterior
+362=Fișierele rămân așa cum sunt, dar nu se va mai putea anula.

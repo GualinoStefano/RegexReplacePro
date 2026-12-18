@@ -112,7 +112,6 @@
 113=Nincs bejelölt fájl.
 114=a bejelölt fájlokban (%s)
 115=Visszavonás
-116=Visszaállítja az utolsó cserével módosított fájlokat (%s)?
 117=%s fájl visszaállítva, hibák:\n%s
 118=%s fájl visszaállítva
 119=Eredmények exportálása
@@ -307,7 +306,6 @@
 313=Keresési eredmények
 314=Csak az első %s találat szerepel a listában.
 315=Mentve: %s
-316=Ezek közül %s fájlt később szerkesztett: azok a módosítások elvesznek.
 317=Szerkesztés itt
 318=Egy másik program módosította ezt a fájlt: nem lett mentve. Másolja ki a módosításait, zárja be ezt a szerkesztőt, majd nyissa meg újra.
 319=Menti a(z) %s módosításait?
@@ -341,3 +339,16 @@
 347=Frissítések keresése indításkor
 348=Keresés most
 349=Frissítések
+350=Cserék előzményei
+351=Nincs biztonsági másolat. A visszavonás (Ctrl+Z) a program bezárása után is működik.
+352=Ennyi csere vonható vissza a program bezárása után is: az eredeti fájlok megmaradnak, legfeljebb %s MB. 0 = csak a program bezárásáig.
+353=Visszaállítja az e csere által módosított fájlokat (%s)?
+354=%s fájl a csere után módosult vagy törlődött: visszaállításkor ezek a változások elvesznek.
+355=Összes visszaállítása
+356=Csak a változatlan fájlok
+357=Összes törlése
+358=Visszaállítás…
+359=%s fájl
+360=Itt őrzi a program a legutóbbi cserék által módosított fájlok eredetijét: a program bezárása után is visszaállíthatók.
+361=később módosítva
+362=A fájlok változatlanul maradnak, de a csere többé nem vonható vissza.

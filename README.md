@@ -1,4 +1,4 @@
-# RegexReplace Pro 19.12.74
+# RegexReplace Pro 19.12.75
 
 Fast search and replace, with plain text or regular expressions, across folders of text files, inside
 zip/tar archives and in Office and PDF documents (search only), with a live preview and undo.
@@ -70,8 +70,15 @@ can open in the Regex helper with one click.
   newer, offers to open its download page (*Download*, *Skip this version*, *Later*). Nothing is downloaded or
   installed automatically, and only the program name and version are sent. *Help → Check for updates…* checks at
   once; *Settings → General → Updates* turns the automatic check off.
-- **Replace** in all files or only in the checked ones; **Undo** (Ctrl+Z) while the program stays open;
+- **Replace** in all files or only in the checked ones; **Undo** (Ctrl+Z), even after closing the program;
   optional backup copies that keep the folder structure.
+- **Replacement history** (*Search → Replacement history…*, Ctrl+Shift+Z): the last 20 replacements with date, text,
+  folder and files, each with its own *Restore…*. Files changed or deleted afterwards are marked, and can be left
+  as they are. The originals are kept on disk, at most 1 GB in all (the last replacement is always kept); choose
+  how many replacements in *Settings → General*, 0 = only until the program closes. They are stored in
+  `replace_history`: in `%LOCALAPPDATA%\RegexReplacePro` (Windows installer), next to the program (portable
+  version), `~/.local/share/RegexReplacePro` (Linux) or `~/Library/Application Support/RegexReplacePro` (macOS).
+  Replacements made with `rdr` on the command line are not recorded.
 - **Pick individual replacements**: every result line has its own checkbox, and *Replace in checked* replaces only
   the checked lines. Space and the context menu work on several selected lines. A file that changed after the
   search is left untouched.
@@ -165,6 +172,7 @@ as the window. `rdr --help` lists every option.
 | Ctrl+Shift+F | Filter the results |
 | Ctrl+Shift+R | Replace all |
 | Ctrl+Z | Undo the last replacement |
+| Ctrl+Shift+Z | Replacement history |
 | Ctrl+E | Export the results |
 | Ctrl+H | History |
 | Ctrl+, | Settings |
@@ -263,6 +271,7 @@ python tests\test_features.py
 python tests\test_report.py
 python tests\test_preview.py
 python tests\test_review.py
+python tests\test_replacelog.py
 python tests\test_updater.py
 ```
 
@@ -273,7 +282,7 @@ python tests\test_updater.py
 | `sr.py` | main window |
 | `rdr.py` | command-line version |
 | `apppaths.py` | program and settings folders on the three systems |
-| `SrObjects/` | engine: folder scanning (`grabber`), search/replace (`srcore`), worker processes (`mpworker`) |
+| `SrObjects/` | engine: folder scanning (`grabber`), search/replace (`srcore`), replacement history (`replacelog`), worker processes (`mpworker`) |
 | `SrWidgets/` | results list, fields with history, searchable lists, file filters |
 | `gui/` | preview, built-in editor, settings, saved searches, regex helper and tutorial, about box |
 | `updater.py` | update check (latest GitHub Release) |
@@ -284,7 +293,7 @@ python tests\test_updater.py
 | `lang/` | translations |
 | `installer/` | Inno Setup script, wizard artwork, signing certificate |
 | `tools/` | translation check, icon and artwork generators, signing script |
-| `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`, `test_preview.py`, `test_review.py`, `test_updater.py`) and `make_samples.py` (sample files) |
+| `tests/` | automated tests (`test_engine.py`, `test_features.py`, `test_report.py`, `test_preview.py`, `test_review.py`, `test_replacelog.py`, `test_updater.py`) and `make_samples.py` (sample files) |
 | `docs/` | user manual in 47 languages (`MANUAL*.md`, generated from `docs/manual-src` by `tools/make_manuals.py`) and screenshots |
 | `web/donation.html` | PayPal donation page (Italian/English, single file), published at `www.gualino.com/rsr_make_donation.php` (*Help → Donate* and the *Donate* button open PayPal directly) |
 

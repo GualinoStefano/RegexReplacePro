@@ -195,7 +195,8 @@ Fayiro ziterekebwa ne encoding yaazo eyasooka n'enkomerero z'ennyiriri ezaasooka
 
 ## 8. Okuzzaawo n'ebikoppi eby'okwerinda
 
-- **Okuzzaawo** (Ctrl+Z, oba *Noonya → Ggyawo okuwanyisa okwasembayo*): kizzaawo fayiro ezakyusibwa okukyusa okwasembyeyo. Kikola okutuusa lw'oggalawo puloguramu.
+- **Okuzzaawo** (Ctrl+Z, oba *Noonya → Ggyawo okuwanyisa okwasembayo*): kizzaawo fayiro ezakyusibwa okukyusa okwasembyeyo.
+- **Ebyafaayo by'okukyusa** (Ctrl+Shift+Z): Fayiro ezaasooka, ezaakyusibwa okukyusa okwasembyeyo, zikuumibwa wano: osobola okuzizzaawo ne bw'oba oggaddewo puloguramu. Singa fayiro ezimu zaakyusibwa oluvannyuma, puloguramu ekulabula era osobola okuzireka nga bwe ziri. Omuwendo gw'okukyusa okukuumibwa gulondebwa mu *Ebikozesebwa → Enteekateeka → Ebya bulijjo → Ebyafaayo by'okukyusa*.
 - **Ebikoppi eby'okwerinda**: mu *Ebikozesebwa → Enteekateeka → Ebya bulijjo → Ekisawo ky'okutereka kkopi* londa folda. Buli fayiro ekoppololwa eyo, n'entegeka ya folda zaayo, nga tennakyusibwa. Ebikoppi bino bisigalawo ne bw'oggalawo puloguramu.
 
 Ku mulimu omukulu, teekawo folda y'ebikoppi oba kozesa sisitemu y'okulondoola enkyusa nga Git.
@@ -281,7 +282,7 @@ Lipoota bulijjo erimu ebikwatagana byonna, ne ebyo ebisukka ennyiriri 300 ku bul
 
 *Ebikozesebwa → Enteekateeka* (**Ctrl+,**). Buli nkyukakyuka ekola mangu ddala.
 
-- **Ebya bulijjo**: *Omuwandiisi ow'ebweru*, *Ekisawo ky'okutereka kkopi*, *Endabika*, *Olulimi*, *Etterekero ly'okunoonya*, *Enkola z'okunoonya*, *Menyu ya Explorer*, *Ebipya*.
+- **Ebya bulijjo**: *Omuwandiisi ow'ebweru*, *Ekisawo ky'okutereka kkopi*, *Ebyafaayo by'okukyusa*, *Endabika*, *Olulimi*, *Etterekero ly'okunoonya*, *Enkola z'okunoonya*, *Menyu ya Explorer*, *Ebipya*.
 - **Enkoding**: fayiro zisooka kusomebwa nga UTF-8; bwe kiremererwa, encoding ezuulibwa yokka, oba puloguramu egezesa encodings z'osinga okwagala mu nsengeka. Zikyuse kyokka singa fayiro ezimu ziraga ennukuta enkyamu.
 - **Ebyafaayo**: enkalala z'ebyawandiikibwa edda mu buli kifo.
 
@@ -326,6 +327,7 @@ okukebera okwa otomatiki, ate *Kebera kati* ekebera amangu ddala.
 | Ctrl+Shift+F | Sengejja ebivuddemu |
 | Ctrl+Shift+R | Wanyisa byonna |
 | Ctrl+Z | Ggyawo okuwanyisa okwasembayo |
+| Ctrl+Shift+Z | Ebyafaayo by'okukyusa |
 | Ctrl+M | Okuwanyisa okungi |
 | Ctrl+S / Ctrl+O | Tereka okunoonya kuno / Okunoonya okuterekeddwa |
 | Ctrl+E | Fulumya ebivuddemu |
@@ -352,7 +354,7 @@ okukebera okwa otomatiki, ate *Kebera kati* ekebera amangu ddala.
 
 **Okunoonya okusooka kugenda mpola.** Emirundi mingi antivirus ekebera buli fayiro ng'eggulwa. Okunoonya okuddako mu folda y'emu kwa mangu nnyo olw'ekyuma ekitereka eby'okunoonya (search cache).
 
-**Nkyusizza ekintu mu nsobi.** Nyiga **Ctrl+Z** nga tonnaggalawo puloguramu, oba ggya fayiro mu folda y'ebikoppi eby'okwerinda.
+**Nkyusizza ekintu mu nsobi.** Nyiga **Ctrl+Z** (*Ebyafaayo by'okukyusa*: Ctrl+Shift+Z), oba ggya fayiro mu folda y'ebikoppi eby'okwerinda.
 
 **Enkyusa empya efulumye naye puloguramu tegamba.** Kebera nti *Kebera ebipya ng’otandika* ekola
 (*Ebikozesebwa → Enteekateeka → Ebya bulijjo → Ebipya*), oba kozesa *Obuyambi → Kebera oba waliwo ebipya*.

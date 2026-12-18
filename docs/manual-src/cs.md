@@ -221,8 +221,8 @@ Soubory se ukládají v původním kódování a s původními konci řádků (W
 
 ## 8. Vrácení zpět a záložní kopie
 
-- **Zpět** (Ctrl+Z nebo *{{&Search}} → {{&Undo last replace}}*) obnoví soubory změněné posledním nahrazením. Funguje,
-  dokud program nezavřete.
+- **Zpět** (Ctrl+Z nebo *{{&Search}} → {{&Undo last replace}}*) obnoví soubory změněné posledním nahrazením.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Pokud byly některé soubory později změněny, program vás upozorní a můžete je nechat, jak jsou. Počet uchovávaných nahrazení se nastavuje v *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Záložní kopie**: v *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* zvolte složku. Každý soubor se
   tam před změnou zkopíruje i se strukturou složek. Tyto kopie zůstanou i po zavření programu.
 
@@ -322,7 +322,7 @@ Sestava vždy obsahuje všechny shody, i ty nad 300 řádků na soubor zobrazen�
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Každá změna platí okamžitě.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: soubory se nejprve čtou jako UTF-8; pokud to selže, kódování se rozpozná automaticky, nebo
   program postupně zkouší upřednostňovaná kódování. Měňte je jen tehdy, když některé soubory ukazují špatné znaky.
@@ -373,6 +373,7 @@ Návratové kódy: 0 nalezeno, 1 nic nenalezeno, 2 chyby.
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -403,7 +404,7 @@ hledat doslova, dejte před ně `\` (`\.` najde tečku) nebo vypněte *{{Regex}}
 **První hledání je pomalé.** Obvykle antivirus kontroluje každý soubor při otevření. Další hledání ve stejné složce
 jsou díky mezipaměti hledání mnohem rychlejší.
 
-**Omylem jsem něco nahradil.** Stiskněte **Ctrl+Z** před zavřením programu, nebo vezměte soubory ze složky záloh.
+**Omylem jsem něco nahradil.** Stiskněte **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), nebo vezměte soubory ze složky záloh.
 
 **Vyšla nová verze, ale program to neoznámil.** Zkontrolujte, zda je zapnuto *{{Check for updates at startup}}*
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), nebo použijte *{{&Help}} → {{Check for updates…}}*.

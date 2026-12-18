@@ -219,7 +219,8 @@ Filer vert lagra i den opphavlege teiknkodinga og med dei opphavlege linjeskifta
 ## 8. Angre og tryggleikskopiar
 
 - **Angre** (Ctrl+Z, eller *{{&Search}} → {{&Undo last replace}}*) gjenopprettar filene som vart endra av den siste
-  erstatninga. Det verkar til du lukkar programmet.
+  erstatninga.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Om nokre filer er endra etterpå, varslar programmet, og du kan la dei vere som dei er. Talet på erstatningar som blir tekne vare på, vel du i *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Tryggleikskopiar**: vel ei mappe i *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}*. Kvar fil vert
   kopiert dit, med mappestrukturen, før ho vert endra. Kopiane vert liggjande etter at programmet er lukka.
 
@@ -319,7 +320,7 @@ Rapporten inneheld alltid alle treff, òg dei utover dei 300 linjene per fil som
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Kvar endring gjeld med ein gong.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: filer vert først lesne som UTF-8; viss det ikkje går, vert teiknkodinga kjend att automatisk,
   eller programmet prøver dei føretrekte kodingane i rekkjefølgje. Endre dei berre viss nokre filer viser feil teikn.
@@ -371,6 +372,7 @@ fil; *{{&Tools}} → {{Import settings…}}* lastar henne inn på den andre PC-e
 | Ctrl+Skift+F | {{Filter results}} |
 | Ctrl+Skift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -401,8 +403,7 @@ etter dei bokstavleg, set du `\` framfor (`\.` finn eit punktum) eller slår av 
 **Det første søket er tregt.** Som regel kontrollerer antivirusprogrammet kvar fil når ho vert opna. Seinare søk i
 same mappe går mykje raskare takka vere søkjebufferen.
 
-**Eg erstatta noko ved ein feil.** Trykk **Ctrl+Z** før du lukkar programmet, eller hent filene frå mappa med
-tryggleikskopiar.
+**Eg erstatta noko ved ein feil.** Trykk **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), eller hent filene frå mappa med tryggleikskopiar.
 
 **Ein ny versjon har kome, men programmet seier ikkje frå.** Kontroller at *{{Check for updates at startup}}* er på
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), eller bruk *{{&Help}} → {{Check for updates…}}*. Sjekken

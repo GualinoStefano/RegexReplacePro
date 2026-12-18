@@ -223,7 +223,8 @@ A fájlokat az eredeti kódolásukban és az eredeti sorvégekkel menti (Windows
 ## 8. Visszavonás és biztonsági másolatok
 
 - **Visszavonás** (Ctrl+Z vagy *Keresés → Utolsó csere visszavonása*): visszaállítja az utolsó csere által módosított
-  fájlokat. Addig működik, amíg be nem zárja a programot.
+  fájlokat.
+- **Cserék előzményei** (Ctrl+Shift+Z): Itt őrzi a program a legutóbbi cserék által módosított fájlok eredetijét: a program bezárása után is visszaállíthatók. Ha egyes fájlok később módosultak, a program figyelmeztet, és változatlanul hagyhatja őket. A megőrzött cserék száma itt állítható be: *Eszközök → Beállítások → Általános → Cserék előzményei*.
 - **Biztonsági másolatok**: a *Eszközök → Beállítások → Általános → Biztonsági mentések mappája* helyen válasszon egy
   mappát. Minden fájl módosítás előtt odakerül, a mappaszerkezettel együtt. Ezek a másolatok a program bezárása után
   is megmaradnak.
@@ -327,7 +328,7 @@ A jelentés mindig minden találatot tartalmaz, a listában fájlonként megjele
 
 *Eszközök → Beállítások* (**Ctrl+,**). Minden változtatás azonnal érvényes.
 
-- **Általános**: *Külső szerkesztő*, *Biztonsági mentések mappája*, *Téma*, *Nyelv*, *Keresési gyorsítótár*,
+- **Általános**: *Külső szerkesztő*, *Biztonsági mentések mappája*, *Cserék előzményei*, *Téma*, *Nyelv*, *Keresési gyorsítótár*,
   *Keresési folyamatok*, *Intéző menü*, *Frissítések*.
 - **Kódolás**: a fájlokat először UTF-8-ként olvassa; ha ez nem sikerül, automatikusan felismeri a kódolást, vagy
   sorban kipróbálja az előnyben részesített kódolásokat. Csak akkor módosítsa ezeket, ha egyes fájlok hibás
@@ -381,6 +382,7 @@ használja a `--backup` kapcsolót. Kilépési kódok: 0 van találat, 1 nincs t
 | Ctrl+Shift+F | Eredmények szűrése |
 | Ctrl+Shift+R | Összes cseréje |
 | Ctrl+Z | Utolsó csere visszavonása |
+| Ctrl+Shift+Z | Cserék előzményei |
 | Ctrl+M | Többszörös csere |
 | Ctrl+S / Ctrl+O | Keresés mentése / Mentett keresések |
 | Ctrl+E | Eredmények exportálása |
@@ -413,8 +415,7 @@ kapcsolja ki a *Regex* beállítást.
 **Az első keresés lassú.** Általában a víruskereső minden fájlt ellenőriz megnyitáskor. Ugyanabban a mappában a
 későbbi keresések a keresési gyorsítótárnak köszönhetően sokkal gyorsabbak.
 
-**Véletlenül lecseréltem valamit.** Nyomja meg a **Ctrl+Z** billentyűt a program bezárása előtt, vagy vegye vissza a
-fájlokat a biztonsági mappából.
+**Véletlenül lecseréltem valamit.** Nyomja meg a **Ctrl+Z** (*Cserék előzményei*: Ctrl+Shift+Z) billentyűt, vagy vegye vissza a fájlokat a biztonsági mappából.
 
 **Megjelent egy új verzió, de a program nem szól róla.** Ellenőrizze, hogy a *Frissítések keresése indításkor* be
 van-e kapcsolva (*Eszközök → Beállítások → Általános → Frissítések*), vagy használja a

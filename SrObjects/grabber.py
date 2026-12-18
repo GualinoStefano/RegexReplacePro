@@ -7,7 +7,7 @@ import time
 from PySide6 import QtCore
 
 import Modules
-from SrObjects import foldscan, mpworker
+from SrObjects import foldscan, mpworker, replacelog
 from SrObjects import gitignore as gi
 
 
@@ -69,7 +69,7 @@ class Grabber(QtCore.QThread):
         backup = (Modules.Settings['backup_dir'] or '').strip()
         opts = {'mask': self.mask, 'exclude': self.exclude, 'zipfiles': self.zipfiles, 'office': self.office,
                 'pdf': self.pdf, 'subfolders': self.subFolders, 'limits': self.limits,
-                'backup_dir': os.path.normcase(os.path.abspath(backup)) if backup else ''}
+                'skip_dirs': [os.path.normcase(os.path.abspath(p)) for p in (backup, replacelog.BASE) if p]}
         # le regole .gitignore valgono da una cartella alle sue sottocartelle: restano in questo thread
         if self.feed is not None and self.processes > 1 and not self.gitignore:
             self._run_pool(mpworker.get_pool(self.processes), opts)

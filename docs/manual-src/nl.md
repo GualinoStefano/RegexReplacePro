@@ -226,7 +226,8 @@ Bestanden worden opgeslagen in hun oorspronkelijke codering en met hun oorspronk
 ## 8. Ongedaan maken en reservekopieën
 
 - **Ongedaan maken** (Ctrl+Z, of *{{&Search}} → {{&Undo last replace}}*) herstelt de bestanden die bij de laatste
-  vervanging zijn gewijzigd. Dat werkt tot je het programma sluit.
+  vervanging zijn gewijzigd.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Als bestanden daarna zijn gewijzigd, waarschuwt het programma en kun je ze laten zoals ze zijn. Hoeveel vervangingen worden bewaard, stel je in bij *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Reservekopieën**: kies in *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* een map. Elk bestand
   wordt daar, met zijn mappenstructuur, naartoe gekopieerd voordat het wordt gewijzigd. Deze kopieën blijven bestaan
   nadat het programma is gesloten.
@@ -327,7 +328,7 @@ Het rapport bevat altijd alle overeenkomsten, ook die voorbij de 300 regels per 
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Elke wijziging geldt meteen.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: bestanden worden eerst als UTF-8 gelezen; lukt dat niet, dan wordt de codering automatisch
   herkend, of probeert het programma de voorkeurscoderingen op volgorde. Wijzig ze alleen als sommige bestanden
@@ -380,6 +381,7 @@ worden gemaakt, dus gebruik `--backup`. Afsluitcodes: 0 gevonden, 1 niets gevond
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -411,8 +413,7 @@ letterlijk te zoeken, zet je er `\` voor (`\.` vindt een punt) of zet je *{{Rege
 **De eerste zoekopdracht is traag.** Meestal controleert de virusscanner elk bestand bij het openen. Latere
 zoekopdrachten in dezelfde map zijn veel sneller dankzij de zoekcache.
 
-**Ik heb per ongeluk iets vervangen.** Druk op **Ctrl+Z** voordat je het programma sluit, of haal de bestanden uit
-de reservemap.
+**Ik heb per ongeluk iets vervangen.** Druk op **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), of haal de bestanden uit de reservemap.
 
 **Er is een nieuwe versie uit, maar het programma meldt het niet.** Controleer of
 *{{Check for updates at startup}}* aan staat (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), of gebruik

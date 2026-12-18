@@ -219,7 +219,8 @@ Filer vert lagra i den opphavlege teiknkodinga og med dei opphavlege linjeskifta
 ## 8. Angre og tryggleikskopiar
 
 - **Angre** (Ctrl+Z, eller *Søk → Angra siste utbyting*) gjenopprettar filene som vart endra av den siste
-  erstatninga. Det verkar til du lukkar programmet.
+  erstatninga.
+- **Erstatningshistorikk** (Ctrl+Shift+Z): Her blir originalane av filene som vart endra av dei siste erstatningane tekne vare på: dei kan gjenopprettast også etter at programmet er lukka. Om nokre filer er endra etterpå, varslar programmet, og du kan la dei vere som dei er. Talet på erstatningar som blir tekne vare på, vel du i *Verktøy → Innstillingar → Generelt → Erstatningshistorikk*.
 - **Tryggleikskopiar**: vel ei mappe i *Verktøy → Innstillingar → Generelt → Mappe for reservekopiar*. Kvar fil vert
   kopiert dit, med mappestrukturen, før ho vert endra. Kopiane vert liggjande etter at programmet er lukka.
 
@@ -319,7 +320,7 @@ Rapporten inneheld alltid alle treff, òg dei utover dei 300 linjene per fil som
 
 *Verktøy → Innstillingar* (**Ctrl+,**). Kvar endring gjeld med ein gong.
 
-- **Generelt**: *Eksternt redigeringsprogram*, *Mappe for reservekopiar*, *Tema*, *Språk*, *Søkjebuffer*,
+- **Generelt**: *Eksternt redigeringsprogram*, *Mappe for reservekopiar*, *Erstatningshistorikk*, *Tema*, *Språk*, *Søkjebuffer*,
   *Søkjeprosessar*, *Utforskar-meny*, *Oppdateringar*.
 - **Teiknkoding**: filer vert først lesne som UTF-8; viss det ikkje går, vert teiknkodinga kjend att automatisk,
   eller programmet prøver dei føretrekte kodingane i rekkjefølgje. Endre dei berre viss nokre filer viser feil teikn.
@@ -371,6 +372,7 @@ fil; *Verktøy → Importer innstillingar* lastar henne inn på den andre PC-en.
 | Ctrl+Skift+F | Filtrer resultat |
 | Ctrl+Skift+R | Byt ut alle |
 | Ctrl+Z | Angra siste utbyting |
+| Ctrl+Shift+Z | Erstatningshistorikk |
 | Ctrl+M | Byt ut fleire |
 | Ctrl+S / Ctrl+O | Lagre dette søket / Lagra søk |
 | Ctrl+E | Eksporter resultat |
@@ -401,8 +403,7 @@ etter dei bokstavleg, set du `\` framfor (`\.` finn eit punktum) eller slår av 
 **Det første søket er tregt.** Som regel kontrollerer antivirusprogrammet kvar fil når ho vert opna. Seinare søk i
 same mappe går mykje raskare takka vere søkjebufferen.
 
-**Eg erstatta noko ved ein feil.** Trykk **Ctrl+Z** før du lukkar programmet, eller hent filene frå mappa med
-tryggleikskopiar.
+**Eg erstatta noko ved ein feil.** Trykk **Ctrl+Z** (*Erstatningshistorikk*: Ctrl+Shift+Z), eller hent filene frå mappa med tryggleikskopiar.
 
 **Ein ny versjon har kome, men programmet seier ikkje frå.** Kontroller at *Sjå etter oppdateringar ved oppstart* er på
 (*Verktøy → Innstillingar → Generelt → Oppdateringar*), eller bruk *Hjelp → Sjå etter oppdateringar*. Sjekken

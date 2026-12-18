@@ -195,7 +195,8 @@ Fayiro ziterekebwa ne encoding yaazo eyasooka n'enkomerero z'ennyiriri ezaasooka
 
 ## 8. Okuzzaawo n'ebikoppi eby'okwerinda
 
-- **Okuzzaawo** (Ctrl+Z, oba *{{&Search}} → {{&Undo last replace}}*): kizzaawo fayiro ezakyusibwa okukyusa okwasembyeyo. Kikola okutuusa lw'oggalawo puloguramu.
+- **Okuzzaawo** (Ctrl+Z, oba *{{&Search}} → {{&Undo last replace}}*): kizzaawo fayiro ezakyusibwa okukyusa okwasembyeyo.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Singa fayiro ezimu zaakyusibwa oluvannyuma, puloguramu ekulabula era osobola okuzireka nga bwe ziri. Omuwendo gw'okukyusa okukuumibwa gulondebwa mu *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Ebikoppi eby'okwerinda**: mu *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* londa folda. Buli fayiro ekoppololwa eyo, n'entegeka ya folda zaayo, nga tennakyusibwa. Ebikoppi bino bisigalawo ne bw'oggalawo puloguramu.
 
 Ku mulimu omukulu, teekawo folda y'ebikoppi oba kozesa sisitemu y'okulondoola enkyusa nga Git.
@@ -281,7 +282,7 @@ Lipoota bulijjo erimu ebikwatagana byonna, ne ebyo ebisukka ennyiriri 300 ku bul
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Buli nkyukakyuka ekola mangu ddala.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: fayiro zisooka kusomebwa nga UTF-8; bwe kiremererwa, encoding ezuulibwa yokka, oba puloguramu egezesa encodings z'osinga okwagala mu nsengeka. Zikyuse kyokka singa fayiro ezimu ziraga ennukuta enkyamu.
 - **{{History}}**: enkalala z'ebyawandiikibwa edda mu buli kifo.
 
@@ -326,6 +327,7 @@ okukebera okwa otomatiki, ate *{{Check now}}* ekebera amangu ddala.
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -352,7 +354,7 @@ okukebera okwa otomatiki, ate *{{Check now}}* ekebera amangu ddala.
 
 **Okunoonya okusooka kugenda mpola.** Emirundi mingi antivirus ekebera buli fayiro ng'eggulwa. Okunoonya okuddako mu folda y'emu kwa mangu nnyo olw'ekyuma ekitereka eby'okunoonya (search cache).
 
-**Nkyusizza ekintu mu nsobi.** Nyiga **Ctrl+Z** nga tonnaggalawo puloguramu, oba ggya fayiro mu folda y'ebikoppi eby'okwerinda.
+**Nkyusizza ekintu mu nsobi.** Nyiga **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), oba ggya fayiro mu folda y'ebikoppi eby'okwerinda.
 
 **Enkyusa empya efulumye naye puloguramu tegamba.** Kebera nti *{{Check for updates at startup}}* ekola
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), oba kozesa *{{&Help}} → {{Check for updates…}}*.

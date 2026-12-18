@@ -219,8 +219,8 @@ Súbory sa ukladajú v pôvodnom kódovaní a s pôvodnými koncami riadkov (Win
 
 ## 8. Vrátenie späť a záložné kópie
 
-- **Späť** (Ctrl+Z alebo *{{&Search}} → {{&Undo last replace}}*) obnoví súbory zmenené posledným nahradením. Funguje,
-  kým program nezatvoríte.
+- **Späť** (Ctrl+Z alebo *{{&Search}} → {{&Undo last replace}}*) obnoví súbory zmenené posledným nahradením.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Ak boli niektoré súbory neskôr zmenené, program vás upozorní a môžete ich nechať, ako sú. Počet uchovávaných nahradení sa nastavuje v *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Záložné kópie**: v *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* zvoľte priečinok. Každý súbor
   sa tam pred zmenou skopíruje aj so štruktúrou priečinkov. Tieto kópie zostanú aj po zatvorení programu.
 
@@ -321,7 +321,7 @@ Zostava vždy obsahuje všetky zhody, aj tie nad 300 riadkov na súbor zobrazen�
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Každá zmena platí okamžite.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: súbory sa najprv čítajú ako UTF-8; ak to zlyhá, kódovanie sa rozpozná automaticky alebo program
   postupne skúša uprednostňované kódovania. Meňte ich len vtedy, keď niektoré súbory ukazujú nesprávne znaky.
@@ -372,6 +372,7 @@ verzia), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support/Reg
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -402,7 +403,7 @@ hľadať doslova, dajte pred ne `\` (`\.` nájde bodku) alebo vypnite *{{Regex}}
 **Prvé hľadanie je pomalé.** Zvyčajne antivírus kontroluje každý súbor pri otvorení. Ďalšie hľadania v tom istom
 priečinku sú vďaka vyrovnávacej pamäti hľadania oveľa rýchlejšie.
 
-**Omylom som niečo nahradil.** Stlačte **Ctrl+Z** pred zatvorením programu alebo vezmite súbory z priečinka záloh.
+**Omylom som niečo nahradil.** Stlačte **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) alebo vezmite súbory z priečinka záloh.
 
 **Vyšla nová verzia, ale program to neoznámil.** Skontrolujte, či je zapnuté *{{Check for updates at startup}}*
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), alebo použite *{{&Help}} → {{Check for updates…}}*.

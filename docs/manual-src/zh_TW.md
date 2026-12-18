@@ -193,7 +193,8 @@
 
 ## 8. 復原與備份
 
-- **復原**（Ctrl+Z，或 *{{&Search}} → {{&Undo last replace}}*）：還原上一次取代所修改的檔案。在關閉程式之前都有效。
+- **復原**（Ctrl+Z，或 *{{&Search}} → {{&Undo last replace}}*）：還原上一次取代所修改的檔案。
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}}如果某些檔案之後被變更，程式會發出警告，您可以讓它們保持原樣。保留的取代次數在 *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}* 中設定。
 - **備份**：在 *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* 中選擇一個資料夾。每個檔案在修改前都會連同資料夾結構複製到那裡。這些副本在關閉程式後仍會保留。
 
 對於重要的工作，請設定備份資料夾，或使用 Git 等版本控制系統。
@@ -279,7 +280,7 @@
 
 *{{&Tools}} → {{Settings…}}*（**Ctrl+,**）。每項變更都會立即生效。
 
-- **{{General}}**：*{{External editor}}*、*{{Backup folder}}*、*{{Theme}}*、*{{Language}}*、*{{Search cache}}*、*{{Search processes}}*、*{{Explorer menu}}*、*{{Updates}}*。
+- **{{General}}**：*{{External editor}}*、*{{Backup folder}}*、*{{Replacement history}}*、*{{Theme}}*、*{{Language}}*、*{{Search cache}}*、*{{Search processes}}*、*{{Explorer menu}}*、*{{Updates}}*。
 - **{{Encoding}}**：檔案會先以 UTF-8 讀取；如果失敗，會自動偵測編碼，或依序嘗試偏好的編碼。只有當某些檔案顯示亂碼時才需要修改。
 - **{{History}}**：各欄位先前輸入內容的清單。
 
@@ -322,6 +323,7 @@
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -348,7 +350,7 @@
 
 **第一次搜尋很慢。** 通常是防毒軟體在每次開啟檔案時進行檢查。在同一資料夾中再次搜尋時，因為有搜尋快取，速度會快得多。
 
-**我不小心取代了內容。** 在關閉程式之前按 **Ctrl+Z**，或從備份資料夾取回檔案。
+**我不小心取代了內容。** 按 **Ctrl+Z**，或從備份資料夾取回檔案。(*{{Replacement history}}*: Ctrl+Shift+Z)
 
 **新版本已發布，但程式沒有提示。** 請確認 *{{Check for updates at startup}}* 已開啟
 （*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*），或使用 *{{&Help}} → {{Check for updates…}}*。

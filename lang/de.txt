@@ -112,7 +112,6 @@
 113=Keine Datei ist markiert.
 114=in den markierten Dateien (%s)
 115=Rückgängig
-116=Die durch die letzte Ersetzung geänderten Dateien wiederherstellen (%s)?
 117=%s Dateien wiederhergestellt, Fehler:\n%s
 118=%s Dateien wiederhergestellt
 119=Ergebnisse exportieren
@@ -307,7 +306,6 @@
 313=Suchergebnisse
 314=Nur die ersten %s Treffer sind aufgeführt.
 315=Gespeichert: %s
-316=Sie haben %s dieser Dateien danach bearbeitet: Diese Änderungen gehen verloren.
 317=Hier bearbeiten
 318=Ein anderes Programm hat diese Datei geändert: Sie wurde nicht gespeichert. Kopieren Sie Ihre Änderungen, schließen Sie diesen Editor und öffnen Sie ihn erneut.
 319=Änderungen an %s speichern?
@@ -341,3 +339,16 @@
 347=Beim Start nach Updates suchen
 348=Jetzt suchen
 349=Updates
+350=Ersetzungsverlauf
+351=Keine Sicherungskopien. Rückgängig (Strg+Z) funktioniert auch nach dem Schließen des Programms.
+352=Anzahl der Ersetzungen, die auch nach dem Schließen des Programms rückgängig gemacht werden können: Die Originaldateien werden aufbewahrt, bis zu %s MB. 0 = nur bis zum Schließen des Programms.
+353=Die durch diese Ersetzung geänderten Dateien wiederherstellen (%s)?
+354=%s dieser Dateien wurden nach der Ersetzung geändert oder gelöscht: Beim Wiederherstellen gehen diese Änderungen verloren.
+355=Alle wiederherstellen
+356=Nur die unveränderten Dateien
+357=Alle löschen
+358=Wiederherstellen…
+359=%s Dateien
+360=Hier werden die Originale der Dateien aufbewahrt, die bei den letzten Ersetzungen geändert wurden: Sie lassen sich auch nach dem Schließen des Programms wiederherstellen.
+361=danach geändert
+362=Die Dateien bleiben, wie sie sind, aber Rückgängig ist nicht mehr möglich.

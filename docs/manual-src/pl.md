@@ -222,7 +222,7 @@ Pliki są zapisywane w oryginalnym kodowaniu i z oryginalnymi końcami wierszy (
 ## 8. Cofanie i kopie zapasowe
 
 - **Cofnij** (Ctrl+Z lub *{{&Search}} → {{&Undo last replace}}*) przywraca pliki zmienione przez ostatnią zamianę.
-  Działa do zamknięcia programu.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Jeśli niektóre pliki zostały później zmienione, program ostrzega i można je zostawić bez zmian. Liczbę przechowywanych zamian ustawia się w *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Kopie zapasowe**: w *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* wybierz folder. Każdy plik jest
   tam kopiowany, ze strukturą folderów, zanim zostanie zmieniony. Te kopie pozostają po zamknięciu programu.
 
@@ -323,7 +323,7 @@ Raport zawsze zawiera wszystkie trafienia, także te ponad 300 wierszy na plik p
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Każda zmiana działa od razu.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: pliki są najpierw czytane jako UTF-8; jeśli to się nie uda, kodowanie jest wykrywane
   automatycznie albo program próbuje po kolei preferowanych kodowań. Zmieniaj je tylko wtedy, gdy niektóre pliki
@@ -377,6 +377,7 @@ opcje.
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -407,8 +408,7 @@ znaczenie. Aby szukać ich dosłownie, poprzedź je znakiem `\` (`\.` znajduje k
 **Pierwsze wyszukiwanie jest wolne.** Zwykle program antywirusowy sprawdza każdy plik przy otwarciu. Kolejne
 wyszukiwania w tym samym folderze są dużo szybsze dzięki pamięci podręcznej wyszukiwania.
 
-**Przez pomyłkę coś zamieniłem.** Naciśnij **Ctrl+Z** przed zamknięciem programu albo weź pliki z folderu kopii
-zapasowych.
+**Przez pomyłkę coś zamieniłem.** Naciśnij **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) albo weź pliki z folderu kopii zapasowych.
 
 **Wyszła nowa wersja, ale program o tym nie mówi.** Sprawdź, czy *{{Check for updates at startup}}* jest włączone
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), albo użyj *{{&Help}} → {{Check for updates…}}*.

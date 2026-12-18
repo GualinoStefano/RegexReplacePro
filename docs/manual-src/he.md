@@ -194,7 +194,8 @@
 
 ## 8. ביטול וגיבויים
 
-- **ביטול** (Ctrl+Z, או *{{&Search}} ← {{&Undo last replace}}*): משחזר את הקבצים שההחלפה האחרונה שינתה. פועל עד שסוגרים את התוכנה.
+- **ביטול** (Ctrl+Z, או *{{&Search}} ← {{&Undo last replace}}*): משחזר את הקבצים שההחלפה האחרונה שינתה.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} אם קבצים מסוימים השתנו לאחר מכן, התוכנה מזהירה ואפשר להשאיר אותם כפי שהם. מספר ההחלפות שנשמרות נקבע ב-*{{&Tools}} ← {{Settings…}} ← {{General}} ← {{Replacement history}}*.
 - **גיבויים**: ב-*{{&Tools}} ← {{Settings…}} ← {{General}} ← {{Backup folder}}* בחרו תיקייה. כל קובץ מועתק אליה, עם מבנה התיקיות שלו, לפני שהוא משתנה. העותקים נשארים גם אחרי סגירת התוכנה.
 
 לעבודה חשובה, הגדירו תיקיית גיבוי או השתמשו במערכת ניהול גרסאות כמו Git.
@@ -280,7 +281,7 @@
 
 *{{&Tools}} ← {{Settings…}}* (**Ctrl+,**). כל שינוי חל מיד.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: הקבצים נקראים תחילה כ-UTF-8; אם זה נכשל, הקידוד מזוהה אוטומטית, או שהתוכנה מנסה את הקידודים המועדפים לפי הסדר. שנו אותם רק אם בחלק מהקבצים מופיעים תווים שגויים.
 - **{{History}}**: רשימות הערכים הקודמים של כל שדה.
 
@@ -324,6 +325,7 @@
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -350,7 +352,7 @@
 
 **החיפוש הראשון איטי.** בדרך כלל האנטי-וירוס בודק כל קובץ כשהוא נפתח. חיפושים נוספים באותה תיקייה מהירים הרבה יותר בזכות מטמון החיפוש.
 
-**החלפתי משהו בטעות.** הקישו **Ctrl+Z** לפני סגירת התוכנה, או שחזרו את הקבצים מתיקיית הגיבויים.
+**החלפתי משהו בטעות.** הקישו **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), או שחזרו את הקבצים מתיקיית הגיבויים.
 
 **יצאה גרסה חדשה אבל התוכנית לא מודיעה.** ודאו ש־*{{Check for updates at startup}}* מופעל
 (*{{&Tools}} ← {{Settings…}} ← {{General}} ← {{Updates}}*), או השתמשו ב־*{{&Help}} ← {{Check for updates…}}*.

@@ -1,11 +1,7 @@
-- **Replace preview**: before anything is written, a window goes through the files one at a time and shows every
-  line as it is and as it will become. For each file: *Replace in this file*, *Skip this file*,
-  *Replace in all remaining files* or *Cancel*. Works for Replace all, Replace in checked and Multiple replace;
-  it can be turned off in Settings → General
-- **Update check**: at startup (at most once a day) the program tells you when a new version is out and opens its
-  download page if you want; Help → Check for updates… checks at once, Settings → General → Updates turns it off
-- After a replace, the preview highlights the new text in the right place
-- User manual in 47 languages ([docs/MANUAL.md](https://github.com/GualinoStefano/RegexReplacePro/blob/master/docs/MANUAL.md))
+- **Replacement history** (Ctrl+Shift+Z): undo works even after closing the program. The last 20 replacements are
+  listed with date, text, folder and files, and each one can be restored. Files changed afterwards are marked and
+  can be left as they are. The number of replacements to keep is in Settings → General
+- If the program is interrupted during a replace, the files already modified can still be restored
 
 **Downloads**
 

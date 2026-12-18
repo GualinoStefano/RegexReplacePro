@@ -112,7 +112,6 @@
 113=Není zaškrtnut žádný soubor.
 114=v zaškrtnutých souborech (%s)
 115=Vrátit zpět
-116=Obnovit soubory změněné posledním nahrazením (%s)?
 117=Obnoveno souborů: %s, chyby:\n%s
 118=Obnoveno souborů: %s
 119=Exportovat výsledky
@@ -307,7 +306,6 @@
 313=Výsledky hledání
 314=Uvedeno je jen prvních %s shod.
 315=Uloženo: %s
-316=Počet těchto souborů, které jste později upravili: %s. Tyto změny budou ztraceny.
 317=Upravit zde
 318=Jiný program tento soubor změnil: nebyl uložen. Zkopírujte své změny, zavřete tento editor a otevřete jej znovu.
 319=Uložit změny v souboru %s?
@@ -341,3 +339,16 @@
 347=Kontrolovat aktualizace při spuštění
 348=Zkontrolovat nyní
 349=Aktualizace
+350=Historie nahrazení
+351=Žádné záložní kopie. Zpět (Ctrl+Z) funguje i po zavření programu.
+352=Počet nahrazení, která lze vrátit i po zavření programu: původní soubory se uchovávají, nejvýše %s MB. 0 = jen do zavření programu.
+353=Obnovit soubory změněné tímto nahrazením (%s)?
+354=Soubory změněné nebo smazané po nahrazení: %s. Jejich obnovením se tyto změny ztratí.
+355=Obnovit vše
+356=Jen nezměněné soubory
+357=Smazat vše
+358=Obnovit…
+359=Soubory: %s
+360=Zde se uchovávají originály souborů změněných posledními nahrazeními: lze je obnovit i po zavření programu.
+361=později změněno
+362=Soubory zůstanou, jak jsou, ale nahrazení už nepůjde vrátit.

@@ -220,7 +220,8 @@ Filer gemmes i deres oprindelige tegnsæt og med deres oprindelige linjeskift (W
 ## 8. Fortryd og sikkerhedskopier
 
 - **Fortryd** (Ctrl+Z, eller *Søg → Fortryd seneste erstatning*) gendanner de filer, der blev ændret ved den
-  seneste erstatning. Det virker, indtil du lukker programmet.
+  seneste erstatning.
+- **Erstatningshistorik** (Ctrl+Shift+Z): Her gemmes originalerne af de filer, der blev ændret ved de seneste erstatninger: de kan gendannes, også efter at programmet er lukket. Hvis nogle filer er ændret bagefter, advarer programmet, og du kan lade dem være. Antallet af erstatninger, der gemmes, vælges i *Værktøjer → Indstillinger → Generelt → Erstatningshistorik*.
 - **Sikkerhedskopier**: vælg en mappe i *Værktøjer → Indstillinger → Generelt → Backupmappe*. Hver fil
   kopieres dertil, med sin mappestruktur, før den ændres. Kopierne bliver liggende, efter at programmet er lukket.
 
@@ -319,7 +320,7 @@ Rapporten indeholder altid alle fund, også dem ud over de 300 linjer pr. fil, s
 
 *Værktøjer → Indstillinger* (**Ctrl+,**). Hver ændring gælder med det samme.
 
-- **Generelt**: *Ekstern editor*, *Backupmappe*, *Tema*, *Sprog*, *Søgecache*,
+- **Generelt**: *Ekstern editor*, *Backupmappe*, *Erstatningshistorik*, *Tema*, *Sprog*, *Søgecache*,
   *Søgeprocesser*, *Stifinder-menu*, *Opdateringer*.
 - **Tegnkodning**: filer læses først som UTF-8; hvis det mislykkes, genkendes tegnsættet automatisk, eller
   programmet prøver de foretrukne tegnsæt i rækkefølge. Ændr dem kun, hvis nogle filer viser forkerte tegn.
@@ -370,6 +371,7 @@ Afslutningskoder: 0 fundet, 1 intet fundet, 2 fejl.
 | Ctrl+Skift+F | Filtrer resultater |
 | Ctrl+Skift+R | Erstat alle |
 | Ctrl+Z | Fortryd seneste erstatning |
+| Ctrl+Shift+Z | Erstatningshistorik |
 | Ctrl+M | Erstat flere |
 | Ctrl+S / Ctrl+O | Gem denne søgning / Gemte søgninger |
 | Ctrl+E | Eksportér resultater |
@@ -401,8 +403,7 @@ efter dem bogstaveligt, sætter du `\` foran (`\.` finder et punktum) eller slå
 **Den første søgning er langsom.** Som regel kontrollerer antivirusprogrammet hver fil, når den åbnes. Senere
 søgninger i samme mappe er meget hurtigere takket være søgecachen.
 
-**Jeg erstattede noget ved en fejl.** Tryk på **Ctrl+Z**, før du lukker programmet, eller hent filerne fra mappen
-med sikkerhedskopier.
+**Jeg erstattede noget ved en fejl.** Tryk på **Ctrl+Z** (*Erstatningshistorik*: Ctrl+Shift+Z) eller hent filerne fra mappen med sikkerhedskopier.
 
 **Der er kommet en ny version, men programmet siger det ikke.** Kontroller, at *Søg efter opdateringer ved start*
 er slået til (*Værktøjer → Indstillinger → Generelt → Opdateringer*), eller brug

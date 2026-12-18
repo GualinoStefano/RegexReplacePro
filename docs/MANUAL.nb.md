@@ -219,7 +219,8 @@ Filer lagres i sin opprinnelige tegnkoding og med sine opprinnelige linjeskift (
 ## 8. Angre og sikkerhetskopier
 
 - **Angre** (Ctrl+Z, eller *Søk → Angre siste erstatning*) gjenoppretter filene som ble endret av den siste
-  erstatningen. Det virker til du lukker programmet.
+  erstatningen.
+- **Erstatningshistorikk** (Ctrl+Shift+Z): Her beholdes originalene av filene som ble endret av de siste erstatningene: de kan gjenopprettes også etter at programmet er lukket. Hvis noen filer er endret etterpå, varsler programmet, og du kan la dem være som de er. Antall erstatninger som beholdes, velges i *Verktøy → Innstillinger → Generelt → Erstatningshistorikk*.
 - **Sikkerhetskopier**: velg en mappe i *Verktøy → Innstillinger → Generelt → Mappe for sikkerhetskopier*. Hver fil
   kopieres dit, med mappestrukturen, før den endres. Kopiene blir liggende etter at programmet er lukket.
 
@@ -319,7 +320,7 @@ Rapporten inneholder alltid alle treff, også dem utover de 300 linjene per fil 
 
 *Verktøy → Innstillinger* (**Ctrl+,**). Hver endring gjelder umiddelbart.
 
-- **Generelt**: *Eksternt redigeringsprogram*, *Mappe for sikkerhetskopier*, *Tema*, *Språk*, *Søkebuffer*,
+- **Generelt**: *Eksternt redigeringsprogram*, *Mappe for sikkerhetskopier*, *Erstatningshistorikk*, *Tema*, *Språk*, *Søkebuffer*,
   *Søkeprosesser*, *Utforsker-meny*, *Oppdateringer*.
 - **Tegnkoding**: filer leses først som UTF-8; hvis det mislykkes, gjenkjennes tegnkodingen automatisk, eller
   programmet prøver de foretrukne kodingene i rekkefølge. Endre dem bare hvis noen filer viser feil tegn.
@@ -371,6 +372,7 @@ Avslutningskoder: 0 funnet, 1 ingenting funnet, 2 feil.
 | Ctrl+Skift+F | Filtrer resultater |
 | Ctrl+Skift+R | Erstatt alle |
 | Ctrl+Z | Angre siste erstatning |
+| Ctrl+Shift+Z | Erstatningshistorikk |
 | Ctrl+M | Erstatt flere |
 | Ctrl+S / Ctrl+O | Lagre dette søket / Lagrede søk |
 | Ctrl+E | Eksporter resultater |
@@ -402,8 +404,7 @@ etter dem bokstavelig, setter du `\` foran (`\.` finner et punktum) eller slår 
 **Det første søket er tregt.** Som regel kontrollerer antivirusprogrammet hver fil når den åpnes. Senere søk i samme
 mappe går mye raskere takket være søkebufferen.
 
-**Jeg erstattet noe ved en feil.** Trykk **Ctrl+Z** før du lukker programmet, eller hent filene fra mappen med
-sikkerhetskopier.
+**Jeg erstattet noe ved en feil.** Trykk **Ctrl+Z** (*Erstatningshistorikk*: Ctrl+Shift+Z), eller hent filene fra mappen med sikkerhetskopier.
 
 **En ny versjon har kommet, men programmet sier ikke fra.** Kontroller at *Se etter oppdateringer ved oppstart* er på
 (*Verktøy → Innstillinger → Generelt → Oppdateringer*), eller bruk *Hjelp → Se etter oppdateringer*. Sjekken

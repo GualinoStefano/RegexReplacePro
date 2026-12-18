@@ -226,7 +226,8 @@ Los archivos se guardan con su codificación original y sus saltos de línea ori
 ## 8. Deshacer y copias de seguridad
 
 - **Deshacer** (Ctrl+Z, o *{{&Search}} → {{&Undo last replace}}*) restaura los archivos cambiados por el último
-  reemplazo. Funciona hasta que cierras el programa.
+  reemplazo.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Si algunos archivos se modificaron después, el programa avisa y puedes dejarlos como están. El número de reemplazos que se conservan se elige en *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Copias de seguridad**: en *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* elige una carpeta.
   Cada archivo se copia allí, con su estructura de carpetas, antes de modificarse. Estas copias se conservan
   después de cerrar el programa.
@@ -328,7 +329,7 @@ El informe contiene siempre todas las coincidencias, incluso las que superan las
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Cada cambio se aplica al momento.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: los archivos se leen primero como UTF-8; si falla, la codificación se detecta automáticamente,
   o el programa prueba en orden las codificaciones preferidas. Cámbialas solo si algunos archivos muestran
@@ -382,6 +383,7 @@ la ventana, así que usa `--backup`. Códigos de salida: 0 encontrado, 1 nada en
 | Ctrl+Mayús+F | {{Filter results}} |
 | Ctrl+Mayús+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -413,8 +415,7 @@ especial. Para buscarlos literalmente, ponles `\` delante (`\.` encuentra un pun
 **La primera búsqueda es lenta.** Normalmente el antivirus revisa cada archivo al abrirlo. Las búsquedas
 siguientes en la misma carpeta son mucho más rápidas gracias a la caché de búsqueda.
 
-**He reemplazado algo por error.** Pulsa **Ctrl+Z** antes de cerrar el programa, o recupera los archivos de la
-carpeta de copias de seguridad.
+**He reemplazado algo por error.** Pulsa **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), o recupera los archivos de la carpeta de copias de seguridad.
 
 **Ha salido una versión nueva pero el programa no lo indica.** Compruebe que *{{Check for updates at startup}}*
 esté activado (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), o use *{{&Help}} → {{Check for updates…}}*.

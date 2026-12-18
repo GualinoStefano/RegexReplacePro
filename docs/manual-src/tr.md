@@ -222,7 +222,8 @@ Dosyalar özgün karakter kodlamaları ve özgün satır sonlarıyla (Windows ve
 ## 8. Geri alma ve yedekler
 
 - **Geri al** (Ctrl+Z veya *{{&Search}} → {{&Undo last replace}}*) son değiştirmenin değiştirdiği dosyaları geri
-  yükler. Programı kapatana kadar çalışır.
+  yükler.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Bazı dosyalar sonradan değiştiyse program uyarır ve onları olduğu gibi bırakabilirsiniz. Saklanacak değiştirme sayısı şuradan seçilir: *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Yedekler**: *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* içinde bir klasör seçin. Her dosya
   değiştirilmeden önce klasör yapısıyla birlikte oraya kopyalanır. Bu kopyalar program kapandıktan sonra da kalır.
 
@@ -324,7 +325,7 @@ Rapor her zaman tüm eşleşmeleri içerir; listede dosya başına gösterilen 3
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Her değişiklik hemen uygulanır.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: dosyalar önce UTF-8 olarak okunur; bu başarısız olursa kodlama otomatik algılanır veya program
   tercih edilen kodlamaları sırayla dener. Bunları yalnızca bazı dosyalar yanlış karakterler gösteriyorsa değiştirin.
@@ -376,6 +377,7 @@ bir dosyaya kaydeder; *{{&Tools}} → {{Import settings…}}* onu diğer bilgisa
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -408,8 +410,7 @@ gibi aramak için önlerine `\` koyun (`\.` bir nokta bulur) veya *{{Regex}}* se
 **İlk arama yavaş.** Genellikle virüsten koruma programı her dosyayı açılırken denetler. Aynı klasördeki sonraki
 aramalar, arama önbelleği sayesinde çok daha hızlıdır.
 
-**Yanlışlıkla bir şey değiştirdim.** Programı kapatmadan önce **Ctrl+Z** tuşlarına basın veya dosyaları yedek
-klasöründen geri alın.
+**Yanlışlıkla bir şey değiştirdim.** **Ctrl+Z** tuşlarına basın veya dosyaları yedek klasöründen geri alın. (*{{Replacement history}}*: Ctrl+Shift+Z)
 
 **Yeni bir sürüm çıktı ama program bunu söylemiyor.** *{{Check for updates at startup}}* seçeneğinin açık olduğunu
 denetleyin (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*) veya *{{&Help}} → {{Check for updates…}}*

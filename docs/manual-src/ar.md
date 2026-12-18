@@ -194,7 +194,8 @@
 
 ## 8. التراجع والنسخ الاحتياطية
 
-- **تراجع** (Ctrl+Z، أو *{{&Search}} ← {{&Undo last replace}}*): يستعيد الملفات التي غيّرها آخر استبدال. يعمل حتى تغلق البرنامج.
+- **تراجع** (Ctrl+Z، أو *{{&Search}} ← {{&Undo last replace}}*): يستعيد الملفات التي غيّرها آخر استبدال.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} إذا تغيّرت بعض الملفات لاحقًا، ينبّهك البرنامج ويمكنك تركها كما هي. يُحدَّد عدد الاستبدالات المحفوظة في *{{&Tools}} ← {{Settings…}} ← {{General}} ← {{Replacement history}}*.
 - **النسخ الاحتياطية**: في *{{&Tools}} ← {{Settings…}} ← {{General}} ← {{Backup folder}}* اختر مجلدًا. يُنسخ كل ملف إليه، مع بنية مجلداته، قبل تعديله. تبقى هذه النسخ بعد إغلاق البرنامج.
 
 للأعمال المهمة، عيّن مجلدًا للنسخ الاحتياطية أو استخدم نظامًا للتحكم في الإصدارات مثل Git.
@@ -280,7 +281,7 @@
 
 *{{&Tools}} ← {{Settings…}}* (**Ctrl+,**). يُطبَّق كل تغيير فورًا.
 
-- **{{General}}**: *{{External editor}}*، *{{Backup folder}}*، *{{Theme}}*، *{{Language}}*، *{{Search cache}}*، *{{Search processes}}*، *{{Explorer menu}}*، *{{Updates}}*.
+- **{{General}}**: *{{External editor}}*، *{{Backup folder}}*، *{{Replacement history}}*، *{{Theme}}*، *{{Language}}*، *{{Search cache}}*، *{{Search processes}}*، *{{Explorer menu}}*، *{{Updates}}*.
 - **{{Encoding}}**: تُقرأ الملفات أولاً بترميز UTF-8؛ وإن فشل ذلك، يُكتشف الترميز تلقائيًا، أو يجرّب البرنامج الترميزات المفضلة بالترتيب. غيّرها فقط إذا ظهرت أحرف خاطئة في بعض الملفات.
 - **{{History}}**: قوائم القيم السابقة لكل حقل.
 
@@ -324,6 +325,7 @@
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -350,7 +352,7 @@
 
 **البحث الأول بطيء.** عادةً يفحص برنامج مكافحة الفيروسات كل ملف عند فتحه. تكون عمليات البحث التالية في المجلد نفسه أسرع بكثير بفضل ذاكرة البحث المؤقتة.
 
-**استبدلت شيئًا عن طريق الخطأ.** اضغط **Ctrl+Z** قبل إغلاق البرنامج، أو استعد الملفات من مجلد النسخ الاحتياطية.
+**استبدلت شيئًا عن طريق الخطأ.** اضغط **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z)، أو استعد الملفات من مجلد النسخ الاحتياطية.
 
 **صدر إصدار جديد لكن البرنامج لا يذكر ذلك.** تأكد من تشغيل *{{Check for updates at startup}}*
 (*{{&Tools}} ← {{Settings…}} ← {{General}} ← {{Updates}}*)، أو استخدم *{{&Help}} ← {{Check for updates…}}*. يحتاج

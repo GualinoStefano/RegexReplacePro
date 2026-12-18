@@ -222,7 +222,7 @@ Failai įrašomi originalia koduote ir su originaliomis eilučių pabaigomis (�
 ## 8. Atšaukimas ir atsarginės kopijos
 
 - **Atšaukti** (Ctrl+Z arba *{{&Search}} → {{&Undo last replace}}*) atkuria failus, pakeistus paskutinio keitimo.
-  Veikia, kol uždarysite programą.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Jei kai kurie failai vėliau buvo pakeisti, programa įspėja ir galite juos palikti tokius, kokie yra. Saugomų keitimų skaičius pasirenkamas čia: *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Atsarginės kopijos**: skiltyje *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* pasirinkite aplanką.
   Kiekvienas failas prieš keičiant nukopijuojamas ten su visa aplankų struktūra. Šios kopijos lieka ir uždarius
   programą.
@@ -324,7 +324,7 @@ Ataskaitoje visada yra visi atitikmenys, net ir viršijantys sąraše rodomas 30
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Kiekvienas pakeitimas įsigalioja iš karto.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: failai pirmiausia skaitomi kaip UTF-8; jei nepavyksta, koduotė nustatoma automatiškai arba programa
   iš eilės bando pageidaujamas koduotes. Keiskite jas tik tada, jei kai kuriuose failuose matomi neteisingi simboliai.
@@ -377,6 +377,7 @@ parinktis.
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -407,8 +408,7 @@ Norėdami jų ieškoti pažodžiui, prieš juos rašykite `\` (`\.` randa tašk�
 **Pirmoji paieška lėta.** Paprastai antivirusinė programa tikrina kiekvieną failą jį atveriant. Vėlesnės paieškos tame
 pačiame aplanke dėl paieškos podėlio yra daug greitesnės.
 
-**Per klaidą kažką pakeičiau.** Prieš uždarydami programą paspauskite **Ctrl+Z** arba paimkite failus iš atsarginių
-kopijų aplanko.
+**Per klaidą kažką pakeičiau.** Paspauskite **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) arba paimkite failus iš atsarginių kopijų aplanko.
 
 **Pasirodė nauja versija, bet programa apie tai nepraneša.** Patikrinkite, ar *{{Check for updates at startup}}*
 įjungtas (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), arba naudokite

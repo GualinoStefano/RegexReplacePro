@@ -224,7 +224,8 @@ I file vengono salvati nella loro codifica originale e con i loro a capo origina
 ## 8. Annullare e copie di backup
 
 - **Annulla** (Ctrl+Z, o *{{&Search}} → {{&Undo last replace}}*) ripristina i file modificati dall'ultima
-  sostituzione. Funziona finché non chiudi il programma.
+  sostituzione.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Se alcuni file sono stati modificati dopo, il programma avvisa e puoi lasciarli come sono. Quante sostituzioni conservare si sceglie in *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Copie di backup**: in *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* scegli una cartella.
   Ogni file viene copiato lì, con la sua struttura di cartelle, prima di essere modificato. Queste copie restano
   anche dopo la chiusura del programma.
@@ -326,7 +327,7 @@ Il report contiene sempre tutti i risultati, anche quelli oltre le 300 righe per
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Ogni modifica vale subito.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: i file vengono letti prima come UTF-8; se non va, la codifica viene riconosciuta in
   automatico, oppure il programma prova in ordine le codifiche preferite. Cambiale solo se alcuni file mostrano
@@ -380,6 +381,7 @@ annullare dalla finestra, quindi usa `--backup`. Codici di uscita: 0 trovato, 1 
 | Ctrl+Maiusc+F | {{Filter results}} |
 | Ctrl+Maiusc+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -411,8 +413,7 @@ speciale. Per cercarli alla lettera, mettici davanti `\` (`\.` trova un punto) o
 **La prima ricerca è lenta.** Di solito è l'antivirus che controlla ogni file mentre viene aperto. Le ricerche
 successive nella stessa cartella sono molto più veloci, grazie alla cache di ricerca.
 
-**Ho sostituito qualcosa per errore.** Premi **Ctrl+Z** prima di chiudere il programma, o riprendi i file dalla
-cartella di backup.
+**Ho sostituito qualcosa per errore.** Premi **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), o riprendi i file dalla cartella di backup.
 
 **È uscita una nuova versione ma il programma non lo dice.** Controlla che *{{Check for updates at startup}}* sia
 attivo (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), oppure usa *{{&Help}} → {{Check for updates…}}*. Il

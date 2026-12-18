@@ -112,7 +112,6 @@
 113=Ingen fil er avmerket.
 114=i de avmerkede filene (%s)
 115=Angre
-116=Gjenopprette filene som ble endret av siste erstatning (%s)?
 117=%s filer gjenopprettet, feil:\n%s
 118=%s filer gjenopprettet
 119=Eksporter resultater
@@ -307,7 +306,6 @@
 313=Søkeresultater
 314=Bare de første %s treffene vises.
 315=Lagret: %s
-316=Du redigerte %s av disse filene etterpå: de endringene går tapt.
 317=Rediger her
 318=Et annet program har endret filen: den ble ikke lagret. Kopier endringene dine, lukk redigeringen og åpne den igjen.
 319=Lagre endringene i %s?
@@ -341,3 +339,16 @@
 347=Se etter oppdateringer ved oppstart
 348=Se etter nå
 349=Oppdateringer
+350=Erstatningshistorikk
+351=Ingen sikkerhetskopier. Angre (Ctrl+Z) virker også etter at programmet er lukket.
+352=Antall erstatninger som kan angres også etter at programmet er lukket: originalfilene beholdes, opptil %s MB. 0 = bare til programmet lukkes.
+353=Gjenopprette filene som ble endret av denne erstatningen (%s)?
+354=%s av disse filene er endret eller slettet etter erstatningen: gjenopprettes de, går endringene tapt.
+355=Gjenopprett alle
+356=Bare de uendrede filene
+357=Slett alle
+358=Gjenopprett…
+359=%s filer
+360=Her beholdes originalene av filene som ble endret av de siste erstatningene: de kan gjenopprettes også etter at programmet er lukket.
+361=endret etterpå
+362=Filene forblir som de er, men det kan ikke lenger angres.

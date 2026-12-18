@@ -112,7 +112,6 @@
 113=Chan eil cromag ri faidhle sam bith.
 114=sna faidhlichean le cromag (%s)
 115=Neo-dhèan
-116=An aisig thu na faidhlichean a dh'atharraich an cur an àite mu dheireadh (%s)?
 117=Faidhlichean air an aiseag: %s, mearachdan:\n%s
 118=Faidhlichean air an aiseag: %s
 119=Às-phortaich na toraidhean
@@ -307,7 +306,6 @@
 313=Toraidhean an luirg
 314=Chan eil ach a’ chiad %s maids air an liosta.
 315=Air a shàbhaladh: %s
-316=Dheasaich thu %s dhe na faidhlichean seo an uair sin: thèid na h-atharraichean sin air chall.
 317=Deasaich an-seo
 318=Dh’atharraich prògram eile am faidhle seo: cha deach a shàbhaladh. Dèan lethbhreac dhe na h-atharraichean agad, dùin an deasaiche seo is fosgail a-rithist e.
 319=An sàbhail thu na h-atharraichean air %s?
@@ -341,3 +339,16 @@
 347=Thoir sùil airson ùrachaidhean aig an toiseach
 348=Thoir sùil an-dràsta
 349=Ùrachaidhean
+350=Eachdraidh nan cur an àite
+351=Gun lethbhreacan glèidhidh. Obraichidh “Neo-dhèan” (Ctrl+Z) fiù ’s às dèidh am prògram a dhùnadh.
+352=Cia mheud cur an àite a ghabhas neo-dhèanamh fiù ’s às dèidh am prògram a dhùnadh: thèid na faidhlichean tùsail a ghleidheadh, suas gu %s MB. 0 = dìreach gus an dùinear am prògram.
+353=An aisig thu na faidhlichean a dh’atharraich an cur an àite seo (%s)?
+354=Chaidh %s dhe na faidhlichean seo atharrachadh no a sguabadh às an dèidh a’ chuir an àite: ma dh’aisigeas tu iad, thèid na h-atharraichean sin air chall.
+355=Aisig na h-uile
+356=Dìreach na faidhlichean gun atharrachadh
+357=Sguab às na h-uile
+358=Aisig…
+359=%s faidhlichean
+360=Thèid na faidhlichean tùsail a dh’atharraich na cuir an àite mu dheireadh a ghleidheadh an-seo: faodaidh tu an aiseag fiù ’s às dèidh am prògram a dhùnadh.
+361=air atharrachadh às dèidh sin
+362=Fanaidh na faidhlichean mar a tha iad, ach cha ghabh a neo-dhèanamh tuilleadh.

@@ -222,7 +222,7 @@ Failai įrašomi originalia koduote ir su originaliomis eilučių pabaigomis (�
 ## 8. Atšaukimas ir atsarginės kopijos
 
 - **Atšaukti** (Ctrl+Z arba *Paieška → Anuliuoti paskutinį pakeitimą*) atkuria failus, pakeistus paskutinio keitimo.
-  Veikia, kol uždarysite programą.
+- **Keitimų istorija** (Ctrl+Shift+Z): Čia saugomi paskutinių keitimų pakeistų failų originalai: juos galima atkurti ir uždarius programą. Jei kai kurie failai vėliau buvo pakeisti, programa įspėja ir galite juos palikti tokius, kokie yra. Saugomų keitimų skaičius pasirenkamas čia: *Įrankiai → Nustatymai → Bendra → Keitimų istorija*.
 - **Atsarginės kopijos**: skiltyje *Įrankiai → Nustatymai → Bendra → Atsarginių kopijų aplankas* pasirinkite aplanką.
   Kiekvienas failas prieš keičiant nukopijuojamas ten su visa aplankų struktūra. Šios kopijos lieka ir uždarius
   programą.
@@ -324,7 +324,7 @@ Ataskaitoje visada yra visi atitikmenys, net ir viršijantys sąraše rodomas 30
 
 *Įrankiai → Nustatymai* (**Ctrl+,**). Kiekvienas pakeitimas įsigalioja iš karto.
 
-- **Bendra**: *Išorinis redaktorius*, *Atsarginių kopijų aplankas*, *Tema*, *Kalba*, *Paieškos podėlis*,
+- **Bendra**: *Išorinis redaktorius*, *Atsarginių kopijų aplankas*, *Keitimų istorija*, *Tema*, *Kalba*, *Paieškos podėlis*,
   *Paieškos procesai*, *Naršyklės meniu*, *Naujinimai*.
 - **Koduotė**: failai pirmiausia skaitomi kaip UTF-8; jei nepavyksta, koduotė nustatoma automatiškai arba programa
   iš eilės bando pageidaujamas koduotes. Keiskite jas tik tada, jei kai kuriuose failuose matomi neteisingi simboliai.
@@ -377,6 +377,7 @@ parinktis.
 | Ctrl+Shift+F | Filtruoti rezultatus |
 | Ctrl+Shift+R | Pakeisti viską |
 | Ctrl+Z | Anuliuoti paskutinį pakeitimą |
+| Ctrl+Shift+Z | Keitimų istorija |
 | Ctrl+M | Keli pakeitimai |
 | Ctrl+S / Ctrl+O | Įrašyti šią paiešką / Įrašytos paieškos |
 | Ctrl+E | Eksportuoti rezultatus |
@@ -407,8 +408,7 @@ Norėdami jų ieškoti pažodžiui, prieš juos rašykite `\` (`\.` randa tašk�
 **Pirmoji paieška lėta.** Paprastai antivirusinė programa tikrina kiekvieną failą jį atveriant. Vėlesnės paieškos tame
 pačiame aplanke dėl paieškos podėlio yra daug greitesnės.
 
-**Per klaidą kažką pakeičiau.** Prieš uždarydami programą paspauskite **Ctrl+Z** arba paimkite failus iš atsarginių
-kopijų aplanko.
+**Per klaidą kažką pakeičiau.** Paspauskite **Ctrl+Z** (*Keitimų istorija*: Ctrl+Shift+Z) arba paimkite failus iš atsarginių kopijų aplanko.
 
 **Pasirodė nauja versija, bet programa apie tai nepraneša.** Patikrinkite, ar *Ieškoti naujinimų paleidžiant*
 įjungtas (*Įrankiai → Nustatymai → Bendra → Naujinimai*), arba naudokite

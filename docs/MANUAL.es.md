@@ -226,7 +226,8 @@ Los archivos se guardan con su codificación original y sus saltos de línea ori
 ## 8. Deshacer y copias de seguridad
 
 - **Deshacer** (Ctrl+Z, o *Buscar → Deshacer el último reemplazo*) restaura los archivos cambiados por el último
-  reemplazo. Funciona hasta que cierras el programa.
+  reemplazo.
+- **Historial de reemplazos** (Ctrl+Shift+Z): Aquí se guardan los originales de los archivos modificados por los últimos reemplazos: puedes restaurarlos incluso después de cerrar el programa. Si algunos archivos se modificaron después, el programa avisa y puedes dejarlos como están. El número de reemplazos que se conservan se elige en *Herramientas → Configuración → General → Historial de reemplazos*.
 - **Copias de seguridad**: en *Herramientas → Configuración → General → Carpeta de copia de seguridad* elige una carpeta.
   Cada archivo se copia allí, con su estructura de carpetas, antes de modificarse. Estas copias se conservan
   después de cerrar el programa.
@@ -328,7 +329,7 @@ El informe contiene siempre todas las coincidencias, incluso las que superan las
 
 *Herramientas → Configuración* (**Ctrl+,**). Cada cambio se aplica al momento.
 
-- **General**: *Editor externo*, *Carpeta de copia de seguridad*, *Tema*, *Idioma*, *Caché de búsqueda*,
+- **General**: *Editor externo*, *Carpeta de copia de seguridad*, *Historial de reemplazos*, *Tema*, *Idioma*, *Caché de búsqueda*,
   *Procesos de búsqueda*, *Menú del Explorador*, *Actualizaciones*.
 - **Codificación**: los archivos se leen primero como UTF-8; si falla, la codificación se detecta automáticamente,
   o el programa prueba en orden las codificaciones preferidas. Cámbialas solo si algunos archivos muestran
@@ -382,6 +383,7 @@ la ventana, así que usa `--backup`. Códigos de salida: 0 encontrado, 1 nada en
 | Ctrl+Mayús+F | Filtrar resultados |
 | Ctrl+Mayús+R | Reemplazar todo |
 | Ctrl+Z | Deshacer el último reemplazo |
+| Ctrl+Shift+Z | Historial de reemplazos |
 | Ctrl+M | Reemplazo múltiple |
 | Ctrl+S / Ctrl+O | Guardar esta búsqueda / Búsquedas guardadas |
 | Ctrl+E | Exportar resultados |
@@ -413,8 +415,7 @@ especial. Para buscarlos literalmente, ponles `\` delante (`\.` encuentra un pun
 **La primera búsqueda es lenta.** Normalmente el antivirus revisa cada archivo al abrirlo. Las búsquedas
 siguientes en la misma carpeta son mucho más rápidas gracias a la caché de búsqueda.
 
-**He reemplazado algo por error.** Pulsa **Ctrl+Z** antes de cerrar el programa, o recupera los archivos de la
-carpeta de copias de seguridad.
+**He reemplazado algo por error.** Pulsa **Ctrl+Z** (*Historial de reemplazos*: Ctrl+Shift+Z), o recupera los archivos de la carpeta de copias de seguridad.
 
 **Ha salido una versión nueva pero el programa no lo indica.** Compruebe que *Buscar actualizaciones al iniciar*
 esté activado (*Herramientas → Configuración → General → Actualizaciones*), o use *Ayuda → Buscar actualizaciones*.

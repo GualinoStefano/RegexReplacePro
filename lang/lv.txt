@@ -112,7 +112,6 @@
 113=Nav atzīmēts neviens fails.
 114=atzīmētajos failos (%s)
 115=Atsaukt
-116=Vai atjaunot pēdējās aizstāšanas mainītos failus (%s)?
 117=Atjaunoti faili: %s, kļūdas:\n%s
 118=Atjaunoti faili: %s
 119=Eksportēt rezultātus
@@ -307,7 +306,6 @@
 313=Meklēšanas rezultāti
 314=Uzskaitītas tikai pirmās %s atbilstības.
 315=Saglabāts: %s
-316=Pēc tam jūs rediģējāt %s no šiem failiem: šīs izmaiņas tiks zaudētas.
 317=Rediģēt šeit
 318=Cita programma ir mainījusi šo failu: tas netika saglabāts. Nokopējiet savas izmaiņas, aizveriet šo redaktoru un atveriet to vēlreiz.
 319=Vai saglabāt izmaiņas failā %s?
@@ -341,3 +339,16 @@
 347=Meklēt atjauninājumus startējot
 348=Meklēt tagad
 349=Atjauninājumi
+350=Aizstāšanas vēsture
+351=Nav rezerves kopiju. Atsaukt (Ctrl+Z) var arī pēc programmas aizvēršanas.
+352=Cik aizstāšanu var atsaukt arī pēc programmas aizvēršanas: sākotnējie faili tiek saglabāti, līdz %s MB. 0 = tikai līdz programmas aizvēršanai.
+353=Vai atjaunot šīs aizstāšanas mainītos failus (%s)?
+354=%s no šiem failiem pēc aizstāšanas ir mainīti vai dzēsti: tos atjaunojot, šīs izmaiņas zudīs.
+355=Atjaunot visus
+356=Tikai nemainītos failus
+357=Dzēst visu
+358=Atjaunot…
+359=Faili: %s
+360=Šeit tiek glabāti pēdējo aizstāšanu mainīto failu oriģināli: tos var atjaunot arī pēc programmas aizvēršanas.
+361=mainīts vēlāk
+362=Faili paliek tādi, kādi ir, bet atsaukt vairs nevarēs.

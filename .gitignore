@@ -2,6 +2,7 @@
 settings.dat
 settings.dat.tmp
 backups/
+replace_history/
 # chiavi private della firma digitale (installer/cert/Gualino.cer e' pubblico e resta)
 *.pfx
 *.p12

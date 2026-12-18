@@ -112,7 +112,6 @@
 113=Tewali fayiro erondeddwa.
 114=mu fayiro ezirondeddwa (%s)
 115=Ggyawo
-116=Zzaawo fayiro ezakyusibwa okuwanyisa okwasembayo (%s)?
 117=Fayiro %s zizziddwawo, ensobi:\n%s
 118=Fayiro %s zizziddwawo
 119=Fulumya ebivuddemu
@@ -307,7 +306,6 @@
 313=Ebivudde mu kunoonya
 314=Ebikwatagana %s ebisooka byokka bye biragiddwa.
 315=Biterekeddwa: %s
-316=Oluvannyuma wakyusizza fayiro %s ku zino: enkyukakyuka ezo zijja kubula.
 317=Kyusiza wano
 318=Puloguraamu endala ekyusizza fayiro eno: teterekeddwa. Koppa enkyukakyuka zo, ggalawo ekisunsuzi kino okiggulewo nate.
 319=Tereka enkyukakyuka mu %s?
@@ -341,3 +339,16 @@
 347=Kebera ebipya ng’otandika
 348=Kebera kati
 349=Ebipya
+350=Ebyafaayo by'okukyusa
+351=Tewali kkopi za kwerinda. Okuzzaawo (Ctrl+Z) kukola ne bw'oba oggaddewo puloguramu.
+352=Omuwendo gw'okukyusa okuyinza okuzzibwawo ne bw'oba oggaddewo puloguramu: fayiro ezaasooka zikuumibwa, okutuuka ku %s MB. 0 = okutuusa lw'oggalawo puloguramu.
+353=Okuzzaawo fayiro ezaakyusibwa okukyusa kuno (%s)?
+354=%s ku fayiro zino zaakyusibwa oba zaasangulibwa oluvannyuma lw'okukyusa: okuzizzaawo kufiiriza enkyukakyuka ezo.
+355=Zzaawo zonna
+356=Fayiro ezitakyusiddwa zokka
+357=Sangula byonna
+358=Zzaawo…
+359=Fayiro %s
+360=Fayiro ezaasooka, ezaakyusibwa okukyusa okwasembyeyo, zikuumibwa wano: osobola okuzizzaawo ne bw'oba oggaddewo puloguramu.
+361=yakyusibwa oluvannyuma
+362=Fayiro zisigala nga bwe ziri, naye tojja kusobola kuzzaawo nate.

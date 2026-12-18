@@ -226,7 +226,8 @@ Bestanden worden opgeslagen in hun oorspronkelijke codering en met hun oorspronk
 ## 8. Ongedaan maken en reservekopieën
 
 - **Ongedaan maken** (Ctrl+Z, of *Zoeken → Laatste vervanging ongedaan maken*) herstelt de bestanden die bij de laatste
-  vervanging zijn gewijzigd. Dat werkt tot je het programma sluit.
+  vervanging zijn gewijzigd.
+- **Vervangingsgeschiedenis** (Ctrl+Shift+Z): Hier worden de originelen bewaard van de bestanden die bij de laatste vervangingen zijn gewijzigd: ze zijn ook na het sluiten van het programma te herstellen. Als bestanden daarna zijn gewijzigd, waarschuwt het programma en kun je ze laten zoals ze zijn. Hoeveel vervangingen worden bewaard, stel je in bij *Extra → Instellingen → Algemeen → Vervangingsgeschiedenis*.
 - **Reservekopieën**: kies in *Extra → Instellingen → Algemeen → Back-upmap* een map. Elk bestand
   wordt daar, met zijn mappenstructuur, naartoe gekopieerd voordat het wordt gewijzigd. Deze kopieën blijven bestaan
   nadat het programma is gesloten.
@@ -327,7 +328,7 @@ Het rapport bevat altijd alle overeenkomsten, ook die voorbij de 300 regels per 
 
 *Extra → Instellingen* (**Ctrl+,**). Elke wijziging geldt meteen.
 
-- **Algemeen**: *Externe editor*, *Back-upmap*, *Thema*, *Taal*, *Zoekcache*,
+- **Algemeen**: *Externe editor*, *Back-upmap*, *Vervangingsgeschiedenis*, *Thema*, *Taal*, *Zoekcache*,
   *Zoekprocessen*, *Verkenner-menu*, *Updates*.
 - **Codering**: bestanden worden eerst als UTF-8 gelezen; lukt dat niet, dan wordt de codering automatisch
   herkend, of probeert het programma de voorkeurscoderingen op volgorde. Wijzig ze alleen als sommige bestanden
@@ -380,6 +381,7 @@ worden gemaakt, dus gebruik `--backup`. Afsluitcodes: 0 gevonden, 1 niets gevond
 | Ctrl+Shift+F | Resultaten filteren |
 | Ctrl+Shift+R | Alles vervangen |
 | Ctrl+Z | Laatste vervanging ongedaan maken |
+| Ctrl+Shift+Z | Vervangingsgeschiedenis |
 | Ctrl+M | Meervoudig vervangen |
 | Ctrl+S / Ctrl+O | Deze zoekopdracht opslaan / Opgeslagen zoekopdrachten |
 | Ctrl+E | Resultaten exporteren |
@@ -411,8 +413,7 @@ letterlijk te zoeken, zet je er `\` voor (`\.` vindt een punt) of zet je *Regex*
 **De eerste zoekopdracht is traag.** Meestal controleert de virusscanner elk bestand bij het openen. Latere
 zoekopdrachten in dezelfde map zijn veel sneller dankzij de zoekcache.
 
-**Ik heb per ongeluk iets vervangen.** Druk op **Ctrl+Z** voordat je het programma sluit, of haal de bestanden uit
-de reservemap.
+**Ik heb per ongeluk iets vervangen.** Druk op **Ctrl+Z** (*Vervangingsgeschiedenis*: Ctrl+Shift+Z), of haal de bestanden uit de reservemap.
 
 **Er is een nieuwe versie uit, maar het programma meldt het niet.** Controleer of
 *Bij het starten controleren op updates* aan staat (*Extra → Instellingen → Algemeen → Updates*), of gebruik

@@ -222,7 +222,8 @@ Files are saved in their original encoding and with their original line endings 
 ## 8. Undo and backup copies
 
 - **Undo** (Ctrl+Z, or *Search → Undo last replace*) restores the files changed by the last
-  replacement. It works until you close the program.
+  replacement.
+- **Replacement history** (Ctrl+Shift+Z): The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program. If some files were changed afterwards, the program warns you and you can leave them as they are. The number of replacements to keep is set in *Tools → Settings → General → Replacement history*.
 - **Backup copies**: in *Tools → Settings → General → Backup folder* choose a folder. Every
   file is copied there, with its folder structure, before being modified. These copies stay after the program
   is closed.
@@ -324,7 +325,7 @@ The report always contains every match, even those beyond the 300 lines per file
 
 *Tools → Settings* (**Ctrl+,**). Every change is applied at once.
 
-- **General**: *External editor*, *Backup folder*, *Theme*, *Language*, *Search cache*,
+- **General**: *External editor*, *Backup folder*, *Replacement history*, *Theme*, *Language*, *Search cache*,
   *Search processes*, *Explorer menu*, *Updates*.
 - **Encoding**: files are read as UTF-8 first; if that fails the encoding is detected automatically, or the
   program tries the preferred encodings in order. Change them only if some files show wrong characters.
@@ -375,6 +376,7 @@ window, so use `--backup`. Exit codes: 0 found, 1 nothing found, 2 errors.
 | Ctrl+Shift+F | Filter results |
 | Ctrl+Shift+R | Replace all |
 | Ctrl+Z | Undo last replace |
+| Ctrl+Shift+Z | Replacement history |
 | Ctrl+M | Multiple replace |
 | Ctrl+S / Ctrl+O | Save this search / Saved searches |
 | Ctrl+E | Export results |
@@ -405,8 +407,7 @@ look for them literally, put `\` in front (`\.` finds a dot) or turn *Regex* off
 **The first search is slow.** Usually the antivirus scans every file as it is opened. Later searches in the same
 folder are much faster, thanks to the search cache.
 
-**I replaced something by mistake.** Press **Ctrl+Z** before closing the program, or take the files from the
-backup folder.
+**I replaced something by mistake.** Press **Ctrl+Z** (*Replacement history*: Ctrl+Shift+Z), or take the files from the backup folder.
 
 **A new version is out but the program does not say so.** Check that *Check for updates at startup* is on
 (*Tools → Settings → General → Updates*), or use *Help → Check for updates*. The check

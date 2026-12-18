@@ -227,7 +227,8 @@ gespeichert.
 ## 8. Rückgängig machen und Sicherungskopien
 
 - **Rückgängig** (Strg+Z oder *{{&Search}} → {{&Undo last replace}}*) stellt die Dateien wieder her, die beim
-  letzten Ersetzen geändert wurden. Das geht, bis du das Programm schließt.
+  letzten Ersetzen geändert wurden.
+- **{{Replacement history}}** (Strg+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Wurden einige Dateien danach geändert, warnt das Programm und du kannst sie unverändert lassen. Wie viele Ersetzungen aufbewahrt werden, steht in *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Sicherungskopien**: unter *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* einen Ordner wählen.
   Jede Datei wird dorthin kopiert, mit ihrer Ordnerstruktur, bevor sie geändert wird. Diese Kopien bleiben auch
   nach dem Schließen des Programms erhalten.
@@ -331,7 +332,7 @@ Der Bericht enthält immer alle Treffer, auch die über die 300 Zeilen pro Datei
 
 *{{&Tools}} → {{Settings…}}* (**Strg+,**). Jede Änderung gilt sofort.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: Dateien werden zuerst als UTF-8 gelesen; klappt das nicht, wird die Kodierung automatisch
   erkannt, oder das Programm probiert die bevorzugten Kodierungen der Reihe nach. Ändere sie nur, wenn manche
@@ -386,6 +387,7 @@ machen, also `--backup` verwenden. Rückgabewerte: 0 gefunden, 1 nichts gefunden
 | Strg+Umschalt+F | {{Filter results}} |
 | Strg+Umschalt+R | {{Replace &all}} |
 | Strg+Z | {{&Undo last replace}} |
+| Strg+Shift+Z | {{Replacement history}} |
 | Strg+M | {{Multiple replace}} |
 | Strg+S / Strg+O | {{Save this search…}} / {{Saved searches}} |
 | Strg+E | {{Export results…}} |
@@ -417,8 +419,7 @@ wörtlich zu suchen, setze `\` davor (`\.` findet einen Punkt) oder schalte *{{R
 **Die erste Suche ist langsam.** Meist prüft der Virenscanner jede Datei beim Öffnen. Spätere Suchen im selben
 Ordner sind dank des Suchcaches viel schneller.
 
-**Ich habe versehentlich etwas ersetzt.** Drücke **Strg+Z**, bevor du das Programm schließt, oder hole die Dateien
-aus dem Sicherungsordner.
+**Ich habe versehentlich etwas ersetzt.** Drücke **Strg+Z** (*{{Replacement history}}*: Strg+Shift+Z) oder hole die Dateien aus dem Sicherungsordner.
 
 **Eine neue Version ist erschienen, aber das Programm meldet sie nicht.** Prüfen Sie, ob
 *{{Check for updates at startup}}* eingeschaltet ist (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), oder

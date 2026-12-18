@@ -198,7 +198,8 @@ Thèid faidhlichean a shàbhaladh leis a' chòdachadh thùsail aca agus le crìo
 
 ## 8. Neo-dhèanamh is lethbhreacan-glèidhidh
 
-- **Neo-dhèan** (Ctrl+Z, no *{{&Search}} → {{&Undo last replace}}*): aisigidh e na faidhlichean a dh'atharraich an cur an àite mu dheireadh. Obraichidh e gus an dùin thu am prògram.
+- **Neo-dhèan** (Ctrl+Z, no *{{&Search}} → {{&Undo last replace}}*): aisigidh e na faidhlichean a dh'atharraich an cur an àite mu dheireadh.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Ma chaidh cuid dhe na faidhlichean atharrachadh às dèidh sin, bheir am prògram rabhadh dhut agus faodaidh tu am fàgail mar a tha iad. Taghar an àireamh a thèid a ghleidheadh ann an *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Lethbhreacan-glèidhidh**: ann an *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}*, tagh pasgan. Thèid gach faidhle a lethbhreacadh an sin, le structar nam pasgan aige, mus tèid atharrachadh. Mairidh na lethbhreacan seo às dèidh dhut am prògram a dhùnadh.
 
 Airson obair chudromach, suidhich pasgan glèidhidh no cleachd siostam smachd thionndaidhean mar Git.
@@ -284,7 +285,7 @@ Bidh a h-uile co-fhreagairt san aithisg an-còmhnaidh, fiù 's an fheadhainn sea
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Bidh gach atharrachadh an sàs sa bhad.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: thèid faidhlichean a leughadh mar UTF-8 an toiseach; mura h-obraich sin, thèid an còdachadh aithneachadh gu fèin-obrachail, no feuchaidh am prògram na còdachaidhean as fheàrr leat fear às dèidh fir. Na atharraich iad ach ma tha caractaran ceàrr ann am faidhlichean àraidh.
 - **{{History}}**: liostaichean nan luachan roimhe anns gach raon.
 
@@ -329,6 +330,7 @@ Cleachdaidh `rdr` an aon einnsean ris an uinneag, airson sgriobtaichean is obrai
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -355,7 +357,7 @@ Cleachdaidh `rdr` an aon einnsean ris an uinneag, airson sgriobtaichean is obrai
 
 **Tha a' chiad lorg slaodach.** Mar as trice, bidh am bathar-bog an aghaidh bhìorasan a' sgrùdadh gach faidhle nuair a thèid fhosgladh. Bidh luirg eile san aon phasgan fada nas luaithe air sgàth tasgadan an luirg.
 
-**Chuir mi rudeigin an àite le mearachd.** Brùth **Ctrl+Z** mus dùin thu am prògram, no faigh na faidhlichean air ais on phasgan ghlèidhidh.
+**Chuir mi rudeigin an àite le mearachd.** Brùth **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), no faigh na faidhlichean air ais on phasgan ghlèidhidh.
 
 **Tha tionndadh ùr a-muigh ach chan eil am prògram ag innse sin.** Dèan cinnteach gu bheil
 *{{Check for updates at startup}}* air (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), no cleachd

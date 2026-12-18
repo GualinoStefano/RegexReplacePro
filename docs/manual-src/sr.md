@@ -220,8 +220,8 @@ SmartScreen, кликните *Више информација → Ипак по
 
 ## 8. Поништавање и резервне копије
 
-- **Поништи** (Ctrl+Z, или *{{&Search}} → {{&Undo last replace}}*) враћа датотеке измењене последњом заменом. Ради
-  док не затворите програм.
+- **Поништи** (Ctrl+Z, или *{{&Search}} → {{&Undo last replace}}*) враћа датотеке измењене последњом заменом.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Ако су неке датотеке накнадно измењене, програм вас упозорава и можете их оставити какве јесу. Број замена које се чувају бира се у *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Резервне копије**: у *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* изаберите фасциклу. Свака
   датотека се тамо копира, са структуром фасцикли, пре него што се измени. Те копије остају и после затварања
   програма.
@@ -323,7 +323,7 @@ URL адресе, датуме, бројеве и друго.
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Свака измена важи одмах.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: датотеке се прво читају као UTF-8; ако то не успе, кодирање се препознаје аутоматски, или програм
   редом пробава жељена кодирања. Мењајте их само ако неке датотеке приказују погрешне знакове.
@@ -374,6 +374,7 @@ URL адресе, датуме, бројеве и друго.
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -404,8 +405,7 @@ URL адресе, датуме, бројеве и друго.
 **Прва претрага је спора.** Обично антивирус проверава сваку датотеку при отварању. Касније претраге у истој
 фасцикли су много брже захваљујући кешу претраге.
 
-**Грешком сам нешто заменио.** Притисните **Ctrl+Z** пре затварања програма или узмите датотеке из фасцикле за
-резервне копије.
+**Грешком сам нешто заменио.** Притисните **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) или узмите датотеке из фасцикле за резервне копије.
 
 **Изашла је нова верзија, али програм то не јавља.** Проверите да ли је укључено *{{Check for updates at startup}}*
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*) или употребите *{{&Help}} → {{Check for updates…}}*. За

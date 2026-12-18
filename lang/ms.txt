@@ -112,7 +112,6 @@
 113=Tiada fail ditanda.
 114=dalam fail yang ditanda (%s)
 115=Buat asal
-116=Pulihkan fail yang diubah oleh gantian terakhir (%s)?
 117=%s fail dipulihkan, ralat:\n%s
 118=%s fail dipulihkan
 119=Eksport hasil
@@ -307,7 +306,6 @@
 313=Hasil carian
 314=Hanya %s padanan pertama disenaraikan.
 315=Disimpan: %s
-316=Anda telah menyunting %s daripada fail ini selepas itu: perubahan tersebut akan hilang.
 317=Sunting di sini
 318=Program lain telah mengubah fail ini: ia tidak disimpan. Salin perubahan anda, tutup penyunting ini dan buka semula.
 319=Simpan perubahan pada %s?
@@ -341,3 +339,16 @@
 347=Semak kemas kini semasa permulaan
 348=Semak sekarang
 349=Kemas kini
+350=Sejarah penggantian
+351=Tiada salinan sandaran. Buat asal (Ctrl+Z) berfungsi walaupun selepas program ditutup.
+352=Bilangan penggantian yang boleh dibuat asal walaupun selepas program ditutup: fail asal disimpan, sehingga %s MB. 0 = hanya sehingga program ditutup.
+353=Pulihkan fail yang diubah oleh penggantian ini (%s)?
+354=%s daripada fail ini telah diubah atau dipadam selepas penggantian: memulihkannya akan menghilangkan perubahan itu.
+355=Pulihkan semua
+356=Hanya fail yang tidak berubah
+357=Padam semua
+358=Pulihkan…
+359=%s fail
+360=Fail asal yang diubah oleh penggantian terakhir disimpan di sini: anda boleh memulihkannya walaupun selepas program ditutup.
+361=diubah kemudian
+362=Fail kekal seperti sedia ada, tetapi tidak boleh dibuat asal lagi.

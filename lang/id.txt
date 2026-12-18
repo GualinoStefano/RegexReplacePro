@@ -112,7 +112,6 @@
 113=Tidak ada file yang dicentang.
 114=di file yang dicentang (%s)
 115=Urungkan
-116=Pulihkan file yang diubah oleh penggantian terakhir (%s)?
 117=%s file dipulihkan, kesalahan:\n%s
 118=%s file dipulihkan
 119=Ekspor hasil
@@ -307,7 +306,6 @@
 313=Hasil pencarian
 314=Hanya %s kecocokan pertama yang dicantumkan.
 315=Disimpan: %s
-316=Anda mengedit %s dari file ini setelahnya: perubahan itu akan hilang.
 317=Edit di sini
 318=Program lain telah mengubah file ini: file tidak disimpan. Salin perubahan Anda, tutup editor ini, lalu buka lagi.
 319=Simpan perubahan pada %s?
@@ -341,3 +339,16 @@
 347=Periksa pembaruan saat mulai
 348=Periksa sekarang
 349=Pembaruan
+350=Riwayat penggantian
+351=Tidak ada salinan cadangan. Urungkan (Ctrl+Z) tetap berfungsi setelah program ditutup.
+352=Jumlah penggantian yang dapat diurungkan bahkan setelah program ditutup: berkas asli disimpan, hingga %s MB. 0 = hanya sampai program ditutup.
+353=Pulihkan berkas yang diubah oleh penggantian ini (%s)?
+354=%s dari berkas ini diubah atau dihapus setelah penggantian: memulihkannya akan menghilangkan perubahan tersebut.
+355=Pulihkan semua
+356=Hanya berkas yang tidak berubah
+357=Hapus semua
+358=Pulihkan…
+359=%s berkas
+360=Berkas asli yang diubah oleh penggantian terakhir disimpan di sini: Anda dapat memulihkannya bahkan setelah program ditutup.
+361=diubah setelahnya
+362=Berkas tetap seperti adanya, tetapi tidak dapat diurungkan lagi.

@@ -218,7 +218,8 @@ Tệp được lưu với bảng mã gốc và kiểu xuống dòng gốc (Windo
 ## 8. Hoàn tác và sao lưu
 
 - **Hoàn tác** (Ctrl+Z, hoặc *{{&Search}} → {{&Undo last replace}}*) khôi phục các tệp bị thay đổi bởi lần thay thế
-  gần nhất. Có tác dụng cho đến khi bạn đóng chương trình.
+  gần nhất.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Nếu một số tệp đã bị sửa sau đó, chương trình sẽ cảnh báo và bạn có thể để nguyên chúng. Số lần thay thế được giữ lại chọn trong *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Sao lưu**: trong *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* chọn một thư mục. Mỗi tệp được
   sao chép vào đó, kèm cấu trúc thư mục, trước khi bị sửa đổi. Các bản sao này vẫn còn sau khi đóng chương trình.
 
@@ -318,7 +319,7 @@ Báo cáo luôn chứa mọi kết quả khớp, kể cả những kết quả v
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Mỗi thay đổi có hiệu lực ngay lập tức.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: tệp được đọc trước tiên dưới dạng UTF-8; nếu thất bại, bảng mã được tự động nhận diện, hoặc
   chương trình thử lần lượt các bảng mã ưu tiên. Chỉ thay đổi khi một số tệp hiển thị ký tự sai.
@@ -370,6 +371,7 @@ vậy hãy dùng `--backup`. Mã thoát: 0 có kết quả, 1 không tìm thấy
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -400,7 +402,7 @@ chúng theo nghĩa đen, đặt `\` phía trước (`\.` tìm dấu chấm) ho�
 **Lần tìm đầu tiên chậm.** Thường là do phần mềm diệt virus kiểm tra từng tệp khi mở. Các lần tìm sau trong cùng thư
 mục nhanh hơn nhiều nhờ bộ nhớ đệm tìm kiếm.
 
-**Tôi lỡ thay thế nhầm.** Nhấn **Ctrl+Z** trước khi đóng chương trình, hoặc lấy lại tệp từ thư mục sao lưu.
+**Tôi lỡ thay thế nhầm.** Nhấn **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), hoặc lấy lại tệp từ thư mục sao lưu.
 
 **Đã có phiên bản mới nhưng chương trình không báo.** Hãy kiểm tra *{{Check for updates at startup}}* đang bật
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), hoặc dùng *{{&Help}} → {{Check for updates…}}*. Việc kiểm

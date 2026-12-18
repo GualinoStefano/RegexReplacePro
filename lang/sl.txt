@@ -112,7 +112,6 @@
 113=Nobena datoteka ni označena.
 114=v označenih datotekah (%s)
 115=Razveljavi
-116=Obnovim datoteke, spremenjene z zadnjo zamenjavo (%s)?
 117=Obnovljenih datotek: %s, napake:\n%s
 118=Obnovljenih datotek: %s
 119=Izvozi rezultate
@@ -307,7 +306,6 @@
 313=Rezultati iskanja
 314=Navedenih je le prvih %s zadetkov.
 315=Shranjeno: %s
-316=Število teh datotek, ki ste jih pozneje uredili: %s. Te spremembe bodo izgubljene.
 317=Uredi tukaj
 318=Drug program je spremenil to datoteko: ni bila shranjena. Kopirajte svoje spremembe, zaprite ta urejevalnik in ga znova odprite.
 319=Želite shraniti spremembe v datoteki %s?
@@ -341,3 +339,16 @@
 347=Ob zagonu preveri posodobitve
 348=Preveri zdaj
 349=Posodobitve
+350=Zgodovina zamenjav
+351=Ni varnostnih kopij. Razveljavi (Ctrl+Z) deluje tudi po zaprtju programa.
+352=Število zamenjav, ki jih je mogoče razveljaviti tudi po zaprtju programa: izvirne datoteke se hranijo, največ %s MB. 0 = samo do zaprtja programa.
+353=Želite obnoviti datoteke, ki jih je spremenila ta zamenjava (%s)?
+354=Datoteke, spremenjene ali izbrisane po zamenjavi: %s. Z obnovitvijo se te spremembe izgubijo.
+355=Obnovi vse
+356=Samo nespremenjene datoteke
+357=Izbriši vse
+358=Obnovi…
+359=Datoteke: %s
+360=Tu se hranijo izvirniki datotek, ki so jih spremenile zadnje zamenjave: obnoviti jih je mogoče tudi po zaprtju programa.
+361=pozneje spremenjeno
+362=Datoteke ostanejo, kakršne so, vendar razveljavitev ne bo več mogoča.

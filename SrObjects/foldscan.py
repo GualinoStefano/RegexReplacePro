@@ -15,7 +15,7 @@ SLICE = 0.03            # secondi di scansione per messaggio: poi il processo to
 
 
 class FolderScan:
-    """opts: mask, exclude, zipfiles, office, pdf, subfolders, limits, backup_dir (assoluta, o '')"""
+    """opts: mask, exclude, zipfiles, office, pdf, subfolders, limits, skip_dirs (assolute, normcase)"""
 
     def __init__(self, opts):
         self.mask_match = globals.compileMask(opts['mask']).match
@@ -26,7 +26,7 @@ class FolderScan:
         self.subfolders = opts['subfolders']
         self.limits = opts['limits']
         self.filtered = any(v is not None for v in self.limits)
-        self.backup_dir = opts['backup_dir']
+        self.skip_dirs = opts['skip_dirs']
 
     def _special(self, name):
         """Fuori dalla maschera ma da cercare lo stesso: documenti e archivi."""
@@ -48,8 +48,8 @@ class FolderScan:
         """-> ([(percorso, (mtime_ns, dimensione) o None)], [(sottocartella, regole)], file visti)
         rules: regole .gitignore in vigore (None = non usarle)."""
         files, subdirs, seen = [], [], 0
-        if self.backup_dir and os.path.normcase(os.path.abspath(folder)) == self.backup_dir:
-            return files, subdirs, seen      # la dir di backup non deve essere ispezionata
+        if os.path.normcase(os.path.abspath(folder)) in self.skip_dirs:
+            return files, subdirs, seen      # copie di backup e cronologia delle sostituzioni
         mask_match, excluded = self.mask_match, self.excluded
         special = self._special if (self.office or self.pdf or self.zipfiles) else None
         try:

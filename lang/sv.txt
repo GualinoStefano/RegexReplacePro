@@ -112,7 +112,6 @@
 113=Ingen fil är markerad.
 114=i de markerade filerna (%s)
 115=Ångra
-116=Återställa filerna som ändrades av senaste ersättningen (%s)?
 117=%s filer återställda, fel:\n%s
 118=%s filer återställda
 119=Exportera resultat
@@ -307,7 +306,6 @@
 313=Sökresultat
 314=Endast de första %s träffarna visas.
 315=Sparad: %s
-316=Du redigerade %s av de här filerna efteråt: de ändringarna går förlorade.
 317=Redigera här
 318=Ett annat program har ändrat filen: den sparades inte. Kopiera dina ändringar, stäng redigeraren och öppna den igen.
 319=Spara ändringarna i %s?
@@ -341,3 +339,16 @@
 347=Sök efter uppdateringar vid start
 348=Sök nu
 349=Uppdateringar
+350=Ersättningshistorik
+351=Inga säkerhetskopior. Ångra (Ctrl+Z) fungerar även efter att programmet har stängts.
+352=Antal ersättningar som kan ångras även efter att programmet har stängts: originalfilerna sparas, upp till %s MB. 0 = bara tills programmet stängs.
+353=Återställa filerna som ändrades av den här ersättningen (%s)?
+354=%s av dessa filer har ändrats eller tagits bort efter ersättningen: om de återställs går de ändringarna förlorade.
+355=Återställ alla
+356=Bara de oförändrade filerna
+357=Ta bort alla
+358=Återställ…
+359=%s filer
+360=Här sparas originalen till filerna som ändrades av de senaste ersättningarna: de kan återställas även efter att programmet har stängts.
+361=ändrad efteråt
+362=Filerna förblir som de är, men det går inte längre att ångra.

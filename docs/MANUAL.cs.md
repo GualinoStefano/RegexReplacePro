@@ -221,8 +221,8 @@ Soubory se ukládají v původním kódování a s původními konci řádků (W
 
 ## 8. Vrácení zpět a záložní kopie
 
-- **Zpět** (Ctrl+Z nebo *Hledat → Vrátit poslední nahrazení*) obnoví soubory změněné posledním nahrazením. Funguje,
-  dokud program nezavřete.
+- **Zpět** (Ctrl+Z nebo *Hledat → Vrátit poslední nahrazení*) obnoví soubory změněné posledním nahrazením.
+- **Historie nahrazení** (Ctrl+Shift+Z): Zde se uchovávají originály souborů změněných posledními nahrazeními: lze je obnovit i po zavření programu. Pokud byly některé soubory později změněny, program vás upozorní a můžete je nechat, jak jsou. Počet uchovávaných nahrazení se nastavuje v *Nástroje → Nastavení → Obecné → Historie nahrazení*.
 - **Záložní kopie**: v *Nástroje → Nastavení → Obecné → Složka záloh* zvolte složku. Každý soubor se
   tam před změnou zkopíruje i se strukturou složek. Tyto kopie zůstanou i po zavření programu.
 
@@ -322,7 +322,7 @@ Sestava vždy obsahuje všechny shody, i ty nad 300 řádků na soubor zobrazen�
 
 *Nástroje → Nastavení* (**Ctrl+,**). Každá změna platí okamžitě.
 
-- **Obecné**: *Externí editor*, *Složka záloh*, *Motiv*, *Jazyk*, *Mezipaměť hledání*,
+- **Obecné**: *Externí editor*, *Složka záloh*, *Historie nahrazení*, *Motiv*, *Jazyk*, *Mezipaměť hledání*,
   *Procesy hledání*, *Nabídka Průzkumníka*, *Aktualizace*.
 - **Kódování**: soubory se nejprve čtou jako UTF-8; pokud to selže, kódování se rozpozná automaticky, nebo
   program postupně zkouší upřednostňovaná kódování. Měňte je jen tehdy, když některé soubory ukazují špatné znaky.
@@ -373,6 +373,7 @@ Návratové kódy: 0 nalezeno, 1 nic nenalezeno, 2 chyby.
 | Ctrl+Shift+F | Filtrovat výsledky |
 | Ctrl+Shift+R | Nahradit vše |
 | Ctrl+Z | Vrátit poslední nahrazení |
+| Ctrl+Shift+Z | Historie nahrazení |
 | Ctrl+M | Hromadné nahrazení |
 | Ctrl+S / Ctrl+O | Uložit toto hledání / Uložená hledání |
 | Ctrl+E | Exportovat výsledky |
@@ -403,7 +404,7 @@ hledat doslova, dejte před ně `\` (`\.` najde tečku) nebo vypněte *Regex*.
 **První hledání je pomalé.** Obvykle antivirus kontroluje každý soubor při otevření. Další hledání ve stejné složce
 jsou díky mezipaměti hledání mnohem rychlejší.
 
-**Omylem jsem něco nahradil.** Stiskněte **Ctrl+Z** před zavřením programu, nebo vezměte soubory ze složky záloh.
+**Omylem jsem něco nahradil.** Stiskněte **Ctrl+Z** (*Historie nahrazení*: Ctrl+Shift+Z), nebo vezměte soubory ze složky záloh.
 
 **Vyšla nová verze, ale program to neoznámil.** Zkontrolujte, zda je zapnuto *Kontrolovat aktualizace při spuštění*
 (*Nástroje → Nastavení → Obecné → Aktualizace*), nebo použijte *Nápověda → Zkontrolovat aktualizace*.

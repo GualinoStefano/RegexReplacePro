@@ -222,7 +222,8 @@ Dosyalar özgün karakter kodlamaları ve özgün satır sonlarıyla (Windows ve
 ## 8. Geri alma ve yedekler
 
 - **Geri al** (Ctrl+Z veya *Ara → Son değiştirmeyi geri al*) son değiştirmenin değiştirdiği dosyaları geri
-  yükler. Programı kapatana kadar çalışır.
+  yükler.
+- **Değiştirme geçmişi** (Ctrl+Shift+Z): Son değiştirmelerde değişen dosyaların özgün halleri burada saklanır: program kapatıldıktan sonra da geri yüklenebilirler. Bazı dosyalar sonradan değiştiyse program uyarır ve onları olduğu gibi bırakabilirsiniz. Saklanacak değiştirme sayısı şuradan seçilir: *Araçlar → Ayarlar → Genel → Değiştirme geçmişi*.
 - **Yedekler**: *Araçlar → Ayarlar → Genel → Yedek klasörü* içinde bir klasör seçin. Her dosya
   değiştirilmeden önce klasör yapısıyla birlikte oraya kopyalanır. Bu kopyalar program kapandıktan sonra da kalır.
 
@@ -324,7 +325,7 @@ Rapor her zaman tüm eşleşmeleri içerir; listede dosya başına gösterilen 3
 
 *Araçlar → Ayarlar* (**Ctrl+,**). Her değişiklik hemen uygulanır.
 
-- **Genel**: *Harici düzenleyici*, *Yedek klasörü*, *Tema*, *Dil*, *Arama önbelleği*,
+- **Genel**: *Harici düzenleyici*, *Yedek klasörü*, *Değiştirme geçmişi*, *Tema*, *Dil*, *Arama önbelleği*,
   *Arama işlemleri*, *Gezgin menüsü*, *Güncellemeler*.
 - **Kodlama**: dosyalar önce UTF-8 olarak okunur; bu başarısız olursa kodlama otomatik algılanır veya program
   tercih edilen kodlamaları sırayla dener. Bunları yalnızca bazı dosyalar yanlış karakterler gösteriyorsa değiştirin.
@@ -376,6 +377,7 @@ bir dosyaya kaydeder; *Araçlar → Ayarları içe aktar* onu diğer bilgisayara
 | Ctrl+Shift+F | Sonuçları süz |
 | Ctrl+Shift+R | Tümünü değiştir |
 | Ctrl+Z | Son değiştirmeyi geri al |
+| Ctrl+Shift+Z | Değiştirme geçmişi |
 | Ctrl+M | Çoklu değiştirme |
 | Ctrl+S / Ctrl+O | Bu aramayı kaydet / Kayıtlı aramalar |
 | Ctrl+E | Sonuçları dışa aktar |
@@ -408,8 +410,7 @@ gibi aramak için önlerine `\` koyun (`\.` bir nokta bulur) veya *Regex* seçen
 **İlk arama yavaş.** Genellikle virüsten koruma programı her dosyayı açılırken denetler. Aynı klasördeki sonraki
 aramalar, arama önbelleği sayesinde çok daha hızlıdır.
 
-**Yanlışlıkla bir şey değiştirdim.** Programı kapatmadan önce **Ctrl+Z** tuşlarına basın veya dosyaları yedek
-klasöründen geri alın.
+**Yanlışlıkla bir şey değiştirdim.** **Ctrl+Z** tuşlarına basın veya dosyaları yedek klasöründen geri alın. (*Değiştirme geçmişi*: Ctrl+Shift+Z)
 
 **Yeni bir sürüm çıktı ama program bunu söylemiyor.** *Başlangıçta güncellemeleri denetle* seçeneğinin açık olduğunu
 denetleyin (*Araçlar → Ayarlar → Genel → Güncellemeler*) veya *Yardım → Güncellemeleri denetle*

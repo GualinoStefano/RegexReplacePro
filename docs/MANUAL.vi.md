@@ -218,7 +218,8 @@ Tệp được lưu với bảng mã gốc và kiểu xuống dòng gốc (Windo
 ## 8. Hoàn tác và sao lưu
 
 - **Hoàn tác** (Ctrl+Z, hoặc *Tìm kiếm → Hoàn tác lần thay thế gần nhất*) khôi phục các tệp bị thay đổi bởi lần thay thế
-  gần nhất. Có tác dụng cho đến khi bạn đóng chương trình.
+  gần nhất.
+- **Lịch sử thay thế** (Ctrl+Shift+Z): Bản gốc của các tệp bị những lần thay thế gần đây thay đổi được giữ ở đây: bạn có thể khôi phục chúng kể cả sau khi đóng chương trình. Nếu một số tệp đã bị sửa sau đó, chương trình sẽ cảnh báo và bạn có thể để nguyên chúng. Số lần thay thế được giữ lại chọn trong *Công cụ → Cài đặt → Chung → Lịch sử thay thế*.
 - **Sao lưu**: trong *Công cụ → Cài đặt → Chung → Thư mục sao lưu* chọn một thư mục. Mỗi tệp được
   sao chép vào đó, kèm cấu trúc thư mục, trước khi bị sửa đổi. Các bản sao này vẫn còn sau khi đóng chương trình.
 
@@ -318,7 +319,7 @@ Báo cáo luôn chứa mọi kết quả khớp, kể cả những kết quả v
 
 *Công cụ → Cài đặt* (**Ctrl+,**). Mỗi thay đổi có hiệu lực ngay lập tức.
 
-- **Chung**: *Trình soạn thảo ngoài*, *Thư mục sao lưu*, *Chủ đề*, *Ngôn ngữ*, *Bộ nhớ đệm tìm kiếm*,
+- **Chung**: *Trình soạn thảo ngoài*, *Thư mục sao lưu*, *Lịch sử thay thế*, *Chủ đề*, *Ngôn ngữ*, *Bộ nhớ đệm tìm kiếm*,
   *Số tiến trình tìm kiếm*, *Menu Explorer*, *Cập nhật*.
 - **Mã hóa ký tự**: tệp được đọc trước tiên dưới dạng UTF-8; nếu thất bại, bảng mã được tự động nhận diện, hoặc
   chương trình thử lần lượt các bảng mã ưu tiên. Chỉ thay đổi khi một số tệp hiển thị ký tự sai.
@@ -370,6 +371,7 @@ vậy hãy dùng `--backup`. Mã thoát: 0 có kết quả, 1 không tìm thấy
 | Ctrl+Shift+F | Lọc kết quả |
 | Ctrl+Shift+R | Thay thế tất cả |
 | Ctrl+Z | Hoàn tác lần thay thế gần nhất |
+| Ctrl+Shift+Z | Lịch sử thay thế |
 | Ctrl+M | Thay nhiều mục |
 | Ctrl+S / Ctrl+O | Lưu tìm kiếm này / Tìm kiếm đã lưu |
 | Ctrl+E | Xuất kết quả |
@@ -400,7 +402,7 @@ chúng theo nghĩa đen, đặt `\` phía trước (`\.` tìm dấu chấm) ho�
 **Lần tìm đầu tiên chậm.** Thường là do phần mềm diệt virus kiểm tra từng tệp khi mở. Các lần tìm sau trong cùng thư
 mục nhanh hơn nhiều nhờ bộ nhớ đệm tìm kiếm.
 
-**Tôi lỡ thay thế nhầm.** Nhấn **Ctrl+Z** trước khi đóng chương trình, hoặc lấy lại tệp từ thư mục sao lưu.
+**Tôi lỡ thay thế nhầm.** Nhấn **Ctrl+Z** (*Lịch sử thay thế*: Ctrl+Shift+Z), hoặc lấy lại tệp từ thư mục sao lưu.
 
 **Đã có phiên bản mới nhưng chương trình không báo.** Hãy kiểm tra *Kiểm tra cập nhật khi khởi động* đang bật
 (*Công cụ → Cài đặt → Chung → Cập nhật*), hoặc dùng *Trợ giúp → Kiểm tra cập nhật*. Việc kiểm

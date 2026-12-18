@@ -223,7 +223,8 @@ A fájlokat az eredeti kódolásukban és az eredeti sorvégekkel menti (Windows
 ## 8. Visszavonás és biztonsági másolatok
 
 - **Visszavonás** (Ctrl+Z vagy *{{&Search}} → {{&Undo last replace}}*): visszaállítja az utolsó csere által módosított
-  fájlokat. Addig működik, amíg be nem zárja a programot.
+  fájlokat.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Ha egyes fájlok később módosultak, a program figyelmeztet, és változatlanul hagyhatja őket. A megőrzött cserék száma itt állítható be: *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Biztonsági másolatok**: a *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* helyen válasszon egy
   mappát. Minden fájl módosítás előtt odakerül, a mappaszerkezettel együtt. Ezek a másolatok a program bezárása után
   is megmaradnak.
@@ -327,7 +328,7 @@ A jelentés mindig minden találatot tartalmaz, a listában fájlonként megjele
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Minden változtatás azonnal érvényes.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: a fájlokat először UTF-8-ként olvassa; ha ez nem sikerül, automatikusan felismeri a kódolást, vagy
   sorban kipróbálja az előnyben részesített kódolásokat. Csak akkor módosítsa ezeket, ha egyes fájlok hibás
@@ -381,6 +382,7 @@ használja a `--backup` kapcsolót. Kilépési kódok: 0 van találat, 1 nincs t
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -413,8 +415,7 @@ kapcsolja ki a *{{Regex}}* beállítást.
 **Az első keresés lassú.** Általában a víruskereső minden fájlt ellenőriz megnyitáskor. Ugyanabban a mappában a
 későbbi keresések a keresési gyorsítótárnak köszönhetően sokkal gyorsabbak.
 
-**Véletlenül lecseréltem valamit.** Nyomja meg a **Ctrl+Z** billentyűt a program bezárása előtt, vagy vegye vissza a
-fájlokat a biztonsági mappából.
+**Véletlenül lecseréltem valamit.** Nyomja meg a **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) billentyűt, vagy vegye vissza a fájlokat a biztonsági mappából.
 
 **Megjelent egy új verzió, de a program nem szól róla.** Ellenőrizze, hogy a *{{Check for updates at startup}}* be
 van-e kapcsolva (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), vagy használja a

@@ -112,7 +112,6 @@
 113=Nessun file è spuntato.
 114=nei file spuntati (%s)
 115=Annulla
-116=Ripristinare i file modificati dall'ultima sostituzione (%s)?
 117=Ripristinati %s file, errori:\n%s
 118=Ripristinati %s file
 119=Esporta risultati
@@ -307,7 +306,6 @@
 313=Risultati della ricerca
 314=Sono elencate solo le prime %s corrispondenze.
 315=Salvato: %s
-316=Hai modificato %s di questi file dopo la sostituzione: quelle modifiche andranno perse.
 317=Modifica qui
 318=Un altro programma ha cambiato questo file: non è stato salvato. Copia le tue modifiche, chiudi questo editor e riaprilo.
 319=Salvare le modifiche a %s?
@@ -341,3 +339,16 @@
 347=Controlla gli aggiornamenti all'avvio
 348=Controlla ora
 349=Aggiornamenti
+350=Cronologia delle sostituzioni
+351=Nessuna copia di backup. Annulla (Ctrl+Z) funziona anche dopo aver chiuso il programma.
+352=Quante sostituzioni si possono annullare anche dopo aver chiuso il programma: i file originali vengono conservati, fino a %s MB. 0 = solo finché il programma è aperto.
+353=Ripristinare i file modificati da questa sostituzione (%s)?
+354=%s di questi file sono stati modificati o eliminati dopo la sostituzione: ripristinandoli si perdono quelle modifiche.
+355=Ripristina tutti
+356=Solo i file non modificati
+357=Elimina tutto
+358=Ripristina…
+359=%s file
+360=Qui si conservano gli originali dei file modificati dalle ultime sostituzioni: puoi ripristinarli anche dopo aver chiuso il programma.
+361=modificato dopo
+362=I file restano come sono, ma non si potrà più annullare.

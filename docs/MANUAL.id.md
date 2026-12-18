@@ -224,7 +224,8 @@ Berkas disimpan dengan pengodean asli dan akhir baris aslinya (Windows atau Unix
 ## 8. Urungkan dan cadangan
 
 - **Urungkan** (Ctrl+Z, atau *Cari → Urungkan penggantian terakhir*) memulihkan berkas yang diubah oleh penggantian
-  terakhir. Berfungsi sampai Anda menutup program.
+  terakhir.
+- **Riwayat penggantian** (Ctrl+Shift+Z): Berkas asli yang diubah oleh penggantian terakhir disimpan di sini: Anda dapat memulihkannya bahkan setelah program ditutup. Jika beberapa berkas diubah setelahnya, program memberi peringatan dan Anda dapat membiarkannya seperti adanya. Jumlah penggantian yang disimpan dipilih di *Alat → Pengaturan → Umum → Riwayat penggantian*.
 - **Cadangan**: di *Alat → Pengaturan → Umum → Folder cadangan* pilih sebuah folder. Setiap berkas
   disalin ke sana, beserta struktur foldernya, sebelum diubah. Salinan ini tetap ada setelah program ditutup.
 
@@ -326,7 +327,7 @@ Laporan selalu berisi semua kecocokan, termasuk yang melebihi 300 baris per berk
 
 *Alat → Pengaturan* (**Ctrl+,**). Setiap perubahan langsung berlaku.
 
-- **Umum**: *Editor eksternal*, *Folder cadangan*, *Tema*, *Bahasa*, *Cache pencarian*,
+- **Umum**: *Editor eksternal*, *Folder cadangan*, *Riwayat penggantian*, *Tema*, *Bahasa*, *Cache pencarian*,
   *Proses pencarian*, *Menu Explorer*, *Pembaruan*.
 - **Pengodean**: berkas dibaca dulu sebagai UTF-8; jika gagal, pengodean dideteksi otomatis, atau program mencoba
   pengodean pilihan secara berurutan. Ubah hanya jika beberapa berkas menampilkan karakter yang salah.
@@ -379,6 +380,7 @@ gunakan `--backup`. Kode keluar: 0 ditemukan, 1 tidak ditemukan apa pun, 2 kesal
 | Ctrl+Shift+F | Saring hasil |
 | Ctrl+Shift+R | Ganti semua |
 | Ctrl+Z | Urungkan penggantian terakhir |
+| Ctrl+Shift+Z | Riwayat penggantian |
 | Ctrl+M | Penggantian ganda |
 | Ctrl+S / Ctrl+O | Simpan pencarian ini / Pencarian tersimpan |
 | Ctrl+E | Ekspor hasil |
@@ -409,8 +411,7 @@ mencarinya apa adanya, beri `\` di depannya (`\.` menemukan titik) atau matikan 
 **Pencarian pertama lambat.** Biasanya antivirus memeriksa setiap berkas saat dibuka. Pencarian berikutnya di folder
 yang sama jauh lebih cepat berkat cache pencarian.
 
-**Saya tidak sengaja mengganti sesuatu.** Tekan **Ctrl+Z** sebelum menutup program, atau ambil berkas dari folder
-cadangan.
+**Saya tidak sengaja mengganti sesuatu.** Tekan **Ctrl+Z** (*Riwayat penggantian*: Ctrl+Shift+Z), atau ambil berkas dari folder cadangan.
 
 **Versi baru sudah keluar tetapi program tidak memberi tahu.** Pastikan *Periksa pembaruan saat mulai* menyala
 (*Alat → Pengaturan → Umum → Pembaruan*), atau gunakan *Bantuan → Periksa pembaruan*.

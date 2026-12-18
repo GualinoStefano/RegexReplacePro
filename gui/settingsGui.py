@@ -15,6 +15,7 @@ import theme
 import i18n
 from i18n import tr, LANGUAGES, language_name
 from modules.settings import HISTORY_LISTS, HISTORY_SIZE
+from SrObjects import replacelog
 from SrWidgets.picker import SearchCombo
 
 encodings = [
@@ -42,7 +43,14 @@ class SettingsGui(QtWidgets.QDialog):
 
         lay = QtWidgets.QVBoxLayout(self)
         self.tabs = QtWidgets.QTabWidget()
-        self.tabs.addTab(self._general_tab(), tr('General'))
+        general = self._general_tab()
+        scroll = QtWidgets.QScrollArea()     # schermi bassi: la scheda scorre e Save resta visibile
+        scroll.setWidgetResizable(True)
+        scroll.setFrameShape(QtWidgets.QFrame.NoFrame)
+        scroll.setWidget(general)
+        scroll.viewport().setAutoFillBackground(False)
+        general.setAutoFillBackground(False)
+        self.tabs.addTab(scroll, tr('General'))
         self.tabs.addTab(self._encoding_tab(), tr('Encoding'))
         self.tabs.addTab(self._history_tab(), tr('History'))
         self.tabs.addTab(self._advanced_tab(), 'settings.dat')
@@ -65,9 +73,28 @@ class SettingsGui(QtWidgets.QDialog):
         lay.addLayout(bottom)
 
         # abbastanza alta per tutte le righe di General, anche con i testi lunghi di alcune lingue
-        self.resize(self.width(), max(self.height(), self.sizeHint().height()))
+        # (la misura vera si conosce solo con stile e larghezza definitivi: vedi showEvent)
+        self._general, self._scroll, self._fitted = general, scroll, False
         self.tabs.setCurrentIndex(TAB_INDEX.get(tab, 0))
         self._tab_changed(self.tabs.currentIndex())
+
+    def showEvent(self, event):
+        super().showEvent(event)
+        if self._fitted:
+            return
+        self._fitted = True
+        for _ in range(2):                   # senza barra di scorrimento la scheda e' piu' larga e piu' bassa
+            self.layout().activate()
+            tab = self.tabs.currentWidget()
+            width = tab.width() if tab is not None else self.width()
+            f = self._general.layout()
+            need = f.totalHeightForWidth(width) if f.hasHeightForWidth() else f.sizeHint().height()
+            chrome = self.height() - (tab.height() if tab is not None else 0)
+            room = self.screen().availableGeometry().height() - 60      # barra del titolo e un po' di margine
+            self.resize(self.width(), min(room, max(560, chrome + need + 2)))
+        area = self.screen().availableGeometry()
+        if self.frameGeometry().bottom() > area.bottom():
+            self.move(self.x(), max(area.top(), area.bottom() - self.frameGeometry().height()))
 
     # ------------------------------------------------------------ dati
     def _load_data(self):
@@ -108,6 +135,18 @@ class SettingsGui(QtWidgets.QDialog):
         self.backupStatus = QtWidgets.QLabel()
         self.backupStatus.setObjectName('muted')
         f.addRow('', self.backupStatus)
+
+        self.undoSpin = QtWidgets.QSpinBox()
+        self.undoSpin.setRange(0, 1000)
+        self.undoSpin.setValue(replacelog.number(self.data, 'undo_keep', 20))
+        self.undoSpin.valueChanged.connect(self._check_backup)
+        f.addRow(tr('Replacement history'), self.undoSpin)
+        uinfo = QtWidgets.QLabel(tr('Number of replacements you can undo even after closing the program: their original '
+                                    'files are kept, up to %s MB. 0 = only until you close the program.')
+                                 % replacelog.number(self.data, 'undo_max_mb', 1024))
+        uinfo.setObjectName('muted')
+        uinfo.setWordWrap(True)
+        f.addRow('', uinfo)
 
         self.themeCombo = SearchCombo()
         self.themeCombo.addChoice(tr('Same as Windows'), 'system')
@@ -216,7 +255,9 @@ class SettingsGui(QtWidgets.QDialog):
     def _check_backup(self, *_):
         txt = self.backupEdit.text().strip()
         if not txt:
-            self.backupStatus.setText(tr('No backup copies. Undo (Ctrl+Z) works until you close the program.'))
+            self.backupStatus.setText(tr('No backup copies. Undo (Ctrl+Z) works even after closing the program.')
+                                      if self.undoSpin.value() else
+                                      tr('No backup copies. Undo (Ctrl+Z) works until you close the program.'))
         elif os.path.isdir(txt):
             self.backupStatus.setText(tr('✓ A copy of each modified file is kept here, with its folder structure.'))
         else:
@@ -493,6 +534,7 @@ class SettingsGui(QtWidgets.QDialog):
         self.data['language'] = self.langCombo.currentData() or i18n.DEFAULT_LANGUAGE
         self.data['cache_mb'] = self.cacheSpin.value()
         self.data['processes'] = self.procSpin.value()
+        self.data['undo_keep'] = self.undoSpin.value()
         self.data['replace_review'] = self.reviewCheck.isChecked()
         self.data['update_check'] = self.updateCheck.isChecked()
         self.data['auto_encoding'] = '1' if self.autoEnc.isChecked() else '0'
@@ -510,6 +552,7 @@ class SettingsGui(QtWidgets.QDialog):
             self.procSpin.setValue(int(self.data.get('processes') or 0))
         except (TypeError, ValueError):
             pass
+        self.undoSpin.setValue(replacelog.number(self.data, 'undo_keep', 20))
         self.reviewCheck.setChecked(self.data.get('replace_review') not in (False, 0, '0', 'false', 'False'))
         self.updateCheck.setChecked(self.data.get('update_check') not in (False, 0, '0', 'false', 'False'))
         self.autoEnc.setChecked(str(self.data.get('auto_encoding')) == '1')

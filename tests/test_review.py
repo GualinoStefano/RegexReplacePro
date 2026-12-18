@@ -27,6 +27,7 @@ S.settings.update({'backup_dir': '', 'processes': 1, 'filter_days': 0, 'filter_m
                    'filter_max_mb': 0, 'filter_gitignore': False, 'replace_review': True})
 
 import sr  # noqa: E402
+from SrObjects import replacelog  # noqa: E402
 from gui import reviewGui  # noqa: E402
 
 OK = True
@@ -97,6 +98,7 @@ def main():
     d = tempfile.mkdtemp(prefix='pysr_review_')
     w = None
     try:
+        replacelog.BASE = os.path.join(d, 'history')
         write_files(d)
         w = sr.MainWindow()
         w.pathInput.setText(d)
@@ -114,7 +116,7 @@ def main():
         got = content(d)
         check('sostituito nei file confermati', got['a.txt'] == 'bar 1\nbar 2\n' and got['c.txt'] == 'bar c\n', got)
         check('file saltato intatto', got['b.txt'] == 'foo b\n', got)
-        check('Ctrl+Z possibile', len(w._undo) == 2, w._undo)
+        check('Ctrl+Z possibile', w._undo is not None and w._undo.count == 2)
 
         print('Tutti i file rimanenti:')
         write_files(d)

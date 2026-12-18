@@ -112,7 +112,6 @@
 113=Chưa đánh dấu tệp nào.
 114=trong các tệp đã đánh dấu (%s)
 115=Hoàn tác
-116=Khôi phục các tệp bị sửa bởi lần thay thế gần nhất (%s)?
 117=Đã khôi phục %s tệp, lỗi:\n%s
 118=Đã khôi phục %s tệp
 119=Xuất kết quả
@@ -307,7 +306,6 @@
 313=Kết quả tìm kiếm
 314=Chỉ liệt kê %s kết quả khớp đầu tiên.
 315=Đã lưu: %s
-316=Sau đó bạn đã sửa %s tệp trong số này: các thay đổi đó sẽ bị mất.
 317=Sửa tại đây
 318=Một chương trình khác đã thay đổi tệp này: tệp chưa được lưu. Hãy sao chép các thay đổi của bạn, đóng trình soạn thảo này rồi mở lại.
 319=Lưu các thay đổi trong %s?
@@ -341,3 +339,16 @@
 347=Kiểm tra cập nhật khi khởi động
 348=Kiểm tra ngay
 349=Cập nhật
+350=Lịch sử thay thế
+351=Không có bản sao lưu. Hoàn tác (Ctrl+Z) vẫn dùng được sau khi đóng chương trình.
+352=Số lần thay thế có thể hoàn tác kể cả sau khi đóng chương trình: các tệp gốc được giữ lại, tối đa %s MB. 0 = chỉ đến khi đóng chương trình.
+353=Khôi phục các tệp bị lần thay thế này thay đổi (%s)?
+354=%s tệp trong số này đã bị sửa hoặc xóa sau lần thay thế: khôi phục sẽ làm mất những thay đổi đó.
+355=Khôi phục tất cả
+356=Chỉ các tệp chưa bị sửa
+357=Xóa tất cả
+358=Khôi phục…
+359=%s tệp
+360=Bản gốc của các tệp bị những lần thay thế gần đây thay đổi được giữ ở đây: bạn có thể khôi phục chúng kể cả sau khi đóng chương trình.
+361=đã sửa sau đó
+362=Các tệp vẫn giữ nguyên, nhưng không thể hoàn tác nữa.

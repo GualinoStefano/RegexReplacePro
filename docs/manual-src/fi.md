@@ -225,7 +225,7 @@ Tiedostot tallennetaan alkuperäisessä merkistökoodauksessa ja alkuperäisin r
 ## 8. Kumoaminen ja varmuuskopiot
 
 - **Kumoa** (Ctrl+Z tai *{{&Search}} → {{&Undo last replace}}*) palauttaa viimeisimmän korvauksen muuttamat tiedostot.
-  Toimii, kunnes suljet ohjelman.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Jos joitakin tiedostoja on muutettu jälkeenpäin, ohjelma varoittaa ja voit jättää ne ennalleen. Säilytettävien korvausten määrä valitaan kohdassa *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Varmuuskopiot**: valitse kansio kohdassa *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}*. Jokainen
   tiedosto kopioidaan sinne kansiorakenteineen ennen muuttamista. Kopiot säilyvät ohjelman sulkemisen jälkeenkin.
 
@@ -326,7 +326,7 @@ Raportti sisältää aina kaikki osumat, myös luettelossa näytettävien 300 ri
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Jokainen muutos tulee voimaan heti.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: tiedostot luetaan ensin UTF-8:na; jos se ei onnistu, merkistökoodaus tunnistetaan automaattisesti,
   tai ohjelma kokeilee ensisijaisia koodauksia järjestyksessä. Muuta niitä vain, jos joissakin tiedostoissa näkyy
@@ -380,6 +380,7 @@ käytä valitsinta `--backup`. Paluukoodit: 0 löytyi, 1 ei löytynyt mitään, 
 | Ctrl+Vaihto+F | {{Filter results}} |
 | Ctrl+Vaihto+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -410,7 +411,7 @@ haluat hakea niitä kirjaimellisesti, laita niiden eteen `\` (`\.` löytää pis
 **Ensimmäinen haku on hidas.** Yleensä virustorjunta tarkistaa jokaisen tiedoston avattaessa. Myöhemmät haut samassa
 kansiossa ovat paljon nopeampia hakuvälimuistin ansiosta.
 
-**Korvasin jotain vahingossa.** Paina **Ctrl+Z** ennen ohjelman sulkemista tai hae tiedostot varmuuskopiokansiosta.
+**Korvasin jotain vahingossa.** Paina **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) tai hae tiedostot varmuuskopiokansiosta.
 
 **Uusi versio on ilmestynyt, mutta ohjelma ei kerro siitä.** Tarkista, että *{{Check for updates at startup}}* on
 käytössä (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), tai käytä *{{&Help}} → {{Check for updates…}}*.

@@ -218,7 +218,8 @@ Filer sparas i sin ursprungliga teckenkodning och med sina ursprungliga radslut 
 ## 8. Ångra och säkerhetskopior
 
 - **Ångra** (Ctrl+Z, eller *{{&Search}} → {{&Undo last replace}}*) återställer filerna som ändrades av den senaste
-  ersättningen. Det fungerar tills du stänger programmet.
+  ersättningen.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Om några filer har ändrats efteråt varnar programmet och du kan lämna dem som de är. Antalet ersättningar som sparas väljs i *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Säkerhetskopior**: välj en mapp i *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}*. Varje fil
   kopieras dit, med sin mappstruktur, innan den ändras. Kopiorna finns kvar efter att programmet stängts.
 
@@ -318,7 +319,7 @@ Rapporten innehåller alltid alla träffar, även de utöver de 300 rader per fi
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Varje ändring gäller direkt.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: filer läses först som UTF-8; om det misslyckas identifieras teckenkodningen automatiskt, eller så
   provar programmet de föredragna kodningarna i tur och ordning. Ändra dem bara om vissa filer visar fel tecken.
@@ -370,6 +371,7 @@ alternativ) i en fil; *{{&Tools}} → {{Import settings…}}* läser in den på 
 | Ctrl+Skift+F | {{Filter results}} |
 | Ctrl+Skift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -401,8 +403,7 @@ efter dem bokstavligt sätter du `\` framför (`\.` hittar en punkt) eller stän
 **Första sökningen är långsam.** Oftast kontrollerar antivirusprogrammet varje fil när den öppnas. Senare sökningar i
 samma mapp går mycket snabbare tack vare sökcachen.
 
-**Jag ersatte något av misstag.** Tryck på **Ctrl+Z** innan du stänger programmet, eller hämta filerna från
-säkerhetskopiemappen.
+**Jag ersatte något av misstag.** Tryck på **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), eller hämta filerna från säkerhetskopiemappen.
 
 **En ny version finns men programmet säger inget.** Kontrollera att *{{Check for updates at startup}}* är på
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), eller använd *{{&Help}} → {{Check for updates…}}*.

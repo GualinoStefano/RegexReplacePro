@@ -194,7 +194,8 @@
 
 ## 8. การเลิกทำและการสำรองข้อมูล
 
-- **เลิกทำ** (Ctrl+Z หรือ *{{&Search}} → {{&Undo last replace}}*) กู้คืนไฟล์ที่ถูกเปลี่ยนโดยการแทนที่ครั้งล่าสุด ใช้ได้จนกว่าคุณจะปิดโปรแกรม
+- **เลิกทำ** (Ctrl+Z หรือ *{{&Search}} → {{&Undo last replace}}*) กู้คืนไฟล์ที่ถูกเปลี่ยนโดยการแทนที่ครั้งล่าสุด
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} หากบางไฟล์ถูกแก้ไขภายหลัง โปรแกรมจะเตือนและคุณปล่อยไฟล์เหล่านั้นไว้ตามเดิมได้ เลือกจำนวนการแทนที่ที่จะเก็บไว้ได้ใน *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*
 - **การสำรองข้อมูล**: ใน *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* เลือกโฟลเดอร์ ทุกไฟล์จะถูกคัดลอกไปที่นั่นพร้อมโครงสร้างโฟลเดอร์ก่อนถูกแก้ไข สำเนาเหล่านี้ยังคงอยู่หลังปิดโปรแกรม
 
 สำหรับงานสำคัญ ให้ตั้งโฟลเดอร์สำรองข้อมูล หรือใช้ระบบควบคุมเวอร์ชันอย่าง Git
@@ -280,7 +281,7 @@
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**) ทุกการเปลี่ยนแปลงมีผลทันที
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*
 - **{{Encoding}}**: ไฟล์จะถูกอ่านเป็น UTF-8 ก่อน ถ้าไม่สำเร็จ จะตรวจหาการเข้ารหัสโดยอัตโนมัติ หรือโปรแกรมจะลองการเข้ารหัสที่ต้องการตามลำดับ เปลี่ยนเฉพาะเมื่อบางไฟล์แสดงอักขระผิด
 - **{{History}}**: รายการค่าก่อนหน้าของแต่ละช่อง
 
@@ -324,6 +325,7 @@
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -350,7 +352,7 @@
 
 **การค้นหาครั้งแรกช้า** โดยปกติโปรแกรมป้องกันไวรัสจะตรวจทุกไฟล์เมื่อเปิด การค้นหาครั้งต่อไปในโฟลเดอร์เดียวกันจะเร็วกว่ามากเพราะแคชการค้นหา
 
-**ฉันแทนที่ผิดโดยไม่ตั้งใจ** กด **Ctrl+Z** ก่อนปิดโปรแกรม หรือนำไฟล์กลับมาจากโฟลเดอร์สำรองข้อมูล
+**ฉันแทนที่ผิดโดยไม่ตั้งใจ** กด **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) หรือนำไฟล์กลับมาจากโฟลเดอร์สำรองข้อมูล
 
 **มีเวอร์ชันใหม่แล้วแต่โปรแกรมไม่แจ้ง** ตรวจสอบว่าเปิด *{{Check for updates at startup}}* ไว้
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*) หรือใช้ *{{&Help}} → {{Check for updates…}}*

@@ -112,7 +112,6 @@
 113=Er is geen bestand aangevinkt.
 114=in de aangevinkte bestanden (%s)
 115=Ongedaan maken
-116=De bestanden herstellen die door de laatste vervanging zijn gewijzigd (%s)?
 117=%s bestanden hersteld, fouten:\n%s
 118=%s bestanden hersteld
 119=Resultaten exporteren
@@ -307,7 +306,6 @@
 313=Zoekresultaten
 314=Alleen de eerste %s treffers worden vermeld.
 315=Opgeslagen: %s
-316=U hebt %s van deze bestanden daarna bewerkt: die wijzigingen gaan verloren.
 317=Hier bewerken
 318=Een ander programma heeft dit bestand gewijzigd: het is niet opgeslagen. Kopieer uw wijzigingen, sluit deze editor en open hem opnieuw.
 319=Wijzigingen in %s opslaan?
@@ -341,3 +339,16 @@
 347=Bij het starten controleren op updates
 348=Nu controleren
 349=Updates
+350=Vervangingsgeschiedenis
+351=Geen reservekopieën. Ongedaan maken (Ctrl+Z) werkt ook nadat het programma is gesloten.
+352=Aantal vervangingen dat ook na het sluiten van het programma ongedaan kan worden gemaakt: de originele bestanden worden bewaard, tot %s MB. 0 = alleen tot het programma wordt gesloten.
+353=De door deze vervanging gewijzigde bestanden herstellen (%s)?
+354=%s van deze bestanden zijn na de vervanging gewijzigd of verwijderd: bij herstellen gaan die wijzigingen verloren.
+355=Alles herstellen
+356=Alleen de ongewijzigde bestanden
+357=Alles verwijderen
+358=Herstellen…
+359=%s bestanden
+360=Hier worden de originelen bewaard van de bestanden die bij de laatste vervangingen zijn gewijzigd: ze zijn ook na het sluiten van het programma te herstellen.
+361=daarna gewijzigd
+362=De bestanden blijven zoals ze zijn, maar ongedaan maken kan dan niet meer.

@@ -225,7 +225,8 @@ Fail disimpan dengan pengekodan asal dan hujung baris asalnya (Windows atau Unix
 ## 8. Buat asal dan sandaran
 
 - **Buat asal** (Ctrl+Z, atau *Cari → Buat asal gantian terakhir*) memulihkan fail yang diubah oleh penggantian
-  terakhir. Ia berfungsi sehingga anda menutup program.
+  terakhir.
+- **Sejarah penggantian** (Ctrl+Shift+Z): Fail asal yang diubah oleh penggantian terakhir disimpan di sini: anda boleh memulihkannya walaupun selepas program ditutup. Jika sesetengah fail diubah kemudian, program memberi amaran dan anda boleh membiarkannya seperti sedia ada. Bilangan penggantian yang disimpan dipilih di *Alat → Tetapan → Umum → Sejarah penggantian*.
 - **Sandaran**: dalam *Alat → Tetapan → Umum → Folder sandaran* pilih sebuah folder. Setiap fail
   disalin ke sana, bersama struktur foldernya, sebelum diubah. Salinan ini kekal selepas program ditutup.
 
@@ -327,7 +328,7 @@ Laporan sentiasa mengandungi semua padanan, termasuk yang melebihi 300 baris set
 
 *Alat → Tetapan* (**Ctrl+,**). Setiap perubahan berkuat kuasa serta-merta.
 
-- **Umum**: *Editor luaran*, *Folder sandaran*, *Tema*, *Bahasa*, *Cache carian*,
+- **Umum**: *Editor luaran*, *Folder sandaran*, *Sejarah penggantian*, *Tema*, *Bahasa*, *Cache carian*,
   *Proses carian*, *Menu Explorer*, *Kemas kini*.
 - **Pengekodan**: fail dibaca dahulu sebagai UTF-8; jika gagal, pengekodan dikesan secara automatik, atau program
   mencuba pengekodan pilihan mengikut urutan. Ubahnya hanya jika sesetengah fail memaparkan aksara yang salah.
@@ -380,6 +381,7 @@ tetingkap, jadi gunakan `--backup`. Kod keluar: 0 ditemui, 1 tiada apa ditemui, 
 | Ctrl+Shift+F | Tapis hasil |
 | Ctrl+Shift+R | Ganti semua |
 | Ctrl+Z | Buat asal gantian terakhir |
+| Ctrl+Shift+Z | Sejarah penggantian |
 | Ctrl+M | Penggantian berbilang |
 | Ctrl+S / Ctrl+O | Simpan carian ini / Carian disimpan |
 | Ctrl+E | Eksport hasil |
@@ -410,8 +412,7 @@ Untuk mencarinya secara harfiah, letakkan `\` di hadapannya (`\.` menemui titik)
 **Carian pertama perlahan.** Biasanya antivirus memeriksa setiap fail apabila dibuka. Carian seterusnya dalam folder
 yang sama jauh lebih pantas berkat cache carian.
 
-**Saya tersilap menggantikan sesuatu.** Tekan **Ctrl+Z** sebelum menutup program, atau ambil fail daripada folder
-sandaran.
+**Saya tersilap menggantikan sesuatu.** Tekan **Ctrl+Z** (*Sejarah penggantian*: Ctrl+Shift+Z), atau ambil fail daripada folder sandaran.
 
 **Versi baharu sudah keluar tetapi program tidak memberitahu.** Pastikan *Semak kemas kini semasa permulaan* hidup
 (*Alat → Tetapan → Umum → Kemas kini*), atau gunakan *Bantuan → Semak kemas kini*. Semakan

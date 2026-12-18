@@ -195,7 +195,8 @@ Windows-এ প্রোগ্রামটি একটি ব্যক্তি
 
 ## 8. পূর্বাবস্থায় ফেরানো ও ব্যাকআপ
 
-- **পূর্বাবস্থায় ফেরান** (Ctrl+Z, বা *{{&Search}} → {{&Undo last replace}}*): শেষ প্রতিস্থাপনে বদলানো ফাইলগুলো ফিরিয়ে আনে। প্রোগ্রাম বন্ধ না করা পর্যন্ত কাজ করে।
+- **পূর্বাবস্থায় ফেরান** (Ctrl+Z, বা *{{&Search}} → {{&Undo last replace}}*): শেষ প্রতিস্থাপনে বদলানো ফাইলগুলো ফিরিয়ে আনে।
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} কিছু ফাইল পরে বদলানো হলে প্রোগ্রাম সতর্ক করে এবং আপনি সেগুলো যেমন আছে তেমনই রাখতে পারেন। কতগুলো প্রতিস্থাপন রাখা হবে তা এখানে বেছে নিন: *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*।
 - **ব্যাকআপ**: *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}*-এ একটি ফোল্ডার বেছে নিন। প্রতিটি ফাইল বদলানোর আগে তার ফোল্ডার কাঠামোসহ সেখানে কপি করা হয়। এই কপিগুলো প্রোগ্রাম বন্ধের পরেও থেকে যায়।
 
 গুরুত্বপূর্ণ কাজের জন্য একটি ব্যাকআপ ফোল্ডার সেট করুন বা Git-এর মতো ভার্সন কন্ট্রোল সিস্টেম ব্যবহার করুন।
@@ -281,7 +282,7 @@ Windows-এ প্রোগ্রামটি একটি ব্যক্তি
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**)। প্রতিটি পরিবর্তন সঙ্গে সঙ্গে কার্যকর হয়।
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*।
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*।
 - **{{Encoding}}**: ফাইলগুলো প্রথমে UTF-8 হিসেবে পড়া হয়; ব্যর্থ হলে এনকোডিং স্বয়ংক্রিয়ভাবে শনাক্ত হয়, অথবা প্রোগ্রাম পছন্দের এনকোডিংগুলো ক্রমানুসারে চেষ্টা করে। কিছু ফাইলে ভুল অক্ষর দেখালে তবেই এগুলো বদলান।
 - **{{History}}**: প্রতিটি ঘরের আগের এন্ট্রির তালিকা।
 
@@ -325,6 +326,7 @@ Release-এর পাতা খোলে: নিজে থেকে কিছু
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -351,7 +353,7 @@ Release-এর পাতা খোলে: নিজে থেকে কিছু
 
 **প্রথম অনুসন্ধান ধীর।** সাধারণত অ্যান্টিভাইরাস প্রতিটি ফাইল খোলার সময় পরীক্ষা করে। একই ফোল্ডারে পরের অনুসন্ধানগুলো সার্চ ক্যাশের কারণে অনেক দ্রুত হয়।
 
-**ভুল করে কিছু প্রতিস্থাপন করেছি।** প্রোগ্রাম বন্ধ করার আগে **Ctrl+Z** চাপুন, বা ব্যাকআপ ফোল্ডার থেকে ফাইলগুলো ফিরিয়ে নিন।
+**ভুল করে কিছু প্রতিস্থাপন করেছি।** **Ctrl+Z** চাপুন, বা ব্যাকআপ ফোল্ডার থেকে ফাইলগুলো ফিরিয়ে নিন। (*{{Replacement history}}*: Ctrl+Shift+Z)
 
 **নতুন সংস্করণ বেরিয়েছে কিন্তু প্রোগ্রাম জানাচ্ছে না।** দেখুন *{{Check for updates at startup}}* চালু আছে কিনা
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), অথবা *{{&Help}} → {{Check for updates…}}* ব্যবহার করুন।

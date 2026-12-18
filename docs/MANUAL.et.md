@@ -221,7 +221,7 @@ Failid salvestatakse algses märgikodeeringus ja algsete reavahetustega (Windows
 ## 8. Tagasivõtmine ja varukoopiad
 
 - **Võta tagasi** (Ctrl+Z või *Otsing → Võta viimane asendus tagasi*) taastab viimase asenduse poolt muudetud failid.
-  Töötab, kuni programmi sulgete.
+- **Asenduste ajalugu** (Ctrl+Shift+Z): Siin hoitakse viimaste asendustega muudetud failide originaale: neid saab taastada ka pärast programmi sulgemist. Kui mõnda faili on hiljem muudetud, siis programm hoiatab ja saate need jätta nii, nagu on. Säilitatavate asenduste arvu saab valida: *Tööriistad → Sätted → Üldine → Asenduste ajalugu*.
 - **Varukoopiad**: valige kaust jaotises *Tööriistad → Sätted → Üldine → Varukoopiate kaust*. Iga fail
   kopeeritakse sinna koos kaustastruktuuriga enne muutmist. Need koopiad jäävad alles ka pärast programmi sulgemist.
 
@@ -322,7 +322,7 @@ Aruanne sisaldab alati kõiki vasteid, ka neid, mis ületavad loendis faili koht
 
 *Tööriistad → Sätted* (**Ctrl+,**). Iga muudatus kehtib kohe.
 
-- **Üldine**: *Väline redaktor*, *Varukoopiate kaust*, *Teema*, *Keel*, *Otsingu vahemälu*,
+- **Üldine**: *Väline redaktor*, *Varukoopiate kaust*, *Asenduste ajalugu*, *Teema*, *Keel*, *Otsingu vahemälu*,
   *Otsinguprotsessid*, *Exploreri menüü*, *Uuendused*.
 - **Kodeering**: faile loetakse kõigepealt UTF-8-na; kui see ebaõnnestub, tuvastatakse kodeering automaatselt või
   programm proovib eelistatud kodeeringuid järjest. Muutke neid ainult siis, kui mõnes failis on valed märgid.
@@ -373,6 +373,7 @@ valikut `--backup`. Väljumiskoodid: 0 leitud, 1 midagi ei leitud, 2 vead.
 | Ctrl+Shift+F | Filtreeri tulemusi |
 | Ctrl+Shift+R | Asenda kõik |
 | Ctrl+Z | Võta viimane asendus tagasi |
+| Ctrl+Shift+Z | Asenduste ajalugu |
 | Ctrl+M | Mitu asendust |
 | Ctrl+S / Ctrl+O | Salvesta see otsing / Salvestatud otsingud |
 | Ctrl+E | Ekspordi tulemused |
@@ -403,7 +404,7 @@ sõna-sõnaliseks otsimiseks pange nende ette `\` (`\.` leiab punkti) või lüli
 **Esimene otsing on aeglane.** Tavaliselt kontrollib viirusetõrje iga faili selle avamisel. Hilisemad otsingud samas
 kaustas on otsingu vahemälu tõttu palju kiiremad.
 
-**Asendasin kogemata midagi.** Vajutage enne programmi sulgemist **Ctrl+Z** või võtke failid varukoopiate kaustast.
+**Asendasin kogemata midagi.** Vajutage **Ctrl+Z** (*Asenduste ajalugu*: Ctrl+Shift+Z) või võtke failid varukoopiate kaustast.
 
 **Uus versioon on ilmunud, aga programm sellest ei teata.** Kontrollige, et *Otsi uuendusi käivitamisel* oleks
 sees (*Tööriistad → Sätted → Üldine → Uuendused*), või kasutage *Abi → Otsi uuendusi*.

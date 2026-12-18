@@ -228,7 +228,8 @@
 ## 8. Αναίρεση και αντίγραφα ασφαλείας
 
 - **Αναίρεση** (Ctrl+Z, ή *{{&Search}} → {{&Undo last replace}}*): επαναφέρει τα αρχεία που άλλαξε η τελευταία
-  αντικατάσταση. Λειτουργεί μέχρι να κλείσετε το πρόγραμμα.
+  αντικατάσταση.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Αν κάποια αρχεία άλλαξαν μετά, το πρόγραμμα σας προειδοποιεί και μπορείτε να τα αφήσετε όπως είναι. Ο αριθμός των αντικαταστάσεων που διατηρούνται ορίζεται στο *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Αντίγραφα ασφαλείας**: στο *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* επιλέξτε έναν φάκελο.
   Κάθε αρχείο αντιγράφεται εκεί, με τη δομή φακέλων του, πριν τροποποιηθεί. Τα αντίγραφα μένουν και μετά το κλείσιμο
   του προγράμματος.
@@ -333,7 +334,7 @@
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Κάθε αλλαγή εφαρμόζεται αμέσως.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: τα αρχεία διαβάζονται πρώτα ως UTF-8· αν αποτύχει, η κωδικοποίηση εντοπίζεται αυτόματα, ή το
   πρόγραμμα δοκιμάζει με τη σειρά τις προτιμώμενες κωδικοποιήσεις. Αλλάξτε τις μόνο αν κάποια αρχεία δείχνουν
@@ -389,6 +390,7 @@
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -420,8 +422,7 @@
 **Η πρώτη αναζήτηση είναι αργή.** Συνήθως το antivirus ελέγχει κάθε αρχείο όταν ανοίγει. Οι επόμενες αναζητήσεις στον
 ίδιο φάκελο είναι πολύ πιο γρήγορες χάρη στην προσωρινή μνήμη αναζήτησης.
 
-**Αντικατέστησα κάτι κατά λάθος.** Πατήστε **Ctrl+Z** πριν κλείσετε το πρόγραμμα, ή πάρτε τα αρχεία από τον φάκελο
-αντιγράφων ασφαλείας.
+**Αντικατέστησα κάτι κατά λάθος.** Πατήστε **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), ή πάρτε τα αρχεία από τον φάκελο αντιγράφων ασφαλείας.
 
 **Βγήκε νέα έκδοση αλλά το πρόγραμμα δεν το λέει.** Ελέγξτε ότι το *{{Check for updates at startup}}* είναι
 ενεργό (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), ή χρησιμοποιήστε το

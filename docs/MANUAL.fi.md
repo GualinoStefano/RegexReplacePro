@@ -225,7 +225,7 @@ Tiedostot tallennetaan alkuperäisessä merkistökoodauksessa ja alkuperäisin r
 ## 8. Kumoaminen ja varmuuskopiot
 
 - **Kumoa** (Ctrl+Z tai *Haku → Kumoa viimeisin korvaus*) palauttaa viimeisimmän korvauksen muuttamat tiedostot.
-  Toimii, kunnes suljet ohjelman.
+- **Korvaushistoria** (Ctrl+Shift+Z): Tässä säilytetään viimeisimpien korvausten muuttamien tiedostojen alkuperäiset versiot: ne voi palauttaa myös ohjelman sulkemisen jälkeen. Jos joitakin tiedostoja on muutettu jälkeenpäin, ohjelma varoittaa ja voit jättää ne ennalleen. Säilytettävien korvausten määrä valitaan kohdassa *Työkalut → Asetukset → Yleiset → Korvaushistoria*.
 - **Varmuuskopiot**: valitse kansio kohdassa *Työkalut → Asetukset → Yleiset → Varmuuskopiokansio*. Jokainen
   tiedosto kopioidaan sinne kansiorakenteineen ennen muuttamista. Kopiot säilyvät ohjelman sulkemisen jälkeenkin.
 
@@ -326,7 +326,7 @@ Raportti sisältää aina kaikki osumat, myös luettelossa näytettävien 300 ri
 
 *Työkalut → Asetukset* (**Ctrl+,**). Jokainen muutos tulee voimaan heti.
 
-- **Yleiset**: *Ulkoinen muokkain*, *Varmuuskopiokansio*, *Teema*, *Kieli*, *Haun välimuisti*,
+- **Yleiset**: *Ulkoinen muokkain*, *Varmuuskopiokansio*, *Korvaushistoria*, *Teema*, *Kieli*, *Haun välimuisti*,
   *Hakuprosessit*, *Resurssienhallinnan valikko*, *Päivitykset*.
 - **Merkistö**: tiedostot luetaan ensin UTF-8:na; jos se ei onnistu, merkistökoodaus tunnistetaan automaattisesti,
   tai ohjelma kokeilee ensisijaisia koodauksia järjestyksessä. Muuta niitä vain, jos joissakin tiedostoissa näkyy
@@ -380,6 +380,7 @@ käytä valitsinta `--backup`. Paluukoodit: 0 löytyi, 1 ei löytynyt mitään, 
 | Ctrl+Vaihto+F | Suodata tuloksia |
 | Ctrl+Vaihto+R | Korvaa kaikki |
 | Ctrl+Z | Kumoa viimeisin korvaus |
+| Ctrl+Shift+Z | Korvaushistoria |
 | Ctrl+M | Monta korvausta |
 | Ctrl+S / Ctrl+O | Tallenna tämä haku / Tallennetut haut |
 | Ctrl+E | Vie tulokset |
@@ -410,7 +411,7 @@ haluat hakea niitä kirjaimellisesti, laita niiden eteen `\` (`\.` löytää pis
 **Ensimmäinen haku on hidas.** Yleensä virustorjunta tarkistaa jokaisen tiedoston avattaessa. Myöhemmät haut samassa
 kansiossa ovat paljon nopeampia hakuvälimuistin ansiosta.
 
-**Korvasin jotain vahingossa.** Paina **Ctrl+Z** ennen ohjelman sulkemista tai hae tiedostot varmuuskopiokansiosta.
+**Korvasin jotain vahingossa.** Paina **Ctrl+Z** (*Korvaushistoria*: Ctrl+Shift+Z) tai hae tiedostot varmuuskopiokansiosta.
 
 **Uusi versio on ilmestynyt, mutta ohjelma ei kerro siitä.** Tarkista, että *Tarkista päivitykset käynnistettäessä* on
 käytössä (*Työkalut → Asetukset → Yleiset → Päivitykset*), tai käytä *Ohje → Tarkista päivitykset*.

@@ -222,7 +222,8 @@ Fișierele se salvează în codificarea lor originală și cu sfârșiturile de 
 ## 8. Anulare și copii de rezervă
 
 - **Anulează** (Ctrl+Z sau *{{&Search}} → {{&Undo last replace}}*) restaurează fișierele modificate de ultima
-  înlocuire. Funcționează până închideți programul.
+  înlocuire.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Dacă unele fișiere au fost modificate ulterior, programul vă avertizează și le puteți lăsa așa cum sunt. Numărul de înlocuiri păstrate se alege în *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Copii de rezervă**: în *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* alegeți un folder. Fiecare
   fișier este copiat acolo, cu structura sa de foldere, înainte de a fi modificat. Aceste copii rămân și după
   închiderea programului.
@@ -326,7 +327,7 @@ listă.
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Fiecare modificare se aplică imediat.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: fișierele sunt citite mai întâi ca UTF-8; dacă nu reușește, codificarea este detectată automat
   sau programul încearcă pe rând codificările preferate. Schimbați-le doar dacă unele fișiere arată caractere greșite.
@@ -379,6 +380,7 @@ folosiți `--backup`. Coduri de ieșire: 0 găsit, 1 nimic găsit, 2 erori.
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -410,8 +412,7 @@ Pentru a le căuta ca atare, puneți `\` în fața lor (`\.` găsește un punct)
 **Prima căutare este lentă.** De obicei antivirusul verifică fiecare fișier când este deschis. Căutările următoare în
 același folder sunt mult mai rapide datorită memoriei cache de căutare.
 
-**Am înlocuit ceva din greșeală.** Apăsați **Ctrl+Z** înainte de a închide programul sau luați fișierele din folderul
-de copii de rezervă.
+**Am înlocuit ceva din greșeală.** Apăsați **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) sau luați fișierele din folderul de copii de rezervă.
 
 **A apărut o versiune nouă, dar programul nu o anunță.** Verificați dacă *{{Check for updates at startup}}* este
 activat (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*) sau folosiți *{{&Help}} → {{Check for updates…}}*.

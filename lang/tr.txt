@@ -112,7 +112,6 @@
 113=İşaretli dosya yok.
 114=işaretli dosyalarda (%s)
 115=Geri al
-116=Son değiştirmeyle değişen dosyalar (%s) geri yüklensin mi?
 117=%s dosya geri yüklendi, hatalar:\n%s
 118=%s dosya geri yüklendi
 119=Sonuçları dışa aktar
@@ -307,7 +306,6 @@
 313=Arama sonuçları
 314=Yalnızca ilk %s eşleşme listelenir.
 315=Kaydedildi: %s
-316=Bu dosyalardan %s tanesini sonradan düzenlediniz: bu değişiklikler kaybolacak.
 317=Burada düzenle
 318=Başka bir program bu dosyayı değiştirdi: kaydedilmedi. Değişikliklerinizi kopyalayın, bu düzenleyiciyi kapatıp yeniden açın.
 319=%s dosyasındaki değişiklikler kaydedilsin mi?
@@ -341,3 +339,16 @@
 347=Başlangıçta güncellemeleri denetle
 348=Şimdi denetle
 349=Güncellemeler
+350=Değiştirme geçmişi
+351=Yedek kopya yok. Geri al (Ctrl+Z) program kapatıldıktan sonra da çalışır.
+352=Program kapatıldıktan sonra da geri alınabilecek değiştirme sayısı: özgün dosyalar saklanır, en fazla %s MB. 0 = yalnızca program kapanana kadar.
+353=Bu değiştirmenin değiştirdiği dosyalar geri yüklensin mi (%s)?
+354=Bu dosyalardan %s tanesi değiştirme işleminden sonra değişti veya silindi: geri yüklenirse bu değişiklikler kaybolur.
+355=Tümünü geri yükle
+356=Yalnızca değişmemiş dosyalar
+357=Tümünü sil
+358=Geri yükle…
+359=%s dosya
+360=Son değiştirmelerde değişen dosyaların özgün halleri burada saklanır: program kapatıldıktan sonra da geri yüklenebilirler.
+361=sonradan değişti
+362=Dosyalar olduğu gibi kalır, ancak artık geri alınamaz.

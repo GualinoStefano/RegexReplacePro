@@ -218,7 +218,8 @@ Filer sparas i sin ursprungliga teckenkodning och med sina ursprungliga radslut 
 ## 8. Ångra och säkerhetskopior
 
 - **Ångra** (Ctrl+Z, eller *Sök → Ångra senaste ersättningen*) återställer filerna som ändrades av den senaste
-  ersättningen. Det fungerar tills du stänger programmet.
+  ersättningen.
+- **Ersättningshistorik** (Ctrl+Shift+Z): Här sparas originalen till filerna som ändrades av de senaste ersättningarna: de kan återställas även efter att programmet har stängts. Om några filer har ändrats efteråt varnar programmet och du kan lämna dem som de är. Antalet ersättningar som sparas väljs i *Verktyg → Inställningar → Allmänt → Ersättningshistorik*.
 - **Säkerhetskopior**: välj en mapp i *Verktyg → Inställningar → Allmänt → Mapp för säkerhetskopior*. Varje fil
   kopieras dit, med sin mappstruktur, innan den ändras. Kopiorna finns kvar efter att programmet stängts.
 
@@ -318,7 +319,7 @@ Rapporten innehåller alltid alla träffar, även de utöver de 300 rader per fi
 
 *Verktyg → Inställningar* (**Ctrl+,**). Varje ändring gäller direkt.
 
-- **Allmänt**: *Extern redigerare*, *Mapp för säkerhetskopior*, *Tema*, *Språk*, *Sökcache*,
+- **Allmänt**: *Extern redigerare*, *Mapp för säkerhetskopior*, *Ersättningshistorik*, *Tema*, *Språk*, *Sökcache*,
   *Sökprocesser*, *Utforskarens meny*, *Uppdateringar*.
 - **Kodning**: filer läses först som UTF-8; om det misslyckas identifieras teckenkodningen automatiskt, eller så
   provar programmet de föredragna kodningarna i tur och ordning. Ändra dem bara om vissa filer visar fel tecken.
@@ -370,6 +371,7 @@ alternativ) i en fil; *Verktyg → Importera inställningar* läser in den på d
 | Ctrl+Skift+F | Filtrera resultat |
 | Ctrl+Skift+R | Ersätt alla |
 | Ctrl+Z | Ångra senaste ersättningen |
+| Ctrl+Shift+Z | Ersättningshistorik |
 | Ctrl+M | Ersätt flera |
 | Ctrl+S / Ctrl+O | Spara den här sökningen / Sparade sökningar |
 | Ctrl+E | Exportera resultat |
@@ -401,8 +403,7 @@ efter dem bokstavligt sätter du `\` framför (`\.` hittar en punkt) eller stän
 **Första sökningen är långsam.** Oftast kontrollerar antivirusprogrammet varje fil när den öppnas. Senare sökningar i
 samma mapp går mycket snabbare tack vare sökcachen.
 
-**Jag ersatte något av misstag.** Tryck på **Ctrl+Z** innan du stänger programmet, eller hämta filerna från
-säkerhetskopiemappen.
+**Jag ersatte något av misstag.** Tryck på **Ctrl+Z** (*Ersättningshistorik*: Ctrl+Shift+Z), eller hämta filerna från säkerhetskopiemappen.
 
 **En ny version finns men programmet säger inget.** Kontrollera att *Sök efter uppdateringar vid start* är på
 (*Verktyg → Inställningar → Allmänt → Uppdateringar*), eller använd *Hjälp → Sök efter uppdateringar*.

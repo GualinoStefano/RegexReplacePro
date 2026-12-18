@@ -227,7 +227,8 @@ Os arquivos são salvos na codificação original e com as quebras de linha orig
 ## 8. Desfazer e cópias de backup
 
 - **Desfazer** (Ctrl+Z, ou *Buscar → Desfazer a última substituição*) restaura os arquivos alterados pela última
-  substituição. Funciona até você fechar o programa.
+  substituição.
+- **Histórico de substituições** (Ctrl+Shift+Z): Os originais dos arquivos modificados pelas últimas substituições ficam guardados aqui: você pode restaurá-los mesmo depois de fechar o programa. Se alguns arquivos foram alterados depois, o programa avisa e você pode deixá-los como estão. O número de substituições guardadas é definido em *Ferramentas → Configurações → Geral → Histórico de substituições*.
 - **Cópias de backup**: em *Ferramentas → Configurações → Geral → Pasta de backup* escolha uma pasta. Cada
   arquivo é copiado para lá, com sua estrutura de pastas, antes de ser modificado. Essas cópias continuam depois
   que o programa é fechado.
@@ -329,7 +330,7 @@ O relatório sempre contém todas as ocorrências, mesmo as além das 300 linhas
 
 *Ferramentas → Configurações* (**Ctrl+,**). Cada mudança vale na hora.
 
-- **Geral**: *Editor externo*, *Pasta de backup*, *Tema*, *Idioma*, *Cache de busca*,
+- **Geral**: *Editor externo*, *Pasta de backup*, *Histórico de substituições*, *Tema*, *Idioma*, *Cache de busca*,
   *Processos de busca*, *Menu do Explorador*, *Atualizações*.
 - **Codificação**: os arquivos são lidos primeiro como UTF-8; se falhar, a codificação é detectada
   automaticamente, ou o programa tenta em ordem as codificações preferidas. Mude-as só se alguns arquivos
@@ -382,6 +383,7 @@ janela, então use `--backup`. Códigos de saída: 0 encontrado, 1 nada encontra
 | Ctrl+Shift+F | Filtrar resultados |
 | Ctrl+Shift+R | Substituir tudo |
 | Ctrl+Z | Desfazer a última substituição |
+| Ctrl+Shift+Z | Histórico de substituições |
 | Ctrl+M | Substituição múltipla |
 | Ctrl+S / Ctrl+O | Salvar esta pesquisa / Pesquisas salvas |
 | Ctrl+E | Exportar resultados |
@@ -413,8 +415,7 @@ Para procurá-los literalmente, coloque `\` na frente (`\.` encontra um ponto) o
 **A primeira pesquisa é lenta.** Normalmente é o antivírus que verifica cada arquivo ao abri-lo. As pesquisas
 seguintes na mesma pasta são muito mais rápidas graças ao cache de pesquisa.
 
-**Substituí algo por engano.** Pressione **Ctrl+Z** antes de fechar o programa, ou recupere os arquivos da pasta de
-backup.
+**Substituí algo por engano.** Pressione **Ctrl+Z** (*Histórico de substituições*: Ctrl+Shift+Z), ou recupere os arquivos da pasta de backup.
 
 **Saiu uma nova versão, mas o programa não avisa.** Confira se *Verificar atualizações ao iniciar* está ligado
 (*Ferramentas → Configurações → Geral → Atualizações*), ou use *Ajuda → Verificar atualizações*. A verificação

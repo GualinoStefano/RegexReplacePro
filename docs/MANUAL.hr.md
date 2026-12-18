@@ -223,7 +223,7 @@ Datoteke se spremaju u izvornom kodiranju i s izvornim prijelomima redaka (Windo
 ## 8. Poništavanje i sigurnosne kopije
 
 - **Poništi** (Ctrl+Z ili *Traži → Poništi zadnju zamjenu*) vraća datoteke promijenjene posljednjom zamjenom.
-  Radi dok ne zatvorite program.
+- **Povijest zamjena** (Ctrl+Shift+Z): Ovdje se čuvaju izvornici datoteka promijenjenih posljednjim zamjenama: mogu se vratiti i nakon zatvaranja programa. Ako su neke datoteke naknadno promijenjene, program vas upozorava i možete ih ostaviti kakve jesu. Broj zamjena koje se čuvaju odabire se u *Alati → Postavke → Općenito → Povijest zamjena*.
 - **Sigurnosne kopije**: u *Alati → Postavke → Općenito → Mapa sigurnosnih kopija* odaberite mapu. Svaka
   datoteka kopira se onamo, sa strukturom mapa, prije nego što se promijeni. Te kopije ostaju i nakon zatvaranja
   programa.
@@ -324,7 +324,7 @@ Izvješće uvijek sadrži sva podudaranja, čak i ona iznad 300 redaka po datote
 
 *Alati → Postavke* (**Ctrl+,**). Svaka promjena vrijedi odmah.
 
-- **Općenito**: *Vanjski uređivač*, *Mapa sigurnosnih kopija*, *Tema*, *Jezik*, *Predmemorija pretraživanja*,
+- **Općenito**: *Vanjski uređivač*, *Mapa sigurnosnih kopija*, *Povijest zamjena*, *Tema*, *Jezik*, *Predmemorija pretraživanja*,
   *Procesi pretraživanja*, *Izbornik Explorera*, *Ažuriranja*.
 - **Kodiranje**: datoteke se najprije čitaju kao UTF-8; ako to ne uspije, kodiranje se prepoznaje automatski ili
   program redom isprobava željena kodiranja. Mijenjajte ih samo ako neke datoteke prikazuju pogrešne znakove.
@@ -375,6 +375,7 @@ verzija), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support/Re
 | Ctrl+Shift+F | Filtriraj rezultate |
 | Ctrl+Shift+R | Zamijeni sve |
 | Ctrl+Z | Poništi zadnju zamjenu |
+| Ctrl+Shift+Z | Povijest zamjena |
 | Ctrl+M | Višestruka zamjena |
 | Ctrl+S / Ctrl+O | Spremi ovo pretraživanje / Spremljena pretraživanja |
 | Ctrl+E | Izvezi rezultate |
@@ -405,8 +406,7 @@ tražili doslovno, stavite `\` ispred (`\.` pronalazi točku) ili isključite *R
 **Prvo pretraživanje je sporo.** Obično antivirusni program provjerava svaku datoteku pri otvaranju. Kasnija
 pretraživanja u istoj mapi mnogo su brža zahvaljujući priručnoj memoriji pretraživanja.
 
-**Greškom sam nešto zamijenio.** Pritisnite **Ctrl+Z** prije zatvaranja programa ili uzmite datoteke iz mape za
-sigurnosne kopije.
+**Greškom sam nešto zamijenio.** Pritisnite **Ctrl+Z** (*Povijest zamjena*: Ctrl+Shift+Z) ili uzmite datoteke iz mape za sigurnosne kopije.
 
 **Izašla je nova verzija, ali program to ne javlja.** Provjerite je li uključeno *Provjeri ažuriranja pri pokretanju*
 (*Alati → Postavke → Općenito → Ažuriranja*) ili upotrijebite *Pomoć → Provjeri ažuriranja*.

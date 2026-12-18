@@ -81,6 +81,8 @@ class Module(module_interface.DatabaseModule):
             'update_check': True,       # all'avvio controlla se c'e' una versione nuova (updater.py)
             'update_last_check': 0,     # ora dell'ultimo controllo riuscito (secondi)
             'update_skip': "",          # versione nuova da non segnalare piu' ("Skip this version")
+            'undo_keep': 20,            # sostituzioni annullabili anche dopo la chiusura (SrObjects/replacelog.py), 0 = no
+            'undo_max_mb': 1024,        # spazio massimo per i loro originali (l'ultima resta sempre)
             'replace_review': True,     # anteprima file per file prima di sostituire (gui/reviewGui.py)
         }
         self.load()

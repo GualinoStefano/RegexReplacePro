@@ -112,7 +112,6 @@
 113=Żaden plik nie jest zaznaczony.
 114=w zaznaczonych plikach (%s)
 115=Cofnij
-116=Przywrócić pliki zmienione przez ostatnią zamianę (%s)?
 117=Przywrócono plików: %s, błędy:\n%s
 118=Przywrócono plików: %s
 119=Eksportuj wyniki
@@ -307,7 +306,6 @@
 313=Wyniki wyszukiwania
 314=Wymieniono tylko pierwsze dopasowania: %s.
 315=Zapisano: %s
-316=Liczba tych plików zmienionych później przez Ciebie: %s. Te zmiany zostaną utracone.
 317=Edytuj tutaj
 318=Inny program zmienił ten plik: nie został zapisany. Skopiuj swoje zmiany, zamknij ten edytor i otwórz go ponownie.
 319=Zapisać zmiany w pliku %s?
@@ -341,3 +339,16 @@
 347=Sprawdzaj aktualizacje przy uruchomieniu
 348=Sprawdź teraz
 349=Aktualizacje
+350=Historia zamian
+351=Brak kopii zapasowych. Cofnij (Ctrl+Z) działa także po zamknięciu programu.
+352=Liczba zamian, które można cofnąć także po zamknięciu programu: oryginalne pliki są przechowywane, do %s MB. 0 = tylko do zamknięcia programu.
+353=Przywrócić pliki zmienione przez tę zamianę (%s)?
+354=Pliki zmienione lub usunięte po zamianie: %s. Ich przywrócenie spowoduje utratę tych zmian.
+355=Przywróć wszystkie
+356=Tylko niezmienione pliki
+357=Usuń wszystko
+358=Przywróć…
+359=Pliki: %s
+360=Tutaj przechowywane są oryginały plików zmienionych przez ostatnie zamiany: można je przywrócić także po zamknięciu programu.
+361=zmieniony później
+362=Pliki pozostaną bez zmian, ale nie będzie już można cofnąć zamiany.

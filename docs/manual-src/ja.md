@@ -196,7 +196,8 @@ Windows ではプログラムは個人の証明書で署名されているため
 
 ## 8. 元に戻す・バックアップ
 
-- **元に戻す** (Ctrl+Z、または *{{&Search}} → {{&Undo last replace}}*): 直前の置換で変更されたファイルを復元します。プログラムを閉じるまで使えます。
+- **元に戻す** (Ctrl+Z、または *{{&Search}} → {{&Undo last replace}}*): 直前の置換で変更されたファイルを復元します。
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}}後で変更されたファイルがある場合は警告が表示され、そのまま残すこともできます。保存する置換の数は *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}* で設定します。
 - **バックアップ**: *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* でフォルダーを選びます。各ファイルは変更される前に、フォルダー構造ごとそこにコピーされます。このコピーはプログラムを閉じた後も残ります。
 
 重要な作業では、バックアップフォルダーを設定するか、Git などのバージョン管理システムを使ってください。
@@ -282,7 +283,7 @@ Windows ではプログラムは個人の証明書で署名されているため
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**)。変更はすぐに反映されます。
 
-- **{{General}}**: *{{External editor}}*、*{{Backup folder}}*、*{{Theme}}*、*{{Language}}*、*{{Search cache}}*、*{{Search processes}}*、*{{Explorer menu}}*、*{{Updates}}*。
+- **{{General}}**: *{{External editor}}*、*{{Backup folder}}*、*{{Replacement history}}*、*{{Theme}}*、*{{Language}}*、*{{Search cache}}*、*{{Search processes}}*、*{{Explorer menu}}*、*{{Updates}}*。
 - **{{Encoding}}**: ファイルはまず UTF-8 として読み込まれます。失敗した場合は、エンコーディングが自動判定されるか、優先するエンコーディングが順に試されます。一部のファイルで文字化けする場合にだけ変更してください。
 - **{{History}}**: 各欄の過去の値の一覧。
 
@@ -327,6 +328,7 @@ Windows ではプログラムは個人の証明書で署名されているため
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -353,7 +355,7 @@ Windows ではプログラムは個人の証明書で署名されているため
 
 **最初の検索が遅い。** 多くの場合、ウイルス対策ソフトがファイルを開くたびに検査しています。同じフォルダーでの 2 回目以降の検索は、検索キャッシュのおかげでずっと速くなります。
 
-**間違って置換してしまった。** プログラムを閉じる前に **Ctrl+Z** を押すか、バックアップフォルダーからファイルを取り戻してください。
+**間違って置換してしまった。** **Ctrl+Z** を押すか、バックアップフォルダーからファイルを取り戻してください。(*{{Replacement history}}*: Ctrl+Shift+Z)
 
 **新しいバージョンが出たのに知らせがない。** *{{Check for updates at startup}}* がオンになっているか確認するか
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*)、*{{&Help}} → {{Check for updates…}}* を使ってください。

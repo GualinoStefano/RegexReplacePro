@@ -195,7 +195,8 @@ Windows-ზე პროგრამა ხელმოწერილია პ
 
 ## 8. გაუქმება და სარეზერვო ასლები
 
-- **გაუქმება** (Ctrl+Z, ან *{{&Search}} → {{&Undo last replace}}*): აღადგენს ბოლო ჩანაცვლებით შეცვლილ ფაილებს. მუშაობს, სანამ პროგრამას დახურავთ.
+- **გაუქმება** (Ctrl+Z, ან *{{&Search}} → {{&Undo last replace}}*): აღადგენს ბოლო ჩანაცვლებით შეცვლილ ფაილებს.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} თუ ზოგიერთი ფაილი შემდეგ შეიცვალა, პროგრამა გაგაფრთხილებთ და შეგიძლიათ დატოვოთ ისინი, როგორც არის. შესანახი ჩანაცვლებების რაოდენობა აირჩევა აქ: *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **სარეზერვო ასლები**: *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}*-ში აირჩიეთ საქაღალდე. ყოველი ფაილი, შეცვლამდე, თავისი საქაღალდეების სტრუქტურით იქ კოპირდება. ეს ასლები პროგრამის დახურვის შემდეგაც რჩება.
 
 მნიშვნელოვანი სამუშაოსთვის მიუთითეთ სარეზერვო საქაღალდე ან გამოიყენეთ ვერსიების კონტროლის სისტემა, მაგალითად Git.
@@ -281,7 +282,7 @@ Windows-ზე პროგრამა ხელმოწერილია პ
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). ყოველი ცვლილება მაშინვე მოქმედებს.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: ფაილები ჯერ UTF-8-ად იკითხება; თუ ვერ მოხერხდა, კოდირება ავტომატურად განისაზღვრება, ან პროგრამა რიგრიგობით სცდის სასურველ კოდირებებს. შეცვალეთ ისინი მხოლოდ მაშინ, თუ ზოგიერთ ფაილში არასწორი სიმბოლოები ჩანს.
 - **{{History}}**: თითოეული ველის წინა მნიშვნელობების სიები.
 
@@ -326,6 +327,7 @@ Windows-ზე პროგრამა ხელმოწერილია პ
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -352,7 +354,7 @@ Windows-ზე პროგრამა ხელმოწერილია პ
 
 **პირველი ძიება ნელია.** როგორც წესი, ანტივირუსი ყოველ ფაილს გახსნისას ამოწმებს. იმავე საქაღალდეში შემდგომი ძიებები ძიების ქეშის წყალობით გაცილებით სწრაფია.
 
-**შემთხვევით რაღაც ჩავანაცვლე.** პროგრამის დახურვამდე დააჭირეთ **Ctrl+Z**-ს, ან აღადგინეთ ფაილები სარეზერვო საქაღალდიდან.
+**შემთხვევით რაღაც ჩავანაცვლე.** დააჭირეთ **Ctrl+Z**-ს, ან აღადგინეთ ფაილები სარეზერვო საქაღალდიდან. (*{{Replacement history}}*: Ctrl+Shift+Z)
 
 **ახალი ვერსია გამოვიდა, მაგრამ პროგრამა ამას არ ამბობს.** შეამოწმეთ, რომ *{{Check for updates at startup}}*
 ჩართულია (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), ან გამოიყენეთ

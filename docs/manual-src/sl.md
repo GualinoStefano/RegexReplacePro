@@ -220,7 +220,8 @@ Datoteke se shranijo v izvirnem kodiranju in z izvirnimi prelomi vrstic (Windows
 ## 8. Razveljavitev in varnostne kopije
 
 - **Razveljavi** (Ctrl+Z ali *{{&Search}} → {{&Undo last replace}}*) obnovi datoteke, ki jih je spremenila zadnja
-  zamenjava. Deluje, dokler ne zaprete programa.
+  zamenjava.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Če so bile nekatere datoteke pozneje spremenjene, vas program opozori in jih lahko pustite, kakršne so. Število hranjenih zamenjav izberete v *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Varnostne kopije**: v *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* izberite mapo. Vsaka
   datoteka se tja prekopira, s strukturo map, preden se spremeni. Te kopije ostanejo tudi po zaprtju programa.
 
@@ -321,7 +322,7 @@ Poročilo vedno vsebuje vse zadetke, tudi tiste nad 300 vrsticami na datoteko, p
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Vsaka sprememba velja takoj.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: datoteke se najprej berejo kot UTF-8; če to ne uspe, se kodiranje prepozna samodejno ali pa
   program po vrsti preizkusi prednostna kodiranja. Spremenite jih samo, če nekatere datoteke kažejo napačne znake.
@@ -372,6 +373,7 @@ različica), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -402,8 +404,7 @@ gumb *{{Filters}}* (poudarjen, ko je vklopljen). Preverite tudi, ali je *{{Filte
 **Prvo iskanje je počasno.** Navadno protivirusni program pregleda vsako datoteko ob odpiranju. Poznejša iskanja v
 isti mapi so zaradi predpomnilnika iskanja veliko hitrejša.
 
-**Pomotoma sem nekaj zamenjal.** Pritisnite **Ctrl+Z**, preden zaprete program, ali vzemite datoteke iz mape za
-varnostne kopije.
+**Pomotoma sem nekaj zamenjal.** Pritisnite **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) ali vzemite datoteke iz mape za varnostne kopije.
 
 **Izšla je nova različica, a program tega ne pove.** Preverite, ali je *{{Check for updates at startup}}* vklopljeno
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), ali uporabite *{{&Help}} → {{Check for updates…}}*.

@@ -220,7 +220,8 @@ Filer gemmes i deres oprindelige tegnsæt og med deres oprindelige linjeskift (W
 ## 8. Fortryd og sikkerhedskopier
 
 - **Fortryd** (Ctrl+Z, eller *{{&Search}} → {{&Undo last replace}}*) gendanner de filer, der blev ændret ved den
-  seneste erstatning. Det virker, indtil du lukker programmet.
+  seneste erstatning.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Hvis nogle filer er ændret bagefter, advarer programmet, og du kan lade dem være. Antallet af erstatninger, der gemmes, vælges i *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Sikkerhedskopier**: vælg en mappe i *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}*. Hver fil
   kopieres dertil, med sin mappestruktur, før den ændres. Kopierne bliver liggende, efter at programmet er lukket.
 
@@ -319,7 +320,7 @@ Rapporten indeholder altid alle fund, også dem ud over de 300 linjer pr. fil, s
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Hver ændring gælder med det samme.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: filer læses først som UTF-8; hvis det mislykkes, genkendes tegnsættet automatisk, eller
   programmet prøver de foretrukne tegnsæt i rækkefølge. Ændr dem kun, hvis nogle filer viser forkerte tegn.
@@ -370,6 +371,7 @@ Afslutningskoder: 0 fundet, 1 intet fundet, 2 fejl.
 | Ctrl+Skift+F | {{Filter results}} |
 | Ctrl+Skift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -401,8 +403,7 @@ efter dem bogstaveligt, sætter du `\` foran (`\.` finder et punktum) eller slå
 **Den første søgning er langsom.** Som regel kontrollerer antivirusprogrammet hver fil, når den åbnes. Senere
 søgninger i samme mappe er meget hurtigere takket være søgecachen.
 
-**Jeg erstattede noget ved en fejl.** Tryk på **Ctrl+Z**, før du lukker programmet, eller hent filerne fra mappen
-med sikkerhedskopier.
+**Jeg erstattede noget ved en fejl.** Tryk på **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) eller hent filerne fra mappen med sikkerhedskopier.
 
 **Der er kommet en ny version, men programmet siger det ikke.** Kontroller, at *{{Check for updates at startup}}*
 er slået til (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), eller brug

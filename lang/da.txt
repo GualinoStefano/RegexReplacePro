@@ -112,7 +112,6 @@
 113=Ingen fil er markeret.
 114=i de markerede filer (%s)
 115=Fortryd
-116=Gendan filerne, der blev ændret ved seneste erstatning (%s)?
 117=%s filer gendannet, fejl:\n%s
 118=%s filer gendannet
 119=Eksportér resultater
@@ -307,7 +306,6 @@
 313=Søgeresultater
 314=Kun de første %s forekomster vises.
 315=Gemt: %s
-316=Du redigerede %s af disse filer bagefter: de ændringer går tabt.
 317=Rediger her
 318=Et andet program har ændret filen: den blev ikke gemt. Kopiér dine ændringer, luk editoren, og åbn den igen.
 319=Gem ændringerne i %s?
@@ -341,3 +339,16 @@
 347=Søg efter opdateringer ved start
 348=Søg nu
 349=Opdateringer
+350=Erstatningshistorik
+351=Ingen sikkerhedskopier. Fortryd (Ctrl+Z) virker også, efter at programmet er lukket.
+352=Antal erstatninger, der kan fortrydes, også efter at programmet er lukket: de originale filer gemmes, op til %s MB. 0 = kun indtil programmet lukkes.
+353=Gendan de filer, der blev ændret ved denne erstatning (%s)?
+354=%s af disse filer er ændret eller slettet efter erstatningen: gendannes de, går de ændringer tabt.
+355=Gendan alle
+356=Kun de uændrede filer
+357=Slet alle
+358=Gendan…
+359=%s filer
+360=Her gemmes originalerne af de filer, der blev ændret ved de seneste erstatninger: de kan gendannes, også efter at programmet er lukket.
+361=ændret bagefter
+362=Filerne forbliver, som de er, men der kan ikke længere fortrydes.

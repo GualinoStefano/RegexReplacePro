@@ -223,7 +223,8 @@
 ## 8. Отмяна и резервни копия
 
 - **Отмяна** (Ctrl+Z или *{{&Search}} → {{&Undo last replace}}*) възстановява файловете, променени при последната
-  замяна. Работи, докато не затворите програмата.
+  замяна.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Ако някои файлове са променени след това, програмата предупреждава и можете да ги оставите както са. Броят на пазените замени се избира в *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Резервни копия**: в *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* изберете папка. Всеки файл се
   копира там, със структурата на папките, преди да бъде променен. Тези копия остават и след затварянето на
   програмата.
@@ -326,7 +327,7 @@
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Всяка промяна важи веднага.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: файловете се четат първо като UTF-8; ако не стане, кодировката се разпознава автоматично или
   програмата опитва поред предпочитаните кодировки. Променяйте ги само ако някои файлове показват грешни знаци.
@@ -378,6 +379,7 @@
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -409,8 +411,7 @@
 **Първото търсене е бавно.** Обикновено антивирусната програма проверява всеки файл при отварянето му. Следващите
 търсения в същата папка са много по-бързи благодарение на кеша за търсене.
 
-**Замених нещо по погрешка.** Натиснете **Ctrl+Z** преди да затворите програмата или вземете файловете от папката за
-резервни копия.
+**Замених нещо по погрешка.** Натиснете **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) или вземете файловете от папката за резервни копия.
 
 **Излязла е нова версия, но програмата не го казва.** Проверете дали *{{Check for updates at startup}}* е включено
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), или използвайте *{{&Help}} → {{Check for updates…}}*.

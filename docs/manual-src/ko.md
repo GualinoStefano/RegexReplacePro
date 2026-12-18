@@ -194,7 +194,8 @@ Windows에서는 프로그램이 개인 인증서로 서명되어 있어 Windows
 
 ## 8. 실행 취소와 백업
 
-- **실행 취소** (Ctrl+Z 또는 *{{&Search}} → {{&Undo last replace}}*): 마지막 바꾸기로 변경된 파일을 되돌립니다. 프로그램을 닫기 전까지 사용할 수 있습니다.
+- **실행 취소** (Ctrl+Z 또는 *{{&Search}} → {{&Undo last replace}}*): 마지막 바꾸기로 변경된 파일을 되돌립니다.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} 이후에 수정된 파일이 있으면 프로그램이 경고하며, 그대로 둘 수 있습니다. 보관할 바꾸기 횟수는 *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*에서 정합니다.
 - **백업**: *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}*에서 폴더를 고릅니다. 각 파일은 수정되기 전에 폴더 구조와 함께 그곳에 복사됩니다. 이 복사본은 프로그램을 닫은 뒤에도 남습니다.
 
 중요한 작업에는 백업 폴더를 설정하거나 Git 같은 버전 관리 시스템을 사용하세요.
@@ -280,7 +281,7 @@ Windows에서는 프로그램이 개인 인증서로 서명되어 있어 Windows
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). 변경 사항은 바로 적용됩니다.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*, *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: 파일은 먼저 UTF-8로 읽습니다. 실패하면 인코딩을 자동으로 감지하거나, 선호하는 인코딩을 차례로 시도합니다. 일부 파일의 글자가 깨질 때만 바꾸세요.
 - **{{History}}**: 각 입력란의 이전 값 목록.
 
@@ -324,6 +325,7 @@ Release 페이지를 엽니다. 자동으로 내려받거나 설치하지 않습
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -350,7 +352,7 @@ Release 페이지를 엽니다. 자동으로 내려받거나 설치하지 않습
 
 **첫 번째 검색이 느립니다.** 보통 백신 프로그램이 파일을 열 때마다 검사하기 때문입니다. 같은 폴더에서 다시 검색하면 검색 캐시 덕분에 훨씬 빨라집니다.
 
-**실수로 바꿨습니다.** 프로그램을 닫기 전에 **Ctrl+Z**를 누르거나, 백업 폴더에서 파일을 되찾으세요.
+**실수로 바꿨습니다.** **Ctrl+Z**를 누르거나, 백업 폴더에서 파일을 되찾으세요. (*{{Replacement history}}*: Ctrl+Shift+Z)
 
 **새 버전이 나왔는데 프로그램이 알려 주지 않습니다.** *{{Check for updates at startup}}*이 켜져 있는지
 확인하거나(*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), *{{&Help}} → {{Check for updates…}}*를

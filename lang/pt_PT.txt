@@ -112,7 +112,6 @@
 113=Nenhum ficheiro está assinalado.
 114=nos ficheiros assinalados (%s)
 115=Anular
-116=Repor os ficheiros alterados pela última substituição (%s)?
 117=%s ficheiros repostos, erros:\n%s
 118=%s ficheiros repostos
 119=Exportar resultados
@@ -307,7 +306,6 @@
 313=Resultados da pesquisa
 314=Só são listadas as primeiras %s correspondências.
 315=Guardado: %s
-316=Editou %s destes ficheiros depois: essas alterações serão perdidas.
 317=Editar aqui
 318=Outro programa alterou este ficheiro: não foi guardado. Copie as suas alterações, feche este editor e abra-o novamente.
 319=Guardar as alterações a %s?
@@ -341,3 +339,16 @@
 347=Procurar atualizações ao iniciar
 348=Procurar agora
 349=Atualizações
+350=Histórico de substituições
+351=Sem cópias de segurança. Anular (Ctrl+Z) funciona mesmo depois de fechar o programa.
+352=Número de substituições que podem ser anuladas mesmo depois de fechar o programa: os ficheiros originais são guardados, até %s MB. 0 = só até fechar o programa.
+353=Restaurar os ficheiros modificados por esta substituição (%s)?
+354=%s destes ficheiros foram alterados ou eliminados depois da substituição: ao restaurá-los perdem-se essas alterações.
+355=Restaurar todos
+356=Apenas os ficheiros não alterados
+357=Eliminar tudo
+358=Restaurar…
+359=%s ficheiros
+360=Os originais dos ficheiros modificados pelas últimas substituições são guardados aqui: pode restaurá-los mesmo depois de fechar o programa.
+361=alterado depois
+362=Os ficheiros ficam como estão, mas deixará de ser possível anular.

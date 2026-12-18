@@ -221,7 +221,7 @@ Faili tiek saglabāti to sākotnējā kodējumā un ar sākotnējām rindu beig�
 ## 8. Atsaukšana un rezerves kopijas
 
 - **Atsaukt** (Ctrl+Z vai *Meklēt → Atsaukt pēdējo aizstāšanu*) atjauno failus, ko mainīja pēdējā aizstāšana.
-  Darbojas, līdz aizverat programmu.
+- **Aizstāšanas vēsture** (Ctrl+Shift+Z): Šeit tiek glabāti pēdējo aizstāšanu mainīto failu oriģināli: tos var atjaunot arī pēc programmas aizvēršanas. Ja daži faili vēlāk ir mainīti, programma brīdina un varat tos atstāt tādus, kādi tie ir. Glabājamo aizstāšanu skaitu izvēlas šeit: *Rīki → Iestatījumi → Vispārīgi → Aizstāšanas vēsture*.
 - **Rezerves kopijas**: sadaļā *Rīki → Iestatījumi → Vispārīgi → Dublējumu mape* izvēlieties mapi. Katrs
   fails pirms mainīšanas tiek tur nokopēts kopā ar mapju struktūru. Šīs kopijas saglabājas arī pēc programmas
   aizvēršanas.
@@ -323,7 +323,7 @@ Atskaitē vienmēr ir visas atbilstības, arī tās, kas pārsniedz sarakstā r�
 
 *Rīki → Iestatījumi* (**Ctrl+,**). Katra izmaiņa stājas spēkā uzreiz.
 
-- **Vispārīgi**: *Ārējais redaktors*, *Dublējumu mape*, *Motīvs*, *Valoda*, *Meklēšanas kešatmiņa*,
+- **Vispārīgi**: *Ārējais redaktors*, *Dublējumu mape*, *Aizstāšanas vēsture*, *Motīvs*, *Valoda*, *Meklēšanas kešatmiņa*,
   *Meklēšanas procesi*, *Explorer izvēlne*, *Atjauninājumi*.
 - **Kodējums**: faili vispirms tiek lasīti kā UTF-8; ja tas neizdodas, kodējums tiek noteikts automātiski vai
   programma pēc kārtas izmēģina vēlamos kodējumus. Mainiet tos tikai tad, ja dažos failos redzamas nepareizas
@@ -376,6 +376,7 @@ versija), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support/Re
 | Ctrl+Shift+F | Filtrēt rezultātus |
 | Ctrl+Shift+R | Aizstāt visu |
 | Ctrl+Z | Atsaukt pēdējo aizstāšanu |
+| Ctrl+Shift+Z | Aizstāšanas vēsture |
 | Ctrl+M | Vairākas aizstāšanas |
 | Ctrl+S / Ctrl+O | Saglabāt šo meklēšanu / Saglabātās meklēšanas |
 | Ctrl+E | Eksportēt rezultātus |
@@ -406,8 +407,7 @@ tās meklētu burtiski, pievienojiet to priekšā `\` (`\.` atrod punktu) vai iz
 **Pirmā meklēšana ir lēna.** Parasti pretvīrusu programma pārbauda katru failu, to atverot. Nākamās meklēšanas tajā
 pašā mapē ir daudz ātrākas, pateicoties meklēšanas kešatmiņai.
 
-**Kļūdas pēc kaut ko aizstāju.** Pirms programmas aizvēršanas nospiediet **Ctrl+Z** vai paņemiet failus no rezerves
-kopiju mapes.
+**Kļūdas pēc kaut ko aizstāju.** Nospiediet **Ctrl+Z** (*Aizstāšanas vēsture*: Ctrl+Shift+Z) vai paņemiet failus no rezerves kopiju mapes.
 
 **Ir iznākusi jauna versija, bet programma to nepaziņo.** Pārbaudiet, vai *Meklēt atjauninājumus startējot* ir
 ieslēgts (*Rīki → Iestatījumi → Vispārīgi → Atjauninājumi*), vai izmantojiet

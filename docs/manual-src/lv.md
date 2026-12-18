@@ -221,7 +221,7 @@ Faili tiek saglabāti to sākotnējā kodējumā un ar sākotnējām rindu beig�
 ## 8. Atsaukšana un rezerves kopijas
 
 - **Atsaukt** (Ctrl+Z vai *{{&Search}} → {{&Undo last replace}}*) atjauno failus, ko mainīja pēdējā aizstāšana.
-  Darbojas, līdz aizverat programmu.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Ja daži faili vēlāk ir mainīti, programma brīdina un varat tos atstāt tādus, kādi tie ir. Glabājamo aizstāšanu skaitu izvēlas šeit: *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Rezerves kopijas**: sadaļā *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* izvēlieties mapi. Katrs
   fails pirms mainīšanas tiek tur nokopēts kopā ar mapju struktūru. Šīs kopijas saglabājas arī pēc programmas
   aizvēršanas.
@@ -323,7 +323,7 @@ Atskaitē vienmēr ir visas atbilstības, arī tās, kas pārsniedz sarakstā r�
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Katra izmaiņa stājas spēkā uzreiz.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: faili vispirms tiek lasīti kā UTF-8; ja tas neizdodas, kodējums tiek noteikts automātiski vai
   programma pēc kārtas izmēģina vēlamos kodējumus. Mainiet tos tikai tad, ja dažos failos redzamas nepareizas
@@ -376,6 +376,7 @@ versija), `~/.config/RegexReplacePro` (Linux), `~/Library/Application Support/Re
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -406,8 +407,7 @@ tās meklētu burtiski, pievienojiet to priekšā `\` (`\.` atrod punktu) vai iz
 **Pirmā meklēšana ir lēna.** Parasti pretvīrusu programma pārbauda katru failu, to atverot. Nākamās meklēšanas tajā
 pašā mapē ir daudz ātrākas, pateicoties meklēšanas kešatmiņai.
 
-**Kļūdas pēc kaut ko aizstāju.** Pirms programmas aizvēršanas nospiediet **Ctrl+Z** vai paņemiet failus no rezerves
-kopiju mapes.
+**Kļūdas pēc kaut ko aizstāju.** Nospiediet **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) vai paņemiet failus no rezerves kopiju mapes.
 
 **Ir iznākusi jauna versija, bet programma to nepaziņo.** Pārbaudiet, vai *{{Check for updates at startup}}* ir
 ieslēgts (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), vai izmantojiet

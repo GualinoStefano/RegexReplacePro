@@ -224,7 +224,8 @@ Berkas disimpan dengan pengodean asli dan akhir baris aslinya (Windows atau Unix
 ## 8. Urungkan dan cadangan
 
 - **Urungkan** (Ctrl+Z, atau *{{&Search}} → {{&Undo last replace}}*) memulihkan berkas yang diubah oleh penggantian
-  terakhir. Berfungsi sampai Anda menutup program.
+  terakhir.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Jika beberapa berkas diubah setelahnya, program memberi peringatan dan Anda dapat membiarkannya seperti adanya. Jumlah penggantian yang disimpan dipilih di *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Cadangan**: di *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* pilih sebuah folder. Setiap berkas
   disalin ke sana, beserta struktur foldernya, sebelum diubah. Salinan ini tetap ada setelah program ditutup.
 
@@ -326,7 +327,7 @@ Laporan selalu berisi semua kecocokan, termasuk yang melebihi 300 baris per berk
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Setiap perubahan langsung berlaku.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: berkas dibaca dulu sebagai UTF-8; jika gagal, pengodean dideteksi otomatis, atau program mencoba
   pengodean pilihan secara berurutan. Ubah hanya jika beberapa berkas menampilkan karakter yang salah.
@@ -379,6 +380,7 @@ gunakan `--backup`. Kode keluar: 0 ditemukan, 1 tidak ditemukan apa pun, 2 kesal
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -409,8 +411,7 @@ mencarinya apa adanya, beri `\` di depannya (`\.` menemukan titik) atau matikan 
 **Pencarian pertama lambat.** Biasanya antivirus memeriksa setiap berkas saat dibuka. Pencarian berikutnya di folder
 yang sama jauh lebih cepat berkat cache pencarian.
 
-**Saya tidak sengaja mengganti sesuatu.** Tekan **Ctrl+Z** sebelum menutup program, atau ambil berkas dari folder
-cadangan.
+**Saya tidak sengaja mengganti sesuatu.** Tekan **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), atau ambil berkas dari folder cadangan.
 
 **Versi baru sudah keluar tetapi program tidak memberi tahu.** Pastikan *{{Check for updates at startup}}* menyala
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), atau gunakan *{{&Help}} → {{Check for updates…}}*.

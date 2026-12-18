@@ -198,7 +198,8 @@ Thèid faidhlichean a shàbhaladh leis a' chòdachadh thùsail aca agus le crìo
 
 ## 8. Neo-dhèanamh is lethbhreacan-glèidhidh
 
-- **Neo-dhèan** (Ctrl+Z, no *Lorg → Neo-dhèan an cur an àite mu dheireadh*): aisigidh e na faidhlichean a dh'atharraich an cur an àite mu dheireadh. Obraichidh e gus an dùin thu am prògram.
+- **Neo-dhèan** (Ctrl+Z, no *Lorg → Neo-dhèan an cur an àite mu dheireadh*): aisigidh e na faidhlichean a dh'atharraich an cur an àite mu dheireadh.
+- **Eachdraidh nan cur an àite** (Ctrl+Shift+Z): Thèid na faidhlichean tùsail a dh’atharraich na cuir an àite mu dheireadh a ghleidheadh an-seo: faodaidh tu an aiseag fiù ’s às dèidh am prògram a dhùnadh. Ma chaidh cuid dhe na faidhlichean atharrachadh às dèidh sin, bheir am prògram rabhadh dhut agus faodaidh tu am fàgail mar a tha iad. Taghar an àireamh a thèid a ghleidheadh ann an *Innealan → Roghainnean → Coitcheann → Eachdraidh nan cur an àite*.
 - **Lethbhreacan-glèidhidh**: ann an *Innealan → Roghainnean → Coitcheann → Pasgan nan lethbhreac-glèidhidh*, tagh pasgan. Thèid gach faidhle a lethbhreacadh an sin, le structar nam pasgan aige, mus tèid atharrachadh. Mairidh na lethbhreacan seo às dèidh dhut am prògram a dhùnadh.
 
 Airson obair chudromach, suidhich pasgan glèidhidh no cleachd siostam smachd thionndaidhean mar Git.
@@ -284,7 +285,7 @@ Bidh a h-uile co-fhreagairt san aithisg an-còmhnaidh, fiù 's an fheadhainn sea
 
 *Innealan → Roghainnean* (**Ctrl+,**). Bidh gach atharrachadh an sàs sa bhad.
 
-- **Coitcheann**: *Deasaiche air an taobh a-muigh*, *Pasgan nan lethbhreac-glèidhidh*, *Ùrlar*, *Cànan*, *Tasgadan an luirg*, *Pròiseasan luirg*, *Clàr-taice Explorer*, *Ùrachaidhean*.
+- **Coitcheann**: *Deasaiche air an taobh a-muigh*, *Pasgan nan lethbhreac-glèidhidh*, *Eachdraidh nan cur an àite*, *Ùrlar*, *Cànan*, *Tasgadan an luirg*, *Pròiseasan luirg*, *Clàr-taice Explorer*, *Ùrachaidhean*.
 - **Còdachadh**: thèid faidhlichean a leughadh mar UTF-8 an toiseach; mura h-obraich sin, thèid an còdachadh aithneachadh gu fèin-obrachail, no feuchaidh am prògram na còdachaidhean as fheàrr leat fear às dèidh fir. Na atharraich iad ach ma tha caractaran ceàrr ann am faidhlichean àraidh.
 - **Eachdraidh**: liostaichean nan luachan roimhe anns gach raon.
 
@@ -329,6 +330,7 @@ Cleachdaidh `rdr` an aon einnsean ris an uinneag, airson sgriobtaichean is obrai
 | Ctrl+Shift+F | Criathraich na toraidhean |
 | Ctrl+Shift+R | Cuir an àite nan uile |
 | Ctrl+Z | Neo-dhèan an cur an àite mu dheireadh |
+| Ctrl+Shift+Z | Eachdraidh nan cur an àite |
 | Ctrl+M | Iomadh cur an àite |
 | Ctrl+S / Ctrl+O | Sàbhail an lorg seo / Luirg air an sàbhaladh |
 | Ctrl+E | Às-phortaich na toraidhean |
@@ -355,7 +357,7 @@ Cleachdaidh `rdr` an aon einnsean ris an uinneag, airson sgriobtaichean is obrai
 
 **Tha a' chiad lorg slaodach.** Mar as trice, bidh am bathar-bog an aghaidh bhìorasan a' sgrùdadh gach faidhle nuair a thèid fhosgladh. Bidh luirg eile san aon phasgan fada nas luaithe air sgàth tasgadan an luirg.
 
-**Chuir mi rudeigin an àite le mearachd.** Brùth **Ctrl+Z** mus dùin thu am prògram, no faigh na faidhlichean air ais on phasgan ghlèidhidh.
+**Chuir mi rudeigin an àite le mearachd.** Brùth **Ctrl+Z** (*Eachdraidh nan cur an àite*: Ctrl+Shift+Z), no faigh na faidhlichean air ais on phasgan ghlèidhidh.
 
 **Tha tionndadh ùr a-muigh ach chan eil am prògram ag innse sin.** Dèan cinnteach gu bheil
 *Thoir sùil airson ùrachaidhean aig an toiseach* air (*Innealan → Roghainnean → Coitcheann → Ùrachaidhean*), no cleachd

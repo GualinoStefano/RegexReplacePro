@@ -10,7 +10,6 @@ if __name__ == '__main__':
 import json  # noqa: E402
 import os  # noqa: E402
 import queue  # noqa: E402
-import shutil  # noqa: E402
 import threading  # noqa: E402
 import time  # noqa: E402
 
@@ -36,9 +35,9 @@ import theme  # noqa: E402
 import explorermenu  # noqa: E402
 import i18n  # noqa: E402
 from i18n import tr  # noqa: E402
-from gui import settingsGui, aboutGui, preview, savedGui, batchGui, regexGui, tutorialGui, reviewGui  # noqa: E402
+from gui import settingsGui, aboutGui, preview, savedGui, batchGui, regexGui, tutorialGui, reviewGui, replacelogGui  # noqa: E402
 from SrWidgets import treewidget, combobox, elidedlabel, filefilter, picker  # noqa: E402
-from SrObjects import report, grabber, srcore, mpworker  # noqa: E402
+from SrObjects import report, grabber, srcore, mpworker, replacelog  # noqa: E402
 
 POLL_MS = 100  # frequenza di aggiornamento della GUI durante la ricerca
 FLUSH_COST_FACTOR = 4   # dopo un aggiornamento della lista costato t, il prossimo tra almeno 4*t
@@ -113,9 +112,8 @@ class MainWindow(QtWidgets.QMainWindow):
         self._new_core = None              # crea un motore con i dati dell'ultima ricerca
         self._searched = None              # testo e opzioni dell'ultima ricerca (vedi _search_key)
         self._replace = None
-        self._undo = []
-        self._edited = set()               # file dell'ultima sostituzione modificati dopo nell'editor veloce
-        self._undo_dir = None
+        self._undo = None                  # ultima sostituzione annullabile (replacelog.Record)
+        self._load_undo()                  # ... anche di una sessione precedente
         self._last_opts = {}
         self._cur = None
         self._appliedTheme = theme.theme_id(Modules.Settings['theme'])   # applicato da main()
@@ -534,6 +532,7 @@ class MainWindow(QtWidgets.QMainWindow):
         self.replaceAllAct = act(m, tr('Replace &all'), self.search_replace, 'Ctrl+Shift+R')
         self.replaceCheckedAct = act(m, tr('Replace in checked'), self.replace_checked)
         self.undoAct = act(m, tr('&Undo last replace'), self.undo_last_replace, 'Ctrl+Z')
+        act(m, tr('Replacement history') + '…', self.open_replace_log, 'Ctrl+Shift+Z')
         m.addSeparator()
         act(m, tr('Multiple replace') + '…', self.open_batch, 'Ctrl+M')
         act(m, tr('Regex helper') + '…', self.open_regex_helper, 'F2')
@@ -685,7 +684,7 @@ class MainWindow(QtWidgets.QMainWindow):
         self.replaceCheckedBtn.setEnabled(not busy and has)
         self.replaceCheckedAct.setEnabled(not busy and has)
         self.exportAct.setEnabled(has)
-        self.undoAct.setEnabled(not busy and bool(self._undo))
+        self.undoAct.setEnabled(not busy and self._undo is not None)
         self.progress.setVisible(busy)
         self.stopBtn.setVisible(busy)
 
@@ -823,8 +822,6 @@ class MainWindow(QtWidgets.QMainWindow):
 
     def _quick_saved(self, r, text, start, old_end, new_end):
         """Salvato l'editor veloce: si cercano di nuovo i match di quel file."""
-        if any(os.path.normcase(path) == os.path.normcase(r['path']) for path, _ in self._undo):
-            self._edited.add(os.path.normcase(r['path']))
         if self._regex is not None and not (self._done and self._done['replace']):
             # (dopo una sostituzione l'elenco mostra cio' che c'era prima: resta com'e')
             t = self.treeWidget
@@ -942,10 +939,11 @@ class MainWindow(QtWidgets.QMainWindow):
         self.srworking = False
         if core is not None:
             p = core.progress()
-            if core.doReplace and core.undo:
-                self._set_undo(core.undo, core.undo_dir)
+            undo = core.record is not None and core.record.count > 0
+            if undo:
+                self._set_undo(core.record)
             self._update_counts(p, final=True)
-            self._done = {'replace': core.doReplace, 'batch': core.multi is not None, 'undo': bool(core.undo), 'skipped': core.skipped_docs,
+            self._done = {'replace': core.doReplace, 'batch': core.multi is not None, 'undo': undo, 'skipped': core.skipped_docs,
                           'replaced': p['replaced'], 'inspected': p['inspected'],
                           'time': time.perf_counter() - self._t0, 'stopped': stopped}
             self.statusLabel.setText(self._done_message())
@@ -1047,6 +1045,9 @@ class MainWindow(QtWidgets.QMainWindow):
                 opts['regularExpression'], False, opts['dotall'], opts['pdf'], opts['zipfiles'])
             core.office = opts['msoffice']
             core.multi = batch
+            core.undo_base = replacelog.BASE if replacelog.keep(Modules.Settings) else None
+            core.undo_info = {'folder': p_path, 'rules': [list(pair) for pair in batch.source]} if batch is not None \
+                else {'folder': p_path, 'find': p_search, 'replace': p_replace}
             return core
         self._new_core = new_core
         self.srcore = new_core(self, do_replace)
@@ -1088,6 +1089,8 @@ class MainWindow(QtWidgets.QMainWindow):
     def _safety_text(self):
         bdir = Modules.Settings['backup_dir']
         safety = (tr('A copy of every modified file goes to:\n%s') % bdir) if bdir else \
+            tr('No backup copies. Undo (Ctrl+Z) works even after closing the program.') \
+            if replacelog.keep(Modules.Settings) else \
             tr('No backup folder is set, but you can undo with Ctrl+Z until you close the program.')
         if self.opt['msoffice'].isChecked() or self.opt['pdf'].isChecked():
             safety += tr('\n\nOffice and PDF documents are only searched: they will not be modified.')
@@ -1230,35 +1233,61 @@ class MainWindow(QtWidgets.QMainWindow):
         self._focus_search()
 
     # ================================================================ annulla / export
-    def _set_undo(self, undo, undo_dir):
+    def _load_undo(self):
+        """L'ultima sostituzione della cronologia, se c'e'."""
+        records = replacelog.load() if replacelog.keep(Modules.Settings) else []
+        self._undo = records[0] if records else None
+
+    def _set_undo(self, record):
         self._drop_undo()
-        self._undo, self._undo_dir = list(undo), undo_dir
+        self._undo = record
+        self._prune_undo()
 
     def _drop_undo(self):
-        if self._undo_dir:
-            shutil.rmtree(self._undo_dir, ignore_errors=True)
-        self._undo, self._undo_dir = [], None
-        self._edited = set()
+        """Quella nella cartella temporanea vale solo fino alla prossima o alla chiusura."""
+        if self._undo is not None and self._undo.temporary:
+            self._undo.delete()
+        self._undo = None
 
-    def undo_last_replace(self):
-        if not self._undo or self.srworking or not self.preview.closeEditor():
-            return
-        n = len(self._undo)
-        text = tr('Restore the files modified by the last replace (%s)?') % n
-        if self._edited:
-            text += '\n\n' + tr('You edited %s of these files afterwards: those changes will be lost.') % len(self._edited)
-        if QtWidgets.QMessageBox.question(self, tr('Undo'), text) \
-                != QtWidgets.QMessageBox.Yes:
-            return
-        done, errors = srcore.restore_undo(self._undo)
-        self._drop_undo()
+    def _prune_undo(self):
+        replacelog.prune(replacelog.keep(Modules.Settings), replacelog.max_bytes(Modules.Settings))
+
+    def _restored(self, done):
         self._update_actions()
         self.preview._key = None
         self._refresh_preview()
-        if errors:
-            QtWidgets.QMessageBox.warning(self, tr('Undo'), tr('Restored %s files, errors:\n%s')
-                                          % (done, '\n'.join(errors[:20])))
         self.statusLabel.setText(tr('Restored %s files') % done)
+
+    def undo_last_replace(self):
+        if self.srworking or not self.preview.closeEditor():
+            return
+        if self._undo is not None and not self._undo.exists():
+            self._load_undo()                # cancellata da un'altra finestra del programma
+        if self._undo is None:
+            self._update_actions()
+            return
+        done = replacelogGui.restore(self, self._undo)
+        if done is None:
+            return
+        if not self._undo.exists():
+            self._load_undo()                # Ctrl+Z ancora: la sostituzione precedente
+        self._restored(done)
+
+    def open_replace_log(self):
+        """Cronologia delle sostituzioni: ripristino anche di quelle meno recenti."""
+        if self.srworking or not self.preview.closeEditor():
+            return None
+        dlg = replacelogGui.ReplaceLogGui(self)
+        dlg.setModal(True)
+
+        def changed():
+            if self._undo is None or not self._undo.exists():
+                self._load_undo()
+            self._update_actions()
+        dlg.restored.connect(lambda done: (changed(), self._restored(done)))
+        dlg.deleted.connect(changed)
+        dlg.show()
+        return dlg
 
     def export_results(self):
         fmts = [f for f, _ in report.FORMATS]
@@ -1592,6 +1621,7 @@ class MainWindow(QtWidgets.QMainWindow):
             if t is not None and t.isRunning():
                 t.wait(3000)
         self._drop_undo()
+        self._prune_undo()
         mpworker.shutdown_pool()
         Modules.Settings['main_state'] = json.dumps({
             'geo': bytes(self.saveGeometry().toBase64()).decode('ascii'),

@@ -225,7 +225,8 @@ Els fitxers es desen amb la seva codificació original i els seus salts de líni
 ## 8. Desfer i còpies de seguretat
 
 - **Desfés** (Ctrl+Z, o *Cerca → Desfés l'última substitució*) restaura els fitxers canviats per la darrera
-  substitució. Funciona fins que tanqueu el programa.
+  substitució.
+- **Historial de substitucions** (Ctrl+Shift+Z): Aquí es conserven els originals dels fitxers modificats per les últimes substitucions: podeu restaurar-los fins i tot després de tancar el programa. Si alguns fitxers s'han modificat després, el programa avisa i els podeu deixar com estan. El nombre de substitucions que es conserven es tria a *Eines → Configuració → General → Historial de substitucions*.
 - **Còpies de seguretat**: a *Eines → Configuració → General → Carpeta de còpia de seguretat* trieu una carpeta. Cada
   fitxer s'hi copia, amb la seva estructura de carpetes, abans de modificar-lo. Aquestes còpies es conserven després
   de tancar el programa.
@@ -328,7 +329,7 @@ L'informe conté sempre totes les coincidències, fins i tot les que passen de l
 
 *Eines → Configuració* (**Ctrl+,**). Cada canvi s'aplica de seguida.
 
-- **General**: *Editor extern*, *Carpeta de còpia de seguretat*, *Tema*, *Idioma*, *Memòria cau de cerca*,
+- **General**: *Editor extern*, *Carpeta de còpia de seguretat*, *Historial de substitucions*, *Tema*, *Idioma*, *Memòria cau de cerca*,
   *Processos de cerca*, *Menú de l'Explorador*, *Actualitzacions*.
 - **Codificació**: els fitxers es llegeixen primer com a UTF-8; si falla, la codificació es detecta automàticament,
   o el programa prova per ordre les codificacions preferides. Canvieu-les només si alguns fitxers mostren caràcters
@@ -383,6 +384,7 @@ finestra, així que feu servir `--backup`. Codis de sortida: 0 trobat, 1 res tro
 | Ctrl+Maj+F | Filtra els resultats |
 | Ctrl+Maj+R | Substitueix-ho tot |
 | Ctrl+Z | Desfés l'última substitució |
+| Ctrl+Shift+Z | Historial de substitucions |
 | Ctrl+M | Substitució múltiple |
 | Ctrl+S / Ctrl+O | Desa aquesta cerca / Cerques desades |
 | Ctrl+E | Exporta els resultats |
@@ -413,8 +415,7 @@ Per cercar-los literalment, poseu-hi `\` al davant (`\.` troba un punt) o desact
 **La primera cerca és lenta.** Normalment l'antivirus revisa cada fitxer en obrir-lo. Les cerques següents a la
 mateixa carpeta són molt més ràpides gràcies a la memòria cau de cerca.
 
-**He substituït una cosa per error.** Premeu **Ctrl+Z** abans de tancar el programa, o recupereu els fitxers de la
-carpeta de còpies de seguretat.
+**He substituït una cosa per error.** Premeu **Ctrl+Z** (*Historial de substitucions*: Ctrl+Shift+Z), o recupereu els fitxers de la carpeta de còpies de seguretat.
 
 **Ha sortit una versió nova però el programa no ho diu.** Comproveu que *Cerca actualitzacions en iniciar* estigui
 activat (*Eines → Configuració → General → Actualitzacions*), o feu servir *Ajuda → Cerca actualitzacions*.

@@ -112,7 +112,6 @@
 113=Aucun fichier n'est coché.
 114=dans les fichiers cochés (%s)
 115=Annuler
-116=Restaurer les fichiers modifiés par le dernier remplacement (%s) ?
 117=%s fichiers restaurés, erreurs :\n%s
 118=%s fichiers restaurés
 119=Exporter les résultats
@@ -307,7 +306,6 @@
 313=Résultats de la recherche
 314=Seules les %s premières correspondances sont listées.
 315=Enregistré : %s
-316=Vous avez modifié %s de ces fichiers ensuite : ces modifications seront perdues.
 317=Modifier ici
 318=Un autre programme a modifié ce fichier : il n’a pas été enregistré. Copiez vos modifications, fermez cet éditeur et rouvrez-le.
 319=Enregistrer les modifications de %s ?
@@ -341,3 +339,16 @@
 347=Rechercher les mises à jour au démarrage
 348=Rechercher maintenant
 349=Mises à jour
+350=Historique des remplacements
+351=Aucune copie de sauvegarde. Annuler (Ctrl+Z) fonctionne même après la fermeture du programme.
+352=Nombre de remplacements annulables même après la fermeture du programme : les fichiers d’origine sont conservés, jusqu’à %s Mo. 0 = seulement jusqu’à la fermeture du programme.
+353=Restaurer les fichiers modifiés par ce remplacement (%s) ?
+354=%s de ces fichiers ont été modifiés ou supprimés après le remplacement : les restaurer fait perdre ces modifications.
+355=Tout restaurer
+356=Seulement les fichiers non modifiés
+357=Tout supprimer
+358=Restaurer…
+359=%s fichiers
+360=Les originaux des fichiers modifiés par les derniers remplacements sont conservés ici : vous pouvez les restaurer même après la fermeture du programme.
+361=modifié après
+362=Les fichiers restent tels quels, mais il ne sera plus possible d’annuler.

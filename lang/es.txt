@@ -112,7 +112,6 @@
 113=No hay ningún archivo marcado.
 114=en los archivos marcados (%s)
 115=Deshacer
-116=¿Restaurar los archivos modificados por el último reemplazo (%s)?
 117=%s archivos restaurados, errores:\n%s
 118=%s archivos restaurados
 119=Exportar resultados
@@ -307,7 +306,6 @@
 313=Resultados de la búsqueda
 314=Solo se muestran las primeras %s coincidencias.
 315=Guardado: %s
-316=Después modificó %s de estos archivos: esos cambios se perderán.
 317=Editar aquí
 318=Otro programa ha cambiado este archivo: no se ha guardado. Copie sus cambios, cierre este editor y vuelva a abrirlo.
 319=¿Guardar los cambios de %s?
@@ -341,3 +339,16 @@
 347=Buscar actualizaciones al iniciar
 348=Buscar ahora
 349=Actualizaciones
+350=Historial de reemplazos
+351=Sin copias de seguridad. Deshacer (Ctrl+Z) funciona incluso después de cerrar el programa.
+352=Número de reemplazos que se pueden deshacer incluso después de cerrar el programa: se conservan los archivos originales, hasta %s MB. 0 = solo hasta cerrar el programa.
+353=¿Restaurar los archivos modificados por este reemplazo (%s)?
+354=%s de estos archivos se modificaron o eliminaron después del reemplazo: al restaurarlos se pierden esos cambios.
+355=Restaurar todos
+356=Solo los archivos sin cambios
+357=Eliminar todo
+358=Restaurar…
+359=%s archivos
+360=Aquí se guardan los originales de los archivos modificados por los últimos reemplazos: puedes restaurarlos incluso después de cerrar el programa.
+361=modificado después
+362=Los archivos se quedan como están, pero ya no se podrá deshacer.

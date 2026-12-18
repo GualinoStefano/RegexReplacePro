@@ -110,7 +110,6 @@
 113	No file is checked.
 114	in the checked files (%s)
 115	Undo
-116	Restore the files modified by the last replace (%s)?
 117	Restored %s files, errors:\n%s
 118	Restored %s files
 119	Export results
@@ -305,7 +304,6 @@
 313	Search results
 314	Only the first %s matches are listed.
 315	Saved: %s
-316	You edited %s of these files afterwards: those changes will be lost.
 317	Edit here
 318	Another program has changed this file: it was not saved. Copy your changes, close this editor and open it again.
 319	Save the changes to %s?
@@ -339,3 +337,16 @@
 347	Check for updates at startup
 348	Check now
 349	Updates
+350	Replacement history
+351	No backup copies. Undo (Ctrl+Z) works even after closing the program.
+352	Number of replacements you can undo even after closing the program: their original files are kept, up to %s MB. 0 = only until you close the program.
+353	Restore the files modified by this replace (%s)?
+354	%s of these files were changed or deleted after the replace: restoring them loses those changes.
+355	Restore all
+356	Only the unchanged files
+357	Delete all
+358	Restore…
+359	%s files
+360	The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.
+361	changed afterwards
+362	The files stay as they are, but you can no longer undo.

@@ -112,7 +112,6 @@
 113=Inga fil er avmerkt.
 114=i dei avmerkte filene (%s)
 115=Angra
-116=Gjenoppretta filene som vart endra av siste utbyting (%s)?
 117=%s filer gjenoppretta, feil:\n%s
 118=%s filer gjenoppretta
 119=Eksporter resultat
@@ -307,7 +306,6 @@
 313=Søkjeresultat
 314=Berre dei første %s treffa er viste.
 315=Lagra: %s
-316=Du redigerte %s av desse filene etterpå: dei endringane går tapt.
 317=Rediger her
 318=Eit anna program har endra fila: ho vart ikkje lagra. Kopier endringane dine, lukk redigeringa og opne henne på nytt.
 319=Lagre endringane i %s?
@@ -341,3 +339,16 @@
 347=Sjå etter oppdateringar ved oppstart
 348=Sjå etter no
 349=Oppdateringar
+350=Erstatningshistorikk
+351=Ingen tryggleikskopiar. Angre (Ctrl+Z) verkar også etter at programmet er lukka.
+352=Talet på erstatningar som kan angrast også etter at programmet er lukka: originalfilene blir tekne vare på, opptil %s MB. 0 = berre til programmet blir lukka.
+353=Gjenopprette filene som vart endra av denne erstatninga (%s)?
+354=%s av desse filene er endra eller sletta etter erstatninga: blir dei gjenoppretta, går endringane tapt.
+355=Gjenopprett alle
+356=Berre dei uendra filene
+357=Slett alle
+358=Gjenopprett…
+359=%s filer
+360=Her blir originalane av filene som vart endra av dei siste erstatningane tekne vare på: dei kan gjenopprettast også etter at programmet er lukka.
+361=endra etterpå
+362=Filene blir verande som dei er, men det kan ikkje lenger angrast.

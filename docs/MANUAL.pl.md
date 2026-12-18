@@ -222,7 +222,7 @@ Pliki są zapisywane w oryginalnym kodowaniu i z oryginalnymi końcami wierszy (
 ## 8. Cofanie i kopie zapasowe
 
 - **Cofnij** (Ctrl+Z lub *Szukaj → Cofnij ostatnią zamianę*) przywraca pliki zmienione przez ostatnią zamianę.
-  Działa do zamknięcia programu.
+- **Historia zamian** (Ctrl+Shift+Z): Tutaj przechowywane są oryginały plików zmienionych przez ostatnie zamiany: można je przywrócić także po zamknięciu programu. Jeśli niektóre pliki zostały później zmienione, program ostrzega i można je zostawić bez zmian. Liczbę przechowywanych zamian ustawia się w *Narzędzia → Ustawienia → Ogólne → Historia zamian*.
 - **Kopie zapasowe**: w *Narzędzia → Ustawienia → Ogólne → Folder kopii zapasowych* wybierz folder. Każdy plik jest
   tam kopiowany, ze strukturą folderów, zanim zostanie zmieniony. Te kopie pozostają po zamknięciu programu.
 
@@ -323,7 +323,7 @@ Raport zawsze zawiera wszystkie trafienia, także te ponad 300 wierszy na plik p
 
 *Narzędzia → Ustawienia* (**Ctrl+,**). Każda zmiana działa od razu.
 
-- **Ogólne**: *Zewnętrzny edytor*, *Folder kopii zapasowych*, *Motyw*, *Język*, *Pamięć podręczna wyszukiwania*,
+- **Ogólne**: *Zewnętrzny edytor*, *Folder kopii zapasowych*, *Historia zamian*, *Motyw*, *Język*, *Pamięć podręczna wyszukiwania*,
   *Procesy wyszukiwania*, *Menu Eksploratora*, *Aktualizacje*.
 - **Kodowanie**: pliki są najpierw czytane jako UTF-8; jeśli to się nie uda, kodowanie jest wykrywane
   automatycznie albo program próbuje po kolei preferowanych kodowań. Zmieniaj je tylko wtedy, gdy niektóre pliki
@@ -377,6 +377,7 @@ opcje.
 | Ctrl+Shift+F | Filtruj wyniki |
 | Ctrl+Shift+R | Zamień wszystko |
 | Ctrl+Z | Cofnij ostatnią zamianę |
+| Ctrl+Shift+Z | Historia zamian |
 | Ctrl+M | Wielokrotna zamiana |
 | Ctrl+S / Ctrl+O | Zapisz to wyszukiwanie / Zapisane wyszukiwania |
 | Ctrl+E | Eksportuj wyniki |
@@ -407,8 +408,7 @@ znaczenie. Aby szukać ich dosłownie, poprzedź je znakiem `\` (`\.` znajduje k
 **Pierwsze wyszukiwanie jest wolne.** Zwykle program antywirusowy sprawdza każdy plik przy otwarciu. Kolejne
 wyszukiwania w tym samym folderze są dużo szybsze dzięki pamięci podręcznej wyszukiwania.
 
-**Przez pomyłkę coś zamieniłem.** Naciśnij **Ctrl+Z** przed zamknięciem programu albo weź pliki z folderu kopii
-zapasowych.
+**Przez pomyłkę coś zamieniłem.** Naciśnij **Ctrl+Z** (*Historia zamian*: Ctrl+Shift+Z) albo weź pliki z folderu kopii zapasowych.
 
 **Wyszła nowa wersja, ale program o tym nie mówi.** Sprawdź, czy *Sprawdzaj aktualizacje przy uruchomieniu* jest włączone
 (*Narzędzia → Ustawienia → Ogólne → Aktualizacje*), albo użyj *Pomoc → Sprawdź aktualizacje*.

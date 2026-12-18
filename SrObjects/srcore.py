@@ -9,7 +9,6 @@ import io
 import os
 import shutil
 import tarfile
-import tempfile
 import time
 import zipfile
 from array import array
@@ -23,7 +22,7 @@ import docreader
 import globals
 import textcodec
 from i18n import tr
-from SrObjects import mpworker
+from SrObjects import mpworker, replacelog
 
 MAX_SHOWN_MATCHES = mpworker.MAX_SHOWN_MATCHES
 # sotto questo numero di file la ricerca resta su un solo processo
@@ -74,6 +73,9 @@ class SrCore(QtCore.QThread):
         self.match_total = 0
         self.undo = []          # [(file originale, copia)] per "Annulla sostituzione"
         self.undo_dir = None
+        self.undo_base = None       # cartella della cronologia delle sostituzioni; None = temporanea
+        self.undo_info = {}         # testo cercato, cartella...: vedi replacelog
+        self.record = None          # replacelog.Record di questa sostituzione
         self.multi = None           # MultiRegex: piu' sostituzioni insieme, al posto di search/replace
         # sostituzione solo dei match spuntati: {(percorso, membro dell'archivio): (esclusi, risultato)}
         # esclusi = indici dei match da lasciare come sono; -1 = quelli oltre la lista mostrata
@@ -170,11 +172,10 @@ class SrCore(QtCore.QThread):
         """Prima di modificare un file: copia per l'Annulla + backup utente."""
         if not self.doReplace:
             return
-        if self.undo_dir is None:
-            self.undo_dir = tempfile.mkdtemp(prefix='pysr_undo_')
-        copy = os.path.join(self.undo_dir, str(len(self.undo)))
-        shutil.copy2(path, copy)
-        self.undo.append((path, copy))
+        if self.record is None:
+            self.record = replacelog.create(self.undo_info, self.undo_base)
+            self.undo_dir = self.record.dir
+        self.undo.append((path, self.record.add(path)))
         if self.backup_dir:
             # struttura delle cartelle conservata: niente collisioni tra file omonimi
             drive, rest = os.path.splitdrive(os.path.abspath(path))
@@ -572,6 +573,16 @@ class SrCore(QtCore.QThread):
 
     # ------------------------------------------------------------ main loop
     def run(self):
+        try:
+            self._run()
+        finally:
+            if self.record is not None:
+                try:
+                    self.record.finish()
+                except OSError as e:
+                    self._error(self.record.dir, e)
+
+    def _run(self):
         if not self.search and self.multi is None:
             self.error.emit((tr('Search pattern is empty'), ()))
             return

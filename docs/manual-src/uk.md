@@ -219,7 +219,7 @@
 ## 8. Скасування і резервні копії
 
 - **Скасувати** (Ctrl+Z або *{{&Search}} → {{&Undo last replace}}*) відновлює файли, змінені останньою заміною.
-  Працює, доки програму не закрито.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Якщо деякі файли було пізніше змінено, програма попередить, і їх можна залишити як є. Кількість замін, що зберігаються, задається в *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Резервні копії**: у *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* виберіть папку. Кожен файл
   копіюється туди зі структурою папок перед зміною. Ці копії залишаються після закриття програми.
 
@@ -320,7 +320,7 @@
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Кожна зміна діє одразу.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: файли спершу читаються як UTF-8; якщо не вдається, кодування визначається автоматично або
   програма по черзі пробує бажані кодування. Змінюйте їх, лише якщо в деяких файлах видно неправильні символи.
@@ -373,6 +373,7 @@
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -403,7 +404,7 @@
 **Перший пошук повільний.** Зазвичай антивірус перевіряє кожен файл під час відкриття. Наступні пошуки в тій самій
 папці набагато швидші завдяки кешу пошуку.
 
-**Я помилково щось замінив.** Натисніть **Ctrl+Z** до закриття програми або візьміть файли з папки резервних копій.
+**Я помилково щось замінив.** Натисніть **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) або візьміть файли з папки резервних копій.
 
 **Вийшла нова версія, але програма про це не повідомляє.** Перевірте, чи увімкнено
 *{{Check for updates at startup}}* (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), або скористайтеся

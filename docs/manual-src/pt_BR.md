@@ -227,7 +227,8 @@ Os arquivos são salvos na codificação original e com as quebras de linha orig
 ## 8. Desfazer e cópias de backup
 
 - **Desfazer** (Ctrl+Z, ou *{{&Search}} → {{&Undo last replace}}*) restaura os arquivos alterados pela última
-  substituição. Funciona até você fechar o programa.
+  substituição.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Se alguns arquivos foram alterados depois, o programa avisa e você pode deixá-los como estão. O número de substituições guardadas é definido em *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Cópias de backup**: em *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* escolha uma pasta. Cada
   arquivo é copiado para lá, com sua estrutura de pastas, antes de ser modificado. Essas cópias continuam depois
   que o programa é fechado.
@@ -329,7 +330,7 @@ O relatório sempre contém todas as ocorrências, mesmo as além das 300 linhas
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Cada mudança vale na hora.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: os arquivos são lidos primeiro como UTF-8; se falhar, a codificação é detectada
   automaticamente, ou o programa tenta em ordem as codificações preferidas. Mude-as só se alguns arquivos
@@ -382,6 +383,7 @@ janela, então use `--backup`. Códigos de saída: 0 encontrado, 1 nada encontra
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -413,8 +415,7 @@ Para procurá-los literalmente, coloque `\` na frente (`\.` encontra um ponto) o
 **A primeira pesquisa é lenta.** Normalmente é o antivírus que verifica cada arquivo ao abri-lo. As pesquisas
 seguintes na mesma pasta são muito mais rápidas graças ao cache de pesquisa.
 
-**Substituí algo por engano.** Pressione **Ctrl+Z** antes de fechar o programa, ou recupere os arquivos da pasta de
-backup.
+**Substituí algo por engano.** Pressione **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), ou recupere os arquivos da pasta de backup.
 
 **Saiu uma nova versão, mas o programa não avisa.** Confira se *{{Check for updates at startup}}* está ligado
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), ou use *{{&Help}} → {{Check for updates…}}*. A verificação

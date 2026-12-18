@@ -112,7 +112,6 @@
 113=Yhtään tiedostoa ei ole valittu.
 114=valituissa tiedostoissa (%s)
 115=Kumoa
-116=Palautetaanko viimeisimmän korvauksen muuttamat tiedostot (%s)?
 117=%s tiedostoa palautettu, virheet:\n%s
 118=%s tiedostoa palautettu
 119=Vie tulokset
@@ -307,7 +306,6 @@
 313=Hakutulokset
 314=Vain ensimmäiset %s osumaa luetellaan.
 315=Tallennettu: %s
-316=Muokkasit myöhemmin %s näistä tiedostoista: ne muutokset menetetään.
 317=Muokkaa tässä
 318=Toinen ohjelma on muuttanut tiedostoa: sitä ei tallennettu. Kopioi muutoksesi, sulje tämä editori ja avaa se uudelleen.
 319=Tallennetaanko muutokset tiedostoon %s?
@@ -341,3 +339,16 @@
 347=Tarkista päivitykset käynnistettäessä
 348=Tarkista nyt
 349=Päivitykset
+350=Korvaushistoria
+351=Ei varmuuskopioita. Kumoa (Ctrl+Z) toimii myös ohjelman sulkemisen jälkeen.
+352=Kuinka monta korvausta voi kumota myös ohjelman sulkemisen jälkeen: alkuperäiset tiedostot säilytetään, enintään %s Mt. 0 = vain ohjelman sulkemiseen asti.
+353=Palautetaanko tämän korvauksen muuttamat tiedostot (%s)?
+354=%s näistä tiedostoista on muutettu tai poistettu korvauksen jälkeen: palautettaessa nämä muutokset menetetään.
+355=Palauta kaikki
+356=Vain muuttumattomat tiedostot
+357=Poista kaikki
+358=Palauta…
+359=%s tiedostoa
+360=Tässä säilytetään viimeisimpien korvausten muuttamien tiedostojen alkuperäiset versiot: ne voi palauttaa myös ohjelman sulkemisen jälkeen.
+361=muutettu jälkeenpäin
+362=Tiedostot jäävät ennalleen, mutta kumoaminen ei ole enää mahdollista.

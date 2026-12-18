@@ -112,7 +112,6 @@
 113=Ühtegi faili pole märgitud.
 114=märgitud failides (%s)
 115=Võta tagasi
-116=Kas taastada viimase asendusega muudetud failid (%s)?
 117=%s faili taastatud, vead:\n%s
 118=%s faili taastatud
 119=Ekspordi tulemused
@@ -307,7 +306,6 @@
 313=Otsingu tulemused
 314=Loetletud on ainult esimesed %s vastet.
 315=Salvestatud: %s
-316=Muutsid hiljem %s neist failidest: need muudatused lähevad kaotsi.
 317=Muuda siin
 318=Teine programm on seda faili muutnud: seda ei salvestatud. Kopeeri oma muudatused, sulge see redaktor ja ava uuesti.
 319=Kas salvestada faili %s muudatused?
@@ -341,3 +339,16 @@
 347=Otsi uuendusi käivitamisel
 348=Otsi kohe
 349=Uuendused
+350=Asenduste ajalugu
+351=Varukoopiaid pole. Tagasivõtmine (Ctrl+Z) töötab ka pärast programmi sulgemist.
+352=Mitu asendust saab tagasi võtta ka pärast programmi sulgemist: algsed failid säilitatakse, kuni %s MB. 0 = ainult programmi sulgemiseni.
+353=Kas taastada selle asendusega muudetud failid (%s)?
+354=%s neist failidest on pärast asendust muudetud või kustutatud: taastamisel lähevad need muudatused kaotsi.
+355=Taasta kõik
+356=Ainult muutmata failid
+357=Kustuta kõik
+358=Taasta…
+359=%s faili
+360=Siin hoitakse viimaste asendustega muudetud failide originaale: neid saab taastada ka pärast programmi sulgemist.
+361=hiljem muudetud
+362=Failid jäävad nii, nagu on, kuid tagasi võtta enam ei saa.

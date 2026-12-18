@@ -92,6 +92,8 @@ def main():
     S = Modules.Settings
     S.save = lambda: None
     S.settings.update({'update_skip': '', 'update_last_check': 0})
+    from SrObjects import replacelog
+    replacelog.BASE = os.path.join(APP, 'tests', 'no_history')      # mai la cronologia vera
     import sr
     import i18n
     i18n.load('en')

@@ -221,7 +221,7 @@ Failid salvestatakse algses märgikodeeringus ja algsete reavahetustega (Windows
 ## 8. Tagasivõtmine ja varukoopiad
 
 - **Võta tagasi** (Ctrl+Z või *{{&Search}} → {{&Undo last replace}}*) taastab viimase asenduse poolt muudetud failid.
-  Töötab, kuni programmi sulgete.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Kui mõnda faili on hiljem muudetud, siis programm hoiatab ja saate need jätta nii, nagu on. Säilitatavate asenduste arvu saab valida: *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Varukoopiad**: valige kaust jaotises *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}*. Iga fail
   kopeeritakse sinna koos kaustastruktuuriga enne muutmist. Need koopiad jäävad alles ka pärast programmi sulgemist.
 
@@ -322,7 +322,7 @@ Aruanne sisaldab alati kõiki vasteid, ka neid, mis ületavad loendis faili koht
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Iga muudatus kehtib kohe.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: faile loetakse kõigepealt UTF-8-na; kui see ebaõnnestub, tuvastatakse kodeering automaatselt või
   programm proovib eelistatud kodeeringuid järjest. Muutke neid ainult siis, kui mõnes failis on valed märgid.
@@ -373,6 +373,7 @@ valikut `--backup`. Väljumiskoodid: 0 leitud, 1 midagi ei leitud, 2 vead.
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -403,7 +404,7 @@ sõna-sõnaliseks otsimiseks pange nende ette `\` (`\.` leiab punkti) või lüli
 **Esimene otsing on aeglane.** Tavaliselt kontrollib viirusetõrje iga faili selle avamisel. Hilisemad otsingud samas
 kaustas on otsingu vahemälu tõttu palju kiiremad.
 
-**Asendasin kogemata midagi.** Vajutage enne programmi sulgemist **Ctrl+Z** või võtke failid varukoopiate kaustast.
+**Asendasin kogemata midagi.** Vajutage **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z) või võtke failid varukoopiate kaustast.
 
 **Uus versioon on ilmunud, aga programm sellest ei teata.** Kontrollige, et *{{Check for updates at startup}}* oleks
 sees (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), või kasutage *{{&Help}} → {{Check for updates…}}*.

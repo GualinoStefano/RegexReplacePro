@@ -290,6 +290,10 @@ begin
     Data := ExpandConstant('{userappdata}\RegexReplacePro');
     if DirExists(Data) and not UninstallSilent and
        (MsgBox(CustomMessage('DeleteSettings'), mbConfirmation, MB_YESNO or MB_DEFBUTTON2) = IDYES) then
+    begin
       DelTree(Data, True, True, True);
+      // originali dei file sostituiti (apppaths.HISTORY_DIR)
+      DelTree(ExpandConstant('{localappdata}\RegexReplacePro'), True, True, True);
+    end;
   end;
 end;

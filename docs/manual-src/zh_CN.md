@@ -193,7 +193,8 @@
 
 ## 8. 撤销与备份
 
-- **撤销**（Ctrl+Z，或 *{{&Search}} → {{&Undo last replace}}*）：恢复上一次替换所修改的文件。在关闭程序之前都有效。
+- **撤销**（Ctrl+Z，或 *{{&Search}} → {{&Undo last replace}}*）：恢复上一次替换所修改的文件。
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}}如果某些文件之后被更改，程序会发出警告，您可以让它们保持原样。保留的替换次数在 *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}* 中设置。
 - **备份**：在 *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* 中选择一个文件夹。每个文件在修改前都会连同其文件夹结构复制到那里。这些副本在关闭程序后仍会保留。
 
 对于重要的工作，请设置备份文件夹，或使用 Git 等版本控制系统。
@@ -279,7 +280,7 @@
 
 *{{&Tools}} → {{Settings…}}*（**Ctrl+,**）。每项更改都会立即生效。
 
-- **{{General}}**：*{{External editor}}*、*{{Backup folder}}*、*{{Theme}}*、*{{Language}}*、*{{Search cache}}*、*{{Search processes}}*、*{{Explorer menu}}*、*{{Updates}}*。
+- **{{General}}**：*{{External editor}}*、*{{Backup folder}}*、*{{Replacement history}}*、*{{Theme}}*、*{{Language}}*、*{{Search cache}}*、*{{Search processes}}*、*{{Explorer menu}}*、*{{Updates}}*。
 - **{{Encoding}}**：文件首先按 UTF-8 读取；如果失败，则自动检测编码，或依次尝试首选编码。只有当某些文件显示乱码时才需要修改。
 - **{{History}}**：各输入框以前输入内容的列表。
 
@@ -322,6 +323,7 @@
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -348,7 +350,7 @@
 
 **第一次搜索很慢。** 通常是杀毒软件在每次打开文件时进行检查。在同一文件夹中再次搜索时，借助搜索缓存会快得多。
 
-**我误替换了内容。** 在关闭程序之前按 **Ctrl+Z**，或从备份文件夹中取回文件。
+**我误替换了内容。** 按 **Ctrl+Z**，或从备份文件夹中取回文件。(*{{Replacement history}}*: Ctrl+Shift+Z)
 
 **新版本已发布，但程序没有提示。** 请确认 *{{Check for updates at startup}}* 已开启
 （*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*），或使用 *{{&Help}} → {{Check for updates…}}*。

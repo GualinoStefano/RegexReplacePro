@@ -225,7 +225,8 @@ Fail disimpan dengan pengekodan asal dan hujung baris asalnya (Windows atau Unix
 ## 8. Buat asal dan sandaran
 
 - **Buat asal** (Ctrl+Z, atau *{{&Search}} → {{&Undo last replace}}*) memulihkan fail yang diubah oleh penggantian
-  terakhir. Ia berfungsi sehingga anda menutup program.
+  terakhir.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Jika sesetengah fail diubah kemudian, program memberi amaran dan anda boleh membiarkannya seperti sedia ada. Bilangan penggantian yang disimpan dipilih di *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Sandaran**: dalam *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* pilih sebuah folder. Setiap fail
   disalin ke sana, bersama struktur foldernya, sebelum diubah. Salinan ini kekal selepas program ditutup.
 
@@ -327,7 +328,7 @@ Laporan sentiasa mengandungi semua padanan, termasuk yang melebihi 300 baris set
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Setiap perubahan berkuat kuasa serta-merta.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: fail dibaca dahulu sebagai UTF-8; jika gagal, pengekodan dikesan secara automatik, atau program
   mencuba pengekodan pilihan mengikut urutan. Ubahnya hanya jika sesetengah fail memaparkan aksara yang salah.
@@ -380,6 +381,7 @@ tetingkap, jadi gunakan `--backup`. Kod keluar: 0 ditemui, 1 tiada apa ditemui, 
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -410,8 +412,7 @@ Untuk mencarinya secara harfiah, letakkan `\` di hadapannya (`\.` menemui titik)
 **Carian pertama perlahan.** Biasanya antivirus memeriksa setiap fail apabila dibuka. Carian seterusnya dalam folder
 yang sama jauh lebih pantas berkat cache carian.
 
-**Saya tersilap menggantikan sesuatu.** Tekan **Ctrl+Z** sebelum menutup program, atau ambil fail daripada folder
-sandaran.
+**Saya tersilap menggantikan sesuatu.** Tekan **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), atau ambil fail daripada folder sandaran.
 
 **Versi baharu sudah keluar tetapi program tidak memberitahu.** Pastikan *{{Check for updates at startup}}* hidup
 (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), atau gunakan *{{&Help}} → {{Check for updates…}}*. Semakan

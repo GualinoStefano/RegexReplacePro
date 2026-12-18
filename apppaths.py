@@ -47,6 +47,18 @@ def data_dir(exe_dir, platform, environ, home):
     return os.path.join(environ.get('XDG_CONFIG_HOME') or os.path.join(home, '.config'), NAME)
 
 
+def history_dir(exe_dir, platform, environ, home):
+    """Originali dei file sostituiti (SrObjects/replacelog.py): accanto a settings.dat, ma per il programma
+    installato in una cartella che non segue l'utente su altri PC (puo' pesare centinaia di MB)."""
+    if platform == 'win32' and installed_windows(exe_dir, environ):
+        base = os.path.join(environ.get('LOCALAPPDATA') or os.path.join(home, 'AppData', 'Local'), NAME)
+    elif platform not in ('win32', 'darwin'):
+        base = os.path.join(environ.get('XDG_DATA_HOME') or os.path.join(home, '.local', 'share'), NAME)
+    else:
+        base = data_dir(exe_dir, platform, environ, home)
+    return os.path.join(base, 'replace_history')
+
+
 def migrate_old_data(new_dir):
     """Prima del cambio di nome le impostazioni stavano in una cartella "RegexDiscoverReplace" accanto a
     quella nuova: al primo avvio vengono spostate (o copiate, se non si puo' spostare). Mai sovrascritte."""
@@ -69,7 +81,9 @@ if getattr(sys, 'frozen', False):
     _exe_dir = os.path.dirname(os.path.abspath(sys.executable))
     RES_DIR = resource_dir(_exe_dir)
     DATA_DIR = data_dir(_exe_dir, sys.platform, os.environ, os.path.expanduser('~'))
+    HISTORY_DIR = history_dir(_exe_dir, sys.platform, os.environ, os.path.expanduser('~'))
     migrate_old_data(DATA_DIR)
     os.makedirs(DATA_DIR, exist_ok=True)
 else:
     RES_DIR = DATA_DIR = os.path.dirname(os.path.abspath(__file__))
+    HISTORY_DIR = os.path.join(DATA_DIR, 'replace_history')

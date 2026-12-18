@@ -228,7 +228,8 @@ Les fichiers sont enregistrés dans leur encodage d'origine et avec leurs fins d
 ## 8. Annuler et copies de sauvegarde
 
 - **Annuler** (Ctrl+Z, ou *{{&Search}} → {{&Undo last replace}}*) restaure les fichiers modifiés par le dernier
-  remplacement. Cela fonctionne tant que le programme reste ouvert.
+  remplacement.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Si certains fichiers ont été modifiés ensuite, le programme vous avertit et vous pouvez les laisser tels quels. Le nombre de remplacements conservés se règle dans *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Copies de sauvegarde** : dans *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}*, choisissez un
   dossier. Chaque fichier y est copié, avec sa structure de dossiers, avant d'être modifié. Ces copies restent
   après la fermeture du programme.
@@ -332,7 +333,7 @@ Le rapport contient toujours toutes les occurrences, même au-delà des 300 lign
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Chaque modification s'applique immédiatement.
 
-- **{{General}}** : *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}** : *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}** : les fichiers sont d'abord lus en UTF-8 ; en cas d'échec, l'encodage est détecté
   automatiquement, ou le programme essaie dans l'ordre les encodages préférés. Ne les changez que si certains
@@ -386,6 +387,7 @@ depuis la fenêtre : utilisez `--backup`. Codes de sortie : 0 trouvé, 1 rien tr
 | Ctrl+Maj+F | {{Filter results}} |
 | Ctrl+Maj+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -418,8 +420,7 @@ particulier. Pour les chercher tels quels, placez `\` devant (`\.` trouve un poi
 **La première recherche est lente.** En général, l'antivirus analyse chaque fichier à son ouverture. Les
 recherches suivantes dans le même dossier sont bien plus rapides grâce au cache de recherche.
 
-**J'ai remplacé quelque chose par erreur.** Appuyez sur **Ctrl+Z** avant de fermer le programme, ou reprenez les
-fichiers dans le dossier de sauvegarde.
+**J'ai remplacé quelque chose par erreur.** Appuyez sur **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), ou reprenez les fichiers dans le dossier de sauvegarde.
 
 **Une nouvelle version est sortie mais le programme ne le dit pas.** Vérifiez que
 *{{Check for updates at startup}}* est activé (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), ou utilisez

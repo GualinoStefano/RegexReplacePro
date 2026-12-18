@@ -195,7 +195,8 @@
 
 ## 8. واگرد و پشتیبان‌ها
 
-- **واگرد** (Ctrl+Z، یا *{{&Search}} ← {{&Undo last replace}}*): فایل‌هایی را که آخرین جایگزینی تغییر داده بازمی‌گرداند. تا وقتی برنامه را نبسته‌اید کار می‌کند.
+- **واگرد** (Ctrl+Z، یا *{{&Search}} ← {{&Undo last replace}}*): فایل‌هایی را که آخرین جایگزینی تغییر داده بازمی‌گرداند.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} اگر برخی فایل‌ها بعداً تغییر کرده باشند، برنامه هشدار می‌دهد و می‌توانید آن‌ها را همان‌طور که هستند بگذارید. تعداد جایگزینی‌هایی که نگه داشته می‌شود در *{{&Tools}} ← {{Settings…}} ← {{General}} ← {{Replacement history}}* تعیین می‌شود.
 - **پشتیبان‌ها**: در *{{&Tools}} ← {{Settings…}} ← {{General}} ← {{Backup folder}}* یک پوشه برگزینید. هر فایل پیش از تغییر، همراه با ساختار پوشه‌اش، در آنجا کپی می‌شود. این کپی‌ها پس از بستن برنامه هم می‌مانند.
 
 برای کارهای مهم، پوشه پشتیبان تعیین کنید یا از یک سامانه کنترل نسخه مانند Git استفاده کنید.
@@ -281,7 +282,7 @@
 
 *{{&Tools}} ← {{Settings…}}* (**Ctrl+,**). هر تغییر بی‌درنگ اعمال می‌شود.
 
-- **{{General}}**: *{{External editor}}*، *{{Backup folder}}*، *{{Theme}}*، *{{Language}}*، *{{Search cache}}*، *{{Search processes}}*، *{{Explorer menu}}*، *{{Updates}}*.
+- **{{General}}**: *{{External editor}}*، *{{Backup folder}}*، *{{Replacement history}}*، *{{Theme}}*، *{{Language}}*، *{{Search cache}}*، *{{Search processes}}*، *{{Explorer menu}}*، *{{Updates}}*.
 - **{{Encoding}}**: فایل‌ها نخست به صورت UTF-8 خوانده می‌شوند؛ اگر نشد، رمزگذاری خودکار تشخیص داده می‌شود، یا برنامه رمزگذاری‌های ترجیحی را به ترتیب می‌آزماید. فقط وقتی برخی فایل‌ها نویسه‌های نادرست نشان می‌دهند آن‌ها را تغییر دهید.
 - **{{History}}**: فهرست مقدارهای پیشین هر فیلد.
 
@@ -325,6 +326,7 @@
 | Ctrl+Shift+F | {{Filter results}} |
 | Ctrl+Shift+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -351,7 +353,7 @@
 
 **نخستین جست‌وجو کند است.** معمولاً ضدویروس هر فایل را هنگام باز شدن بررسی می‌کند. جست‌وجوهای بعدی در همان پوشه به لطف حافظه نهان جست‌وجو بسیار سریع‌ترند.
 
-**به اشتباه چیزی را جایگزین کردم.** پیش از بستن برنامه **Ctrl+Z** را بزنید، یا فایل‌ها را از پوشه پشتیبان بازگردانید.
+**به اشتباه چیزی را جایگزین کردم.** **Ctrl+Z** را بزنید، یا فایل‌ها را از پوشه پشتیبان بازگردانید. (*{{Replacement history}}*: Ctrl+Shift+Z)
 
 **نسخهٔ تازه‌ای منتشر شده ولی برنامه چیزی نمی‌گوید.** بررسی کنید *{{Check for updates at startup}}* روشن باشد
 (*{{&Tools}} ← {{Settings…}} ← {{General}} ← {{Updates}}*)، یا از *{{&Help}} ← {{Check for updates…}}* استفاده کنید.

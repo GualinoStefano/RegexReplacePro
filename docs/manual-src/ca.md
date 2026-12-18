@@ -225,7 +225,8 @@ Els fitxers es desen amb la seva codificació original i els seus salts de líni
 ## 8. Desfer i còpies de seguretat
 
 - **Desfés** (Ctrl+Z, o *{{&Search}} → {{&Undo last replace}}*) restaura els fitxers canviats per la darrera
-  substitució. Funciona fins que tanqueu el programa.
+  substitució.
+- **{{Replacement history}}** (Ctrl+Shift+Z): {{The originals of the files modified by the last replacements are kept here: you can restore them even after closing the program.}} Si alguns fitxers s'han modificat després, el programa avisa i els podeu deixar com estan. El nombre de substitucions que es conserven es tria a *{{&Tools}} → {{Settings…}} → {{General}} → {{Replacement history}}*.
 - **Còpies de seguretat**: a *{{&Tools}} → {{Settings…}} → {{General}} → {{Backup folder}}* trieu una carpeta. Cada
   fitxer s'hi copia, amb la seva estructura de carpetes, abans de modificar-lo. Aquestes còpies es conserven després
   de tancar el programa.
@@ -328,7 +329,7 @@ L'informe conté sempre totes les coincidències, fins i tot les que passen de l
 
 *{{&Tools}} → {{Settings…}}* (**Ctrl+,**). Cada canvi s'aplica de seguida.
 
-- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
+- **{{General}}**: *{{External editor}}*, *{{Backup folder}}*, *{{Replacement history}}*, *{{Theme}}*, *{{Language}}*, *{{Search cache}}*,
   *{{Search processes}}*, *{{Explorer menu}}*, *{{Updates}}*.
 - **{{Encoding}}**: els fitxers es llegeixen primer com a UTF-8; si falla, la codificació es detecta automàticament,
   o el programa prova per ordre les codificacions preferides. Canvieu-les només si alguns fitxers mostren caràcters
@@ -383,6 +384,7 @@ finestra, així que feu servir `--backup`. Codis de sortida: 0 trobat, 1 res tro
 | Ctrl+Maj+F | {{Filter results}} |
 | Ctrl+Maj+R | {{Replace &all}} |
 | Ctrl+Z | {{&Undo last replace}} |
+| Ctrl+Shift+Z | {{Replacement history}} |
 | Ctrl+M | {{Multiple replace}} |
 | Ctrl+S / Ctrl+O | {{Save this search…}} / {{Saved searches}} |
 | Ctrl+E | {{Export results…}} |
@@ -413,8 +415,7 @@ Per cercar-los literalment, poseu-hi `\` al davant (`\.` troba un punt) o desact
 **La primera cerca és lenta.** Normalment l'antivirus revisa cada fitxer en obrir-lo. Les cerques següents a la
 mateixa carpeta són molt més ràpides gràcies a la memòria cau de cerca.
 
-**He substituït una cosa per error.** Premeu **Ctrl+Z** abans de tancar el programa, o recupereu els fitxers de la
-carpeta de còpies de seguretat.
+**He substituït una cosa per error.** Premeu **Ctrl+Z** (*{{Replacement history}}*: Ctrl+Shift+Z), o recupereu els fitxers de la carpeta de còpies de seguretat.
 
 **Ha sortit una versió nova però el programa no ho diu.** Comproveu que *{{Check for updates at startup}}* estigui
 activat (*{{&Tools}} → {{Settings…}} → {{General}} → {{Updates}}*), o feu servir *{{&Help}} → {{Check for updates…}}*.
