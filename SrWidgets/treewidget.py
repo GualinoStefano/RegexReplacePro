@@ -398,6 +398,7 @@ class SrTreeWidget(QtWidgets.QTreeView):
         self.expanded_rows = 0
         self.collapsed_files = 0
         self.overflow = []         # file trovati ma non elencati (solo contati)
+        self._auto = None          # riga scelta dal programma, non dall'utente: (file, match)
 
         self.doubleClicked.connect(self._double_clicked)
         self._connect_selection()
@@ -462,6 +463,7 @@ class SrTreeWidget(QtWidgets.QTreeView):
         self.overflow = []         # file trovati ma non elencati (solo contati)
         self.expanded_rows = 0
         self.collapsed_files = 0
+        self._auto = None
         self.currentMatchChanged.emit(None, None)
 
     def addItems(self, data, clear=False):
@@ -510,27 +512,39 @@ class SrTreeWidget(QtWidgets.QTreeView):
                     self.collapsed_files += 1
         if not self.currentIndex().isValid():
             self.selectFirstMatch()
+            self._auto = self.node(self.currentIndex())[1:]
 
-    def finishResults(self):
+    def _finish_at(self, cur, keep):
+        """A ricerca finita: in cima, sul primo risultato. Se pero' l'utente ha gia' scelto una riga,
+        o la sta modificando (keep), si resta li'."""
+        if keep or self._auto is None or cur[1] is not self._auto[0] or cur[2] != self._auto[1]:
+            self._reselect(cur)
+            return
+        self.selectFirstMatch()
+        self.scrollToTop()
+        if self.currentIndex().isValid():
+            self.scrollTo(self.currentIndex())     # di solito si vede gia' e non si muove nulla
+
+    def finishResults(self, keep=False):
         """A ricerca finita: apre i file rimasti chiusi fino a AUTO_EXPAND_ROWS righe
-        (una sola ridisposizione) e mantiene la riga corrente."""
+        (una sola ridisposizione)."""
         if self._filtering or not self.collapsed_files or self.expanded_rows >= AUTO_EXPAND_ROWS:
             return
         cur = self.node(self.currentIndex())
         self._expand_limited()
-        self._reselect(cur)
+        self._finish_at(cur, keep)
 
     def layoutNow(self):
         """Esegue subito la ridisposizione in sospeso (per misurarne il costo)."""
         self.executeDelayedItemsLayout()
 
-    def sortResults(self):
+    def sortResults(self, keep=False):
         cur = self.node(self.currentIndex())
         self.source.sortByPath()
         if self._filtering:
             self.proxy.invalidate()
         self._expand_limited()   # aperti i primi file in ordine alfabetico
-        self._reselect(cur)
+        self._finish_at(cur, keep)
 
     def setFilterText(self, text):
         text = text.strip()
@@ -617,6 +631,7 @@ class SrTreeWidget(QtWidgets.QTreeView):
             if p.rowCount(parent):
                 child = p.index(0, 0, parent)
                 if self.node(child)[0] == 'match':
+                    self.setExpanded(parent, True)
                     self.setCurrentIndex(child)
                     return
 
@@ -742,6 +757,10 @@ class SrTreeWidget(QtWidgets.QTreeView):
             elif kind in ('file', 'error'):
                 lines.append(r['path'])
         QtWidgets.QApplication.clipboard().setText('\n'.join(lines))
+
+    def mousePressEvent(self, e):
+        self._auto = None                    # da qui in poi la posizione la decide l'utente
+        super().mousePressEvent(e)
 
     def keyPressEvent(self, e):
         if e.matches(QtGui.QKeySequence.Copy):

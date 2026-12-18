@@ -923,10 +923,11 @@ class MainWindow(QtWidgets.QMainWindow):
 
     def srcore_finished(self):
         self._flush_results(force=True)
+        editing = self.preview.editor is not None    # cambiare riga chiuderebbe l'editor
         if self.srcore is not None and self.srcore.used_pool:
-            self.treeWidget.sortResults()     # riordina e apre i primi file
+            self.treeWidget.sortResults(editing)     # riordina e apre i primi file
         else:
-            self.treeWidget.finishResults()
+            self.treeWidget.finishResults(editing)
         self._finish()
 
     def _finish(self):
