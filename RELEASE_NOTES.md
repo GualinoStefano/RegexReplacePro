@@ -7,4 +7,9 @@
 - Linux: `.AppImage` (`chmod +x`, then double-click) or `.tar.gz`
 - macOS: `.dmg` for Apple Silicon (`arm64`) or Intel (`x86_64`); first start: right-click → Open
 
-The Windows files are signed with a self-signed "Gualino" certificate.
+**Code signing policy**
+
+Free code signing provided by [SignPath.io](https://signpath.io), certificate by
+[SignPath Foundation](https://signpath.org): application in progress. Until it is accepted, the Windows files are
+signed with a self-signed "Gualino" certificate.
+[Code signing policy and privacy policy](https://github.com/GualinoStefano/RegexReplacePro#code-signing-policy)

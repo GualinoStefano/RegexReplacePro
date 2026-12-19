@@ -305,6 +305,32 @@ python tests\test_updater.py
 | `docs/` | user manual in 47 languages (`MANUAL*.md`, generated from `docs/manual-src` by `tools/make_manuals.py`) and screenshots |
 | `web/donation.html` | PayPal donation page (Italian/English, single file), published at `www.gualino.com/rsr_make_donation.php` (*Help → Donate* and the *Donate* button open PayPal directly) |
 
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io), certificate by
+[SignPath Foundation](https://signpath.org).
+
+> **Status:** the project is applying to the SignPath Foundation program. Until it is accepted, the Windows files
+> are signed with the self-signed *CN=Gualino* certificate (see [Code signing](#code-signing)).
+
+- **Committers and reviewers:** [Stefano Gualino](https://github.com/GualinoStefano)
+- **Approvers:** [Stefano Gualino](https://github.com/GualinoStefano)
+- Only files built by [GitHub Actions](https://github.com/GualinoStefano/RegexReplacePro/actions) from the source
+  code of this repository are signed, and every release is approved by hand.
+
+### Privacy policy
+
+This program does not collect personal data, and has no telemetry. Your files, searches and settings stay on your
+computer.
+
+The only connection it makes by itself is the update check: at startup, at most once a day, it asks GitHub
+(`api.github.com`) for the number of the latest release. The request contains only the name and version of the
+program; as with any connection, GitHub sees your IP address
+([GitHub privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)).
+Nothing is downloaded or installed. To turn it off: *Settings → General → Updates*.
+
+Web pages, such as the download or donation page, open in your browser only when you choose them.
+
 ## License
 
 Copyright (C) Stefano Gualino. Released under the **GNU GPL 3.0** (see `LICENSE`): you may use, study, modify
